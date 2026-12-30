@@ -229,26 +229,57 @@ Echte stemmen, ingekort, van Wikimedia Commons:
 | John F. Kennedy | [Inaugurele rede, 1961](https://github.com/ggml-org/whisper.cpp/tree/master/samples) | Amerikaanse overheid | Publiek domein |
 | Albert Einstein | [Voice of Albert Einstein](https://commons.wikimedia.org/wiki/File:03_ALBERT_EINSTEIN.ogg) | Radio Universidad Nacional de La Plata | CC BY-SA 3.0 (dit geluid ook) |
 
-De andere stemmen zijn nog computerstemmen, niet de echte mensen: [Piper](https://github.com/rhasspy/piper) met de Nederlandse stemmen rdh en nathalie (CC0). Muziekjes en piepjes zijn zelf gemaakt. Deze opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms vervormd:
+Alle andere kaarten hebben een echt geluid dat erbij past, geen stem van de persoon zelf. Die opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms sneller of langzamer gemaakt. Alleen de fietsbel is zelf gemaakt.
 
 | Opname | Maker | Licentie |
 |---|---|---|
 | [thunderstorm.wav](https://freesound.org/people/raoul_slayer/sounds/101296/) | raoul_slayer | CC0 |
-| [Can Open.WAV](https://freesound.org/people/LG/sounds/101404/) | LG | CC-BY |
+| [www.soundbyter.com_LargeAudienceClapping.wav](https://freesound.org/people/soundbyter.com/sounds/110537/) | soundbyter.com | CC-Sampling+ |
 | [Drop_Fast_Long_02.wav](https://freesound.org/people/mich3d/sounds/12653/) | mich3d | CC-BY |
+| [tree frog.wav](https://freesound.org/people/reinsamba/sounds/15689/) | reinsamba | CC-BY |
 | [Fire_Crackles(No Room).wav](https://freesound.org/people/Krisboruff/sounds/17742/) | Krisboruff | CC-BY |
-| [female deep breathing.aif](https://freesound.org/people/Walter_Odington/sounds/18631/) | Walter_Odington | CC0 |
 | [Branding_kort.wav](https://freesound.org/people/HerbertBoland/sounds/28135/) | HerbertBoland | CC-BY |
-| [breath.wav](https://freesound.org/people/UncleSigmund/sounds/30709/) | UncleSigmund | CC0 |
+| [Daintree Rainforrest Birds 1.wav](https://freesound.org/people/digifishmusic/sounds/38559/) | digifishmusic | CC-BY |
+| [sea_water_passing_through_pier_hole_01.flac](https://freesound.org/people/aesqe/sounds/39901/) | aesqe | CC-BY |
+| [Church bells.wav](https://freesound.org/people/genghis%20attenborough/sounds/40154/) | genghis attenborough | CC-BY |
+| [sodacanopen.wav](https://freesound.org/people/NoiseCollector/sounds/41615/) | NoiseCollector | CC-BY |
 | [pouring_water_in_glass2.wav](https://freesound.org/people/vibe_crc/sounds/50625/) | vibe_crc | CC0 |
 | [Bobcat idling 080320.wav](https://freesound.org/people/BoilingSand/sounds/50661/) | BoilingSand | CC-BY |
 | [Toilet Flushed.wav](https://freesound.org/people/RutgerMuller/sounds/51170/) | RutgerMuller | CC0 |
 | [Wren and other birds.wav](https://freesound.org/people/inchadney/sounds/54918/) | inchadney | CC-BY |
+| [Grillons1.WAV](https://freesound.org/people/J%20-%20Luc/sounds/57316/) | J - Luc | CC-BY |
 | [Cow.wav](https://freesound.org/people/Benboncan/sounds/58277/) | Benboncan | CC-BY |
 | [hens.00.wav](https://freesound.org/people/dobroide/sounds/5996/) | dobroide | CC-BY |
+| [V8_308_ENGINE.mp3](https://freesound.org/people/Hybrid34/sounds/61261/) | Hybrid34 | CC-Sampling+ |
+| [Sheeheep.wav](https://freesound.org/people/HerbertBoland/sounds/75190/) | HerbertBoland | CC-BY |
+| [Glass Break 1.wav](https://freesound.org/people/cmusounddesign/sounds/84704/) | cmusounddesign | CC-BY |
+| [20100803.surf.seagulls.wav](https://freesound.org/people/dobroide/sounds/102852/) | dobroide | CC-BY |
 | [bull 1 (B).wav](https://freesound.org/people/confusion_music/sounds/103423/) | confusion_music | CC-BY |
-| [Clapping Small Room.wav](https://freesound.org/people/sorohanro/sounds/104089/) | sorohanro | CC-BY |
-| [www.soundbyter.com_LargeAudienceClapping.wav](https://freesound.org/people/soundbyter.com/sounds/110537/) | soundbyter.com | CC-Sampling+ |
-| [tree frog.wav](https://freesound.org/people/reinsamba/sounds/15689/) | reinsamba | CC-BY |
-| [Grillons1.WAV](https://freesound.org/people/J%20-%20Luc/sounds/57316/) | J - Luc | CC-BY |
+| [Triumph start and idle.wav](https://freesound.org/people/lonemonk/sounds/107228/) | lonemonk | CC-BY |
+| [20101121.wind.howl.furious.01.wav](https://freesound.org/people/dobroide/sounds/109371/) | dobroide | CC-BY |
+| [girl-laugh.wav](https://freesound.org/people/choplin/sounds/109759/) | choplin | CC-BY |
 | [Fireworks - explode and fizz.wav](https://freesound.org/people/soundmary/sounds/117615/) | soundmary | CC0 |
+| [Fire In Woodburning Stove.wav](https://freesound.org/people/Benboncan/sounds/61311/) | Benboncan | CC-BY |
+| [CrazyLaugh.wav](https://freesound.org/people/engreitz/sounds/79769/) | engreitz | CC-Sampling+ |
+| [Mark sneezing.wav](https://freesound.org/people/Electron%20John/sounds/82538/) | Electron John | CC0 |
+| [20100322.gulp.wav](https://freesound.org/people/dobroide/sounds/92978/) | dobroide | CC-BY |
+| [Male Laughter.wav](https://freesound.org/people/Eneasz/sounds/119459/) | Eneasz | CC0 |
+| [laugh.WAV](https://freesound.org/people/klankbeeld/sounds/126113/) | klankbeeld | CC-BY |
+| [Polite Clapping with no Yelling](https://freesound.org/people/dianadesim/sounds/130330/) | dianadesim | CC0 |
+| [Beer Can Opened.wav](https://freesound.org/people/cloudyeyetavern/sounds/148932/) | cloudyeyetavern | CC0 |
+| [Snoring](https://freesound.org/people/Erik%20Pritzens/sounds/151557/) | Erik Pritzens | CC0 |
+| [Birds of Tiengemeten-2.aiff](https://freesound.org/people/ducksingel/sounds/155584/) | ducksingel | CC-BY |
+| [Breathing_scared.wav](https://freesound.org/people/Adam_N/sounds/166125/) | Adam_N | CC0 |
+| [Water_dripping_echoing.wav](https://freesound.org/people/Adam_N/sounds/166326/) | Adam_N | CC0 |
+| [Eating Oatmeal](https://freesound.org/people/qubodup/sounds/169907/) | qubodup | CC0 |
+| [Helicopter Fly By](https://freesound.org/people/altfuture/sounds/175000/) | altfuture | CC0 |
+| [Cough Funny](https://freesound.org/people/unfa/sounds/177835/) | unfa | CC-BY |
+| [audience ClapYell outoors 01.wav](https://freesound.org/people/klankbeeld/sounds/189830/) | klankbeeld | CC-BY |
+| [audience clapping 10 130525_13.wav](https://freesound.org/people/klankbeeld/sounds/189838/) | klankbeeld | CC-BY |
+| [footsteps on snow .mp3](https://freesound.org/people/soundmary/sounds/194981/) | soundmary | CC-BY |
+| [Man breathing.wav](https://freesound.org/people/jason130178/sounds/210000/) | jason130178 | CC-BY |
+| [Port Sunlight wedding bells.wav](https://freesound.org/people/phonoflora/sounds/201170/) | phonoflora | CC-BY |
+| [Man Eating Teriyaki Noodles.wav](https://freesound.org/people/marcjunker/sounds/204114/) | marcjunker | CC0 |
+| [Chihuahua Barks](https://freesound.org/people/Mewsel/sounds/208030/) | Mewsel | CC0 |
+| [cheering and clapping crowd 2](https://freesound.org/people/AlaskaRobotics/sounds/221567/) | AlaskaRobotics | CC0 |
+| [cheering and clapping crowd 1](https://freesound.org/people/AlaskaRobotics/sounds/221568/) | AlaskaRobotics | CC0 |
