@@ -1,0 +1,110 @@
+@font-face{font-family:Kinder;src:url(fonts/comic-relief-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Kinder;src:url(fonts/comic-relief-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Hand;src:url(fonts/gochi-hand-latin-400-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html,body{height:100%;overflow:hidden;background:#3a6ea5}
+body{font:14px Tahoma,Verdana,"DejaVu Sans",sans-serif;color:#222}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px dotted #000;outline-offset:2px}
+img{image-rendering:pixelated}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:0 0;overflow:hidden;background:#fff;user-select:none}
+
+/* Windows XP */
+.xp-title{height:28px;background:linear-gradient(#0a5be0,#3f8cf5 12%,#0a55dd 40%,#0a5be6 85%,#0344b8);color:#fff;font-weight:700;display:flex;align-items:center;gap:6px;padding:0 5px;text-shadow:1px 1px #0a246a}
+.xp-title span{flex:1}.ie{font:italic 700 20px Georgia;color:#9fd4ff}
+.xb{width:21px;height:21px;border:1px solid #fff;border-radius:3px;background:linear-gradient(135deg,#7aa7f5,#1c50d0);font:700 13px/17px Tahoma,sans-serif;text-align:center}
+.xb.rood{background:linear-gradient(135deg,#f0a080,#d03a10)}
+.xp-adres{height:32px;background:#ece9d8;border-bottom:1px solid #aca899;display:flex;align-items:center;gap:6px;padding:0 8px}
+.rond{width:25px;height:25px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#c8f0b0,#3a9a2a 70%);color:#fff;font-size:12px;line-height:25px;text-align:center;border:1px solid #2a6a1a}
+.rond.klein{width:20px;height:20px;line-height:19px;font-size:10px}
+.url{flex:1;background:#fff;border:1px solid #7f9db9;height:22px;line-height:20px;padding:0 6px;font-size:13px}.ga{font-size:12px}
+.xp-start{position:absolute;bottom:0;left:0;right:0;height:30px;background:linear-gradient(#3a80f0,#245edb 12%,#2660dc 85%,#1941a5);display:flex;align-items:center;color:#fff;z-index:50}
+.start{height:30px;padding:0 26px 0 14px;font:italic 700 20px/28px Tahoma,"DejaVu Sans",sans-serif;background:linear-gradient(#6fc06a,#3c9a3c 20%,#3a963a 80%,#2a6a2a);border-radius:0 12px 12px 0;text-shadow:1px 1px 2px #000}
+.taak{margin-left:10px;width:170px;height:24px;line-height:23px;padding:0 8px;background:#1e52b7;border-radius:3px;box-shadow:inset 1px 1px 2px #0a246a;font-size:12px}
+.tray{margin-left:auto;height:30px;line-height:30px;padding:0 14px;background:linear-gradient(#1290e8,#0d8dea 50%,#0a75cc);border-left:1px solid #0a4a9a;font-size:12px}
+
+/* pagina */
+#pagina{height:630px;background:#fff6df}
+header{height:80px;position:relative;background:linear-gradient(#ffe9b0,#ffc65a);overflow:hidden}
+.logo{position:absolute;left:18px;top:-4px;font:700 58px/70px Kinder;color:#1f7ae0;text-shadow:-2px -2px #fff,2px -2px #fff,-2px 2px #fff,2px 2px #fff,4px 4px 3px #0005}
+.logo span{display:inline-block}.logo span:nth-child(odd){transform:rotate(-7deg)}.logo span:nth-child(even){transform:rotate(6deg) translateY(4px)}.logo span:last-child{color:#ff2fa0}
+.slogan{position:absolute;left:58px;top:58px;font:18px/18px Hand}
+.hand{position:absolute;left:500px;top:10px;font:27px/28px Hand;transform:rotate(-3deg)}.hand em{color:#ff2fa0;font-style:normal;font-size:34px}
+.koppen{position:absolute;right:12px;bottom:0;display:flex}.koppen img{width:58px;height:58px;border:2px solid #fff;margin-left:-2px}
+nav{height:34px;background:linear-gradient(#ffa63c,#f58410);display:flex;border-top:1px solid #fff;border-bottom:1px solid #d86c00}
+nav>*{color:#fff;font:700 14px/32px Tahoma,"DejaVu Sans",sans-serif;padding:0 20px;border-right:1px solid #ffc27a;text-decoration:none;text-shadow:1px 1px #b85a00}nav>*:hover{background:#ffbc6a}
+.kolommen{display:grid;grid-template-columns:200px 1fr 230px;gap:14px;padding:12px 14px}
+aside{display:flex;flex-direction:column;gap:12px;height:490px}
+.polaroid{background:#fff;padding:11px 11px 9px;box-shadow:2px 3px 7px #0006;transform:rotate(-3deg);text-align:center;margin:4px 6px}
+.polaroid img{width:164px;height:150px;object-fit:cover;display:block;margin-bottom:5px}.polaroid b{font:26px/28px Hand;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.polaroid small{font:17px/18px Hand;color:#ff2fa0}
+.acties{list-style:none}.acties button{color:#0a50c0;padding:4px 6px;font-size:14px}.acties button:hover{text-decoration:underline}
+.blok{background:#fff;border:1px solid #f2cf94}.blok h3{background:linear-gradient(#ffd793,#ffb751);font-size:14px;padding:4px 8px;color:#4a2a00}
+.groeit{flex:1;overflow:hidden}
+.tijden{display:flex;padding:8px;gap:6px}.tijden button{flex:1;padding:6px 0;border:1px solid #c9a060;background:#fff6df;font-weight:700}.tijden .aan{background:#ff2fa0;color:#fff;border-color:#b0106a}
+.raderen{display:flex;justify-content:space-around}
+.rad{position:relative;text-align:center}.rad h2{font:700 25px/32px Kinder;color:#ff2fa0;text-shadow:1px 1px #fff,2px 2px #ffc0e0}
+.rad canvas{display:block;image-rendering:pixelated;filter:drop-shadow(3px 4px 2px #0004)}
+.wijzer{position:absolute;top:28px;left:50%;margin-left:-15px;border:15px solid transparent;border-top:28px solid #e01010;border-bottom:0;z-index:2;filter:drop-shadow(0 2px 0 #600)}
+#draai{display:block;margin:14px auto 0;padding:4px 40px;border:4px outset #ffb0dc;background:#fff;font:700 50px/62px Kinder}
+#draai:active{border-style:inset}#draai:disabled{opacity:.45;cursor:default}
+#draai span,.glit{background:url(img/glitter-roze.gif);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px #a00060}
+.glit.goud{background-image:url(img/glitter-goud.gif);-webkit-text-stroke-color:#8a4a00}.glit.blauw{background-image:url(img/glitter-blauw.gif);-webkit-text-stroke-color:#06307a}
+.muziek{padding:8px;display:grid;grid-template-columns:62px 1fr;gap:8px;align-items:center}.muziek canvas{background:#111}.muziek b{font-size:13px;display:block}.muziek small{color:#888}
+.knopjes{grid-column:1/3;display:flex;gap:4px}.knopjes button{flex:1;border:2px outset #ddd;background:#e8e8f0;font-size:12px;line-height:20px}
+#top{list-style:none;padding:5px 8px}#top li{display:flex;align-items:center;gap:7px;padding:3px 0;border-bottom:1px dotted #f0c080;font-size:14px}#top img{width:30px;height:30px}#top span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#0a50c0}#top b{color:#ff2fa0;white-space:nowrap}
+.blinkie{height:26px;line-height:22px;text-align:center;font:700 12px/22px Tahoma,"DejaVu Sans",sans-serif;border:2px dashed #ff2fa0;background:#ffd0ec;color:#b0106a;animation:knip 1s steps(1) infinite}
+.blinkie.zwart{background:#111;color:#ff8ad0}
+@keyframes knip{50%{border-color:#fff;filter:brightness(1.12)}}
+
+/* vensters */
+#laag{position:absolute;inset:0 0 30px;background:#fff6dfc0;display:grid;place-items:center;z-index:20}
+.venster{border:3px solid #0a55dd;border-radius:8px 8px 0 0;background:#fff;box-shadow:6px 8px 0 #0004;min-width:460px;max-width:900px}
+.venster .xp-title{border-radius:4px 4px 0 0}.venster .xb{color:#fff}
+.binnen{padding:20px 24px;text-align:center}
+.duo{display:flex;align-items:center;justify-content:center;gap:22px}
+.duo figure{width:300px}.duo img{width:300px;height:240px;object-fit:cover;border:6px solid #fff;box-shadow:2px 3px 8px #0007}.duo figure:first-child img{transform:rotate(-2deg)}.duo figure:last-child img{transform:rotate(2deg)}
+.duo figcaption{font:700 32px/38px Kinder;margin-top:10px}.duo .als{font:54px Hand;color:#ff2fa0}
+.pak{font:22px/28px Hand;margin:14px 0;padding:6px;background:#ffffb0;border:1px dashed #c0a000}
+.knop{border:3px outset #ffd090;background:linear-gradient(#ffc060,#f58410);color:#fff;font:700 23px/38px Kinder;padding:0 22px;margin:4px;text-shadow:1px 1px #a04000}.knop:active{border-style:inset}.knop.saai{background:#ece9d8;border-color:#fff;color:#333;text-shadow:none}
+.wie-in{display:flex;gap:8px;justify-content:center}.wie-in input{font:700 24px Kinder;padding:6px 10px;border:2px inset #bbb;width:300px;user-select:text}
+.vriendjes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:640px;max-height:270px;overflow:auto;margin:16px 0}
+.vriendjes button{width:92px;padding:5px;border:1px solid #f2cf94;background:#fff6df;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;position:relative}.vriendjes img{width:70px;height:70px;display:block;margin:0 auto 3px}.vriendjes button:hover::after{content:"weg?";position:absolute;inset:0;background:#e01010c0;color:#fff;font:700 24px/100px Kinder}
+.vraag{font:700 27px/34px Kinder;margin-top:12px}.hartjes button{font-size:52px;line-height:58px;color:#ddd;padding:0 5px;text-shadow:1px 1px #888}.hartjes .aan{color:#ff2fa0}
+.krab{display:flex;gap:10px;align-items:center;text-align:left;padding:7px;border-bottom:1px dotted #f0c080;width:620px}.krab img{width:48px;height:48px}.krab b{color:#0a50c0}.krab i{margin-left:auto;color:#ff2fa0;font-style:normal;font-weight:700;white-space:nowrap}.lijst{max-height:400px;overflow:auto;margin-bottom:12px}
+
+/* presentatie */
+#show{position:absolute;inset:0;z-index:10;background:#000}
+#slide{position:absolute;inset:0 0 88px;overflow:hidden}
+.balk{position:absolute;left:0;right:0;bottom:30px;height:58px;background:#ece9d8;border-top:2px solid #fff;display:flex;align-items:center;gap:10px;padding:0 12px}
+.balk img{width:50px;height:50px;border:1px solid #888}.balk small{display:block;color:#666}.balk>div:nth-child(2){width:230px;white-space:nowrap;overflow:hidden}
+.balk button{border:2px outset #fff;background:#ece9d8;padding:5px 14px;font-weight:700;font-size:16px}.balk button:active{border-style:inset}
+.tijdbalk{flex:1;height:24px;border:2px inset #fff;background:#fff;padding:2px}.tijdbalk i{display:block;height:100%;background:repeating-linear-gradient(90deg,#30c030 0 11px,#fff 11px 14px)}.haast .tijdbalk i{background:repeating-linear-gradient(90deg,#f02020 0 11px,#fff 11px 14px)}
+#klok{font-size:28px;width:74px;text-align:center}.haast #klok{color:#e00000;animation:knip2 .5s steps(1) infinite}@keyframes knip2{50%{opacity:.25}}
+.dia{position:absolute;inset:0}
+.dia .foto{position:absolute;border:12px solid #fff;box-shadow:6px 8px 0 #0005;object-fit:cover;object-position:50% 12%}
+.dia h1{position:absolute;font:700 104px/1.05 Kinder;text-align:center;white-space:nowrap;left:50%;transform-origin:0 0}
+.wa{color:#fff}
+.dia .sticker{position:absolute;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:110px;line-height:1;animation:wiebel 1s steps(2) infinite alternate}
+@keyframes wiebel{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.dia .foto{animation:boem .7s steps(9)}.dia h1{animation:vlieg .6s steps(8)}
+@keyframes boem{from{transform:rotate(-540deg) scale(.05)}}@keyframes vlieg{from{margin-top:-420px}}
+.w0{background:linear-gradient(red,orange,yellow,#1c1,#08f,#a0f);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:3px #fff;paint-order:stroke;filter:drop-shadow(5px 5px 0 #000a)}
+.w1{color:#ffe600;-webkit-text-stroke:3px #d00000;filter:drop-shadow(6px 6px 0 #0009)}
+.w2{background:url(img/glitter-roze.gif);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px #fff;filter:drop-shadow(4px 5px 0 #6a0040)}
+.w3{color:#7cf53a;-webkit-text-stroke:3px #0a4a0a;filter:drop-shadow(6px 6px 0 #fff)}
+.w4{background:linear-gradient(#fff,#5ac8ff 45%,#0a3a9a 50%,#8fe0ff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px #001a55;filter:drop-shadow(5px 6px 0 #fff)}
+.bg-hartjes{background:#ff9fd6 radial-gradient(circle,#ffd0ec 22%,transparent 23%) 0 0/70px 70px}
+.bg-geel{background:repeating-conic-gradient(from 0deg at 50% 55%,#ffe600 0 15deg,#ffb400 15deg 30deg)}
+.bg-woestijn{background:linear-gradient(#36b6ff 0 45%,#ffe9a0 45% 47%,#f0b850 47%,#d08a28)}
+.bg-gras{background:linear-gradient(#5ab8ff,#c8ecff 55%,#4fbf2a 55.5%,#1f8a10)}
+.bg-vuur{background:repeating-radial-gradient(circle at 50% 110%,#ff2a00 0 40px,#ff8a00 40px 80px,#ffd400 80px 120px)}
+.bg-roze{background:repeating-linear-gradient(45deg,#ff6ec4 0 36px,#ffb0e0 36px 72px)}
+.bg-water{background:repeating-radial-gradient(ellipse at 50% -20%,#0a8ae0 0 34px,#2ab0f8 34px 68px)}
+.bg-ruimte{background:radial-gradient(#fff 2px,transparent 3px) 0 0/90px 80px,radial-gradient(#ff0 2px,transparent 3px) 40px 33px/130px 110px,linear-gradient(#0a0040,#50107a)}
+.bg-ijs{background:radial-gradient(#fff 5px,transparent 6px) 0 0/80px 80px,radial-gradient(#fff 4px,transparent 5px) 40px 40px/80px 80px,linear-gradient(#2a8ae8,#c8f0ff)}
+.bg-wolken{background:radial-gradient(ellipse,#fff 30%,transparent 32%) 0 0/260px 130px,radial-gradient(ellipse,#e8f6ff 28%,transparent 30%) 130px 70px/260px 130px,#4aa8ff}
+.bg-ruit{background:conic-gradient(#e02020 25%,#fff 0 50%,#e02020 0 75%,#fff 0) 0 0/110px 110px}
+.bg-tegels{background:linear-gradient(#5ab0c0 4px,transparent 4px) 0 0/80px 80px,linear-gradient(90deg,#5ab0c0 4px,#b8f0f0 4px) 0 0/80px 80px}
+.toeter{position:absolute;inset:0;display:grid;place-items:center;font:700 220px Kinder;background:#e00000d8;z-index:5;animation:knip2 .4s steps(1) 5}
+@media (prefers-reduced-motion:reduce){.dia .foto,.dia h1,.sticker,.blinkie,.toeter{animation:none!important}}

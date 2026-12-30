@@ -1,0 +1,126 @@
+# Fotocredits
+
+Alle foto's komen uit [Open Images](https://storage.googleapis.com/openimages/web/index.html) en zijn gemaakt door mensen op Flickr. Licentie: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Ze zijn bijgesneden, verkleind en expres heel crunchy gemaakt.
+
+| Plaatje | Foto | Maker |
+|---|---|---|
+| hamsters-1.jpg | [photo from Unsplash (2074)](https://www.flickr.com/photos/130448072@N02/16777109689/) | [Du Truong](https://www.flickr.com/people/130448072@N02/) |
+| hamsters-2.jpg | [John's Hamster, Crispy](https://www.flickr.com/photos/psycho-pics/3079172298) | [wsilver](https://www.flickr.com/people/psycho-pics/) |
+| hamsters-3.jpg | [Bebop de hamster](https://www.flickr.com/photos/superchango/4376881609) | [Maarten](https://www.flickr.com/people/superchango/) |
+| hamsters-4.jpg | ['Allo](https://www.flickr.com/photos/triniedee/423841057) | [Dangana](https://www.flickr.com/people/triniedee/) |
+| hamsters-5.jpg | [it's the bees knees](https://www.flickr.com/photos/8333977@N07/5522817628) | [A. G.](https://www.flickr.com/people/8333977@N07/) |
+| bananen-1.jpg | [Oh just peel it already!](https://www.flickr.com/photos/darwinbell/298250527) | [darwin Bell](https://www.flickr.com/people/darwinbell/) |
+| bananen-2.jpg | [SAM_0998](https://www.flickr.com/photos/hari_singh/10372058105) | [Hari Singh](https://www.flickr.com/people/hari_singh/) |
+| bananen-3.jpg | [Banana](https://www.flickr.com/photos/stuartwebster/5653913948) | [Stuart Webster](https://www.flickr.com/people/stuartwebster/) |
+| bananen-4.jpg | [Jus de banane](https://www.flickr.com/photos/yann07/20698178046) | [Yann Cœuru](https://www.flickr.com/people/yann07/) |
+| bananen-5.jpg | [What happens when you refrigerate a banana](https://www.flickr.com/photos/clagnut/293615658) | [Richard Rutter](https://www.flickr.com/people/clagnut/) |
+| cactussen-1.jpg | [Cactus](https://www.flickr.com/photos/zscheyge/332557599) | [Holger Zscheyge](https://www.flickr.com/people/zscheyge/) |
+| cactussen-2.jpg | [Tilcara](https://www.flickr.com/photos/lugaresdomundo/2870161445/) | [Luis Esnal](https://www.flickr.com/people/lugaresdomundo/) |
+| cactussen-3.jpg | [Mini Cactus](https://www.flickr.com/photos/phalinn/229046068) | [Phalinn Ooi](https://www.flickr.com/people/phalinn/) |
+| cactussen-4.jpg | [Saguaro Cactus Flower](https://www.flickr.com/photos/kretyen/14095167032) | [Ken Bosma](https://www.flickr.com/people/kretyen/) |
+| cactussen-5.jpg | [jardin exotique - giardino esotico  Pallanca (Bordighera) -  by daniel70mi](https://www.flickr.com/photos/provence___provenza/7394653160) | [Daniel70mi Falciola](https://www.flickr.com/people/provence___provenza/) |
+| koeien-1.jpg | [Swiss Cow](https://www.flickr.com/photos/4yas/3774323199) | [Yasser Alghofily](https://www.flickr.com/people/4yas/) |
+| koeien-2.jpg | [IMG_0027](https://www.flickr.com/photos/protocol7/12915466) | [Niklas Gustavsson](https://www.flickr.com/people/protocol7/) |
+| koeien-3.jpg | [IMG_2780](https://www.flickr.com/photos/andybullock77/2814860138) | [Andy Bullock](https://www.flickr.com/people/andybullock77/) |
+| koeien-4.jpg | [curly coo, Achleanan](https://www.flickr.com/photos/29986007@N08/3863030766) | [oldscratchmax](https://www.flickr.com/people/29986007@N08/) |
+| koeien-5.jpg | [Cow's in the Corn](https://www.flickr.com/photos/26011776@N04/3447227381) | [Pat](https://www.flickr.com/people/26011776@N04/) |
+| kaas-1.jpg | [sweet dreams are made of cheese](https://www.flickr.com/photos/29233640@N07/16989438268) | [Robert Couse-Baker](https://www.flickr.com/people/29233640@N07/) |
+| kaas-2.jpg | [cheeses](https://www.flickr.com/photos/sixteenmilesofstring/343599568) | [Timothy Vollmer](https://www.flickr.com/people/sixteenmilesofstring/) |
+| kaas-3.jpg | [neal's yard dairy](https://www.flickr.com/photos/sashafatcat/3419759910) | [Paul Joseph](https://www.flickr.com/people/sashafatcat/) |
+| kaas-4.jpg | [cheese](https://www.flickr.com/photos/jonnyhunter/393498835) | [Jonny Hunter](https://www.flickr.com/people/jonnyhunter/) |
+| kaas-5.jpg | [IMG_0486.JPG](https://www.flickr.com/photos/betsyweber/3722971774) | [Betsy Weber](https://www.flickr.com/people/betsyweber/) |
+| dinos-1.jpg | [Velocaraptor](https://www.flickr.com/photos/reemul/5676236319) | [Iain A Wanless](https://www.flickr.com/people/reemul/) |
+| dinos-2.jpg | [Tabata push-ups](https://www.flickr.com/photos/tbisaacs/17233003251) | [Travis Isaacs](https://www.flickr.com/people/tbisaacs/) |
+| dinos-3.jpg | [final1430083808770](https://www.flickr.com/photos/fegavronski/16659098964) | [Felipe Gavronski](https://www.flickr.com/people/fegavronski/) |
+| dinos-4.jpg | [26122013 131619 ZGZ 0151](https://www.flickr.com/photos/10352740@N03/11782417235) | [Turol Jones, un artista de cojones](https://www.flickr.com/people/10352740@N03/) |
+| dinos-5.jpg | [Dino tradition continues](https://www.flickr.com/photos/dan4th/5290968023/in/photostream/) | [Dan4th Nicholas](https://www.flickr.com/people/dan4th/) |
+| eieren-1.jpg | [who cares. :)](https://www.flickr.com/photos/alltl/6037290559) | [suze sal](https://www.flickr.com/people/alltl/) |
+| eieren-2.jpg | [Large to small eggs. Jurong Bird Park, Singapore.](https://www.flickr.com/photos/skinofstars/12196069063) | [Kevin Carmody](https://www.flickr.com/people/skinofstars/) |
+| eieren-3.jpg | [grace hard boiled some already hardboiled eggs. this produced undesirable results.](https://www.flickr.com/photos/sixteenmilesofstring/6576126499) | [Timothy Vollmer](https://www.flickr.com/people/sixteenmilesofstring/) |
+| eieren-4.jpg | [Pretty colored huevos. #farmfresh #eggs #grainfree #freerange #local #pastel #colors](https://www.flickr.com/photos/yvonsita/15969865412) | [Yvonne Esperanza](https://www.flickr.com/people/yvonsita/) |
+| eieren-5.jpg | [Fried eggs](https://www.flickr.com/photos/minnellium/16567188861) | [Dave Haygarth](https://www.flickr.com/people/minnellium/) |
+| flamingos-1.jpg | [Pink Flamingo](https://www.flickr.com/photos/thowra/561663424) | [Thowra_uk](https://www.flickr.com/people/thowra/) |
+| flamingos-2.jpg | [IMG_8907_w800_h800](https://www.flickr.com/photos/drbartje/5023485772) | [Bart Rousseau](https://www.flickr.com/people/drbartje/) |
+| flamingos-3.jpg | [鳥](https://www.flickr.com/photos/yto/3275718983) | [Tatsuo Yamashita](https://www.flickr.com/people/yto/) |
+| flamingos-4.jpg | [zoo_sp_2011-54.jpg](https://www.flickr.com/photos/fjarabeck/6019319505) | [F J Jarabeck](https://www.flickr.com/people/fjarabeck/) |
+| flamingos-5.jpg | [Wild flamingos flying in formation](https://www.flickr.com/photos/walter_rw/19416754235) | [Walter Rodriguez](https://www.flickr.com/people/walter_rw/) |
+| patat-1.jpg | [Vegan food @ De Plak, Nijmegen](https://www.flickr.com/photos/suzettesuzette/4696871441) | [Suzette - www.suzette.nu](https://www.flickr.com/people/suzettesuzette/) |
+| patat-2.jpg | [IMG_5250](https://www.flickr.com/photos/accidentalhedonist/8429370921) | [Kate Hopkins](https://www.flickr.com/people/accidentalhedonist/) |
+| patat-3.jpg | [pomfrit](https://www.flickr.com/photos/105392694@N02/13423383565) | [Ivana Sokolović](https://www.flickr.com/people/105392694@N02/) |
+| patat-4.jpg | [PatatiPatata Poutine](https://www.flickr.com/photos/bokchoi-snowpea/4623917011) | [snowpea&amp;bokchoi](https://www.flickr.com/people/bokchoi-snowpea/) |
+| patat-5.jpg | [Carbohydrate](https://www.flickr.com/photos/shirokazan/9382855865) | [ㇹヮィㇳ](https://www.flickr.com/people/shirokazan/) |
+| kabouters-1.jpg | [lensbaby look gnome](https://www.flickr.com/photos/kpen/4709980519) | [Kristin Charles-Scaringi](https://www.flickr.com/people/kpen/) |
+| kabouters-2.jpg | [My friend has a family of gnomes living in her backyard.](https://www.flickr.com/photos/jenny8lee/4863579468) | [Jennifer 8. Lee](https://www.flickr.com/people/jenny8lee/) |
+| kabouters-3.jpg | [dirty old gnome](https://www.flickr.com/photos/77799978@N00/4495183497) | [Ryan Vaarsi](https://www.flickr.com/people/77799978@N00/) |
+| kabouters-4.jpg | [Boivin 3](https://www.flickr.com/photos/nikboi/8065853662) | [Nik](https://www.flickr.com/people/nikboi/) |
+| kabouters-5.jpg | [fishing gnome](https://www.flickr.com/photos/29278394@N00/26968057) | [normanack](https://www.flickr.com/people/29278394@N00/) |
+| goudvissen-1.jpg | [1007](https://www.flickr.com/photos/basykes/8504810412) | [Bev Sykes](https://www.flickr.com/people/basykes/) |
+| goudvissen-2.jpg | [my new fish](https://www.flickr.com/photos/gabrielsaldana/2712222942) | [Gabriel Saldana](https://www.flickr.com/people/gabrielsaldana/) |
+| goudvissen-3.jpg | [IMGP0635](https://www.flickr.com/photos/kkoriyama/4468589765) | [kkoriyama](https://www.flickr.com/people/kkoriyama/) |
+| goudvissen-4.jpg | [Taking Jeff to Roger's](https://www.flickr.com/photos/wetwebwork/3281159562) | [wetwebwork](https://www.flickr.com/people/wetwebwork/) |
+| goudvissen-5.jpg | [goldfish](https://www.flickr.com/photos/sayot/15056114709) | [sayot](https://www.flickr.com/people/sayot/) |
+| maan-1.jpg | [Daytime Moon](https://www.flickr.com/photos/drgbb/1697633931) | [George Bannister](https://www.flickr.com/people/drgbb/) |
+| maan-2.jpg | [Total Moon Eclipse](https://www.flickr.com/photos/jfraire/5279909498) | [julio_f](https://www.flickr.com/people/jfraire/) |
+| maan-3.jpg | [05.15.14](https://www.flickr.com/photos/jelynn/14231472481) | [jelynnc](https://www.flickr.com/people/jelynn/) |
+| maan-4.jpg | [Solstice Lunar Eclipse](https://www.flickr.com/photos/brh_images/5279376761) | [brh_images](https://www.flickr.com/people/brh_images/) |
+| maan-5.jpg | [Moon illusion / Photography by REMIBRIDOT on Flickr #nature #moon #illusion - @nature](https://www.flickr.com/photos/wicker-furniture/10066876653) | [Wicker Paradise](https://www.flickr.com/people/wicker-furniture/) |
+| octopussen-1.jpg | [Octopus](https://www.flickr.com/photos/oatsy40/6703382939) | [oatsy40](https://www.flickr.com/people/oatsy40/) |
+| octopussen-2.jpg | [Engulf](https://www.flickr.com/photos/davefayram/3822642958) | [Dave Fayram](https://www.flickr.com/people/davefayram/) |
+| octopussen-3.jpg | [Barcelona, October 2005](https://www.flickr.com/photos/cs-jay/179969526) | [Christian Jensen](https://www.flickr.com/people/cs-jay/) |
+| octopussen-4.jpg | [octopus-IMG_0199](https://www.flickr.com/photos/el_cajon_yacht_club/14844404284) | [el cajon yacht club](https://www.flickr.com/people/el_cajon_yacht_club/) |
+| octopussen-5.jpg | [Octopus modified via Creative Commons derivative license](https://www.flickr.com/photos/bruceclay/4832608782) | [Bruce Clay, Inc](https://www.flickr.com/people/bruceclay/) |
+| pinguins-1.jpg | [World Penguin Day](https://www.flickr.com/photos/cmichel67/15711771903) | [Christopher Michel](https://www.flickr.com/people/cmichel67/) |
+| pinguins-2.jpg | [Penguin](https://www.flickr.com/photos/126394283@N04/14751044137) | [Lindsey Prowse](https://www.flickr.com/people/126394283@N04/) |
+| pinguins-3.jpg | [march of the penguins](https://www.flickr.com/photos/hotrodhomepage/30461382) | [Geoffrey Chandler](https://www.flickr.com/people/hotrodhomepage/) |
+| pinguins-4.jpg | [Gentoo Penguin with Rock](https://www.flickr.com/photos/csakkarin/17601913020) | [Alasdair](https://www.flickr.com/people/csakkarin/) |
+| pinguins-5.jpg | [IMG_9340](https://www.flickr.com/photos/sweetlikepete/4282675723) | [Peter Bodechtel](https://www.flickr.com/people/sweetlikepete/) |
+| duiven-1.jpg | [An amazing 'Pink' Pigeon just landed on our windowsill](https://www.flickr.com/photos/62766743@N07/6865185176) | [Carl Milner](https://www.flickr.com/people/62766743@N07/) |
+| duiven-2.jpg | [Loose formation fly-by](https://www.flickr.com/photos/dmrcollection/3240058230/) | [mill56](https://www.flickr.com/people/dmrcollection/) |
+| duiven-3.jpg | [Honolulu, Hawai'i](https://www.flickr.com/photos/oggiedog/5423675881) | [Herb Neufeld](https://www.flickr.com/people/oggiedog/) |
+| duiven-4.jpg | [Venice Pigeons](https://www.flickr.com/photos/johnleach/16342280115) | [John Leach](https://www.flickr.com/people/johnleach/) |
+| duiven-5.jpg | [Pigeon Bagel Party](https://www.flickr.com/photos/librarianavengers/2401244409) | [Erica Firment](https://www.flickr.com/people/librarianavengers/) |
+| pizza-1.jpg | [Pizza Hawaiana](https://www.flickr.com/photos/elgrandee/2381100622) | [El Gran Dee](https://www.flickr.com/people/elgrandee/) |
+| pizza-2.jpg | [The pizza and wine diet](https://www.flickr.com/photos/ammichaels/10012172384) | [cheeseslave](https://www.flickr.com/people/ammichaels/) |
+| pizza-3.jpg | [Settebello  12](https://www.flickr.com/photos/lafoodie/14994002477) | [L.A. Foodie](https://www.flickr.com/people/lafoodie/) |
+| pizza-4.jpg | [Kickin Chicken #Pizza #trademarkpizzacompany #brianpick #teamlunch #thursdaylunch](https://www.flickr.com/photos/raybouk/16051918921) | [Ray Bouknight](https://www.flickr.com/people/raybouk/) |
+| pizza-5.jpg | [The Big Benito](https://www.flickr.com/photos/jocelynanderson/3583365042) | [Jocelyn Anderson](https://www.flickr.com/people/jocelynanderson/) |
+| haaien-1.jpg | [Tiger Shark!](https://www.flickr.com/photos/miusam/466952794) | [Miusam CK](https://www.flickr.com/people/miusam/) |
+| haaien-2.jpg | [100_1631](https://www.flickr.com/photos/yvonne_n_1968/542453357) | [yvonne n](https://www.flickr.com/people/yvonne_n_1968/) |
+| haaien-3.jpg | [Shark](https://www.flickr.com/photos/leszekleszczynski/15447205451) | [Leszek Leszczynski](https://www.flickr.com/people/leszekleszczynski/) |
+| haaien-4.jpg | [2015-01-03 15.02.17-2](https://www.flickr.com/photos/midnightcomm/15566496614) | [midnightcomm](https://www.flickr.com/people/midnightcomm/) |
+| haaien-5.jpg | [Whale Shark Diving](https://www.flickr.com/photos/marcelekkel/4804271144) | [Marcel Ekkel](https://www.flickr.com/people/marcelekkel/) |
+| slakken-1.jpg | [Snail on the move](https://www.flickr.com/photos/andyhay/2859432137) | [Andy Hay](https://www.flickr.com/people/andyhay/) |
+| slakken-2.jpg | [Milo the Lawn Mollusk](https://www.flickr.com/photos/pondapple/9404889317) | [Bob Peterson](https://www.flickr.com/people/pondapple/) |
+| slakken-3.jpg | [Snail Trail](https://www.flickr.com/photos/kelvynskee/4147499330) | [Kelvyn Skee](https://www.flickr.com/people/kelvynskee/) |
+| slakken-4.jpg | [Small snail in a shell](https://www.flickr.com/photos/63258847@N02/8435361474) | [Dustin Iskandar](https://www.flickr.com/people/63258847@N02/) |
+| slakken-5.jpg | [snail](https://www.flickr.com/photos/mozzercork/146787892) | [mozzercork](https://www.flickr.com/people/mozzercork/) |
+| sneeuwpoppen-1.jpg | [My Swiss Son](https://www.flickr.com/photos/herval/88625197) | [herval](https://www.flickr.com/people/herval/) |
+| sneeuwpoppen-2.jpg | [Impending Doom](https://www.flickr.com/photos/barkbud/2803924349) | [bark](https://www.flickr.com/people/barkbud/) |
+| sneeuwpoppen-3.jpg | [Urban Snowman](https://www.flickr.com/photos/laffy4k/67828483) | [chrismetcalfTV](https://www.flickr.com/people/laffy4k/) |
+| sneeuwpoppen-4.jpg | [Snow reptile](https://www.flickr.com/photos/islandjoe/3226240019) | [islandjoe](https://www.flickr.com/people/islandjoe/) |
+| sneeuwpoppen-5.jpg | [Snowbird](https://www.flickr.com/photos/azrainman/2102457195) | [Mark Rain](https://www.flickr.com/people/azrainman/) |
+| sokken-1.jpg | [2 Paar Kuschelsocken mit ABS-Noppen von Tchibo](https://www.flickr.com/photos/baynado/15521988308) | [Sammy Zimmermanns](https://www.flickr.com/people/baynado/) |
+| sokken-2.jpg | [dream in blue ;-) (2)](https://www.flickr.com/photos/nightrose/383767876) | [Lydia Pintscher](https://www.flickr.com/people/nightrose/) |
+| sokken-3.jpg | [Diagonal lace socks finished. Next, please! #iloveknittingtoesup](https://www.flickr.com/photos/melindasutton/8064637176) | [Melinda](https://www.flickr.com/people/melindasutton/) |
+| sokken-4.jpg | [#socks #maximintegrated](https://www.flickr.com/photos/milesgehm/17001490381) | [Miles Gehm](https://www.flickr.com/people/milesgehm/) |
+| sokken-5.jpg | [Unintended intersections.](https://www.flickr.com/photos/79017140@N08/14121777726) | [Viv Caruna](https://www.flickr.com/people/79017140@N08/) |
+| wc-1.jpg | [每天早上到公司上厕所，最开心的莫过于推开厕所门看到「打扫的干干净净没有异味通体闪烁着陶瓷细腻质感并且荡着一汪清洁液碧水」的马桶 #愉悦的心#](https://www.flickr.com/photos/tommyzhou/8210071219) | [Matt Zhou](https://www.flickr.com/people/tommyzhou/) |
+| wc-2.jpg | [Hung Up](https://www.flickr.com/photos/jurvetson/512412202) | [Steve Jurvetson](https://www.flickr.com/people/jurvetson/) |
+| wc-3.jpg | [W.C. UI](https://www.flickr.com/photos/maguisso/1046347976) | [Luis Villa del Campo](https://www.flickr.com/people/maguisso/) |
+| wc-4.jpg | [Philadelphia, PA](https://www.flickr.com/photos/jasonparis/3623831113) | [JasonParis](https://www.flickr.com/people/jasonparis/) |
+| wc-5.jpg | [Bleached](https://www.flickr.com/photos/geyergus/12632321603) | [Gus](https://www.flickr.com/people/geyergus/) |
+| tractors-1.jpg | [Blue Tractor](https://www.flickr.com/photos/dwilliss/8001783802/) | [David Williss](https://www.flickr.com/people/dwilliss/) |
+| tractors-2.jpg | [IMG_3089.JPG](https://www.flickr.com/photos/feesta/2812256189) | [Jeff Easter](https://www.flickr.com/people/feesta/) |
+| tractors-3.jpg | [new holland tractor](https://www.flickr.com/photos/dannyboymalinga/4876911776) | [Dan Davison](https://www.flickr.com/people/dannyboymalinga/) |
+| tractors-4.jpg | [Plough to Propeller 1 October 06-53](https://www.flickr.com/photos/mdpettitt/269508887) | [Martin Pettitt](https://www.flickr.com/people/mdpettitt/) |
+| tractors-5.jpg | [oiseaux de mer / oiseaux de terre](https://www.flickr.com/photos/olibac/21570484858) | [OliBac](https://www.flickr.com/people/olibac/) |
+| vulkanen-1.jpg | [tungurahua_taschler_volcano nasa](https://www.flickr.com/photos/27483745@N03/4396120631) | [Lostinawave](https://www.flickr.com/people/27483745@N03/) |
+| vulkanen-2.jpg | [Hornitos lato Sud](https://www.flickr.com/photos/desmoheart/1999559141) | [Giuseppe](https://www.flickr.com/people/desmoheart/) |
+| vulkanen-3.jpg | [Another angle on Mount Fuji](https://www.flickr.com/photos/robertpaulyoung/188026792) | [Robert Young](https://www.flickr.com/people/robertpaulyoung/) |
+| vulkanen-4.jpg | [Santiaguito](https://www.flickr.com/photos/colinroots/292449236) | [Colin Meusel](https://www.flickr.com/people/colinroots/) |
+| vulkanen-5.jpg | [IMG_0544](https://www.flickr.com/photos/fchelaru/11890734153) | [Florin Chelaru](https://www.flickr.com/people/fchelaru/) |
+| fietsen-1.jpg | [Shelby, After the Snows (New York, NY)](https://www.flickr.com/photos/takomabibelot/5465309662) | [takomabibelot](https://www.flickr.com/people/takomabibelot/) |
+| fietsen-2.jpg | [Bike parking as far as the eye can see](https://www.flickr.com/photos/dougletterman/14392635870) | [Doug Letterman](https://www.flickr.com/people/dougletterman/) |
+| fietsen-3.jpg | [Yahoo bike spotted in SF mission](https://www.flickr.com/photos/sh1mmer/3922877636) | [Tom Hughes-Croucher](https://www.flickr.com/people/sh1mmer/) |
+| fietsen-4.jpg | [SanFrancisco A city of bicycles](https://www.flickr.com/photos/davebloggs007/14902565371) | [Thank you for visiting my page](https://www.flickr.com/people/davebloggs007/) |
+| fietsen-5.jpg | [undefined](https://www.flickr.com/photos/rdmarsh/8289650934) | [David Marsh](https://www.flickr.com/people/rdmarsh/) |
