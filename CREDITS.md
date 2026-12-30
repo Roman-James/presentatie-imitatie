@@ -226,6 +226,7 @@ Echte stemmen, ingekort, van Wikimedia Commons:
 |---|---|---|---|
 | Dracula | [Dracula trailer (1931)](https://commons.wikimedia.org/wiki/File:Dracula_trailer_(1931).webm) | Realart Pictures | Publiek domein |
 | Michael Jackson | [White House speech 1984](https://commons.wikimedia.org/wiki/File:Michael_Jackson_White_House_speech_1984.webm) | Yovt (uploader) | Publiek domein |
+| Barack Obama | [State of the Union, 25 januari 2011](https://commons.wikimedia.org/wiki/File:State_of_the_Union_Address_(January_25,_2011)_Barack_Obama_(WhiteHouse.gov).ogg) | Het Witte Huis | Publiek domein |
 | John F. Kennedy | [Inaugurele rede, 1961](https://github.com/ggml-org/whisper.cpp/tree/master/samples) | Amerikaanse overheid | Publiek domein |
 | Albert Einstein | [Voice of Albert Einstein](https://commons.wikimedia.org/wiki/File:03_ALBERT_EINSTEIN.ogg) | Radio Universidad Nacional de La Plata | CC BY-SA 3.0 (dit geluid ook) |
 
