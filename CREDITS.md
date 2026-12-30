@@ -218,6 +218,17 @@ De plaatjes in `img/los/` zijn uitgeknipt uit de foto's hierboven en vallen onde
 
 Bowlby One, Mystery Quest, Emilys Candy en Righteous (SIL Open Font License, zie `fonts/`).
 
+## Muziek
+
+Alle muziek is van Kevin MacLeod ([incompetech.com](https://incompetech.com)), licentie [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Het volume is aangepast en de laatste twee zijn ingekort.
+
+| Waar | Nummer |
+|---|---|
+| Menu en stand | Funk Game Loop |
+| Rad en klaarstaan | Wah Game Loop |
+| Als het rad draait | Scheming Weasel (faster version) |
+| Winnaar | Winner Winner! |
+
 ## Geluid
 
 Echte stemmen, ingekort, van Wikimedia Commons:
@@ -247,22 +258,22 @@ Deze kaarten spelen een kort fragment af met de speler van YouTube zelf. De film
 | Cactussen | [Playing the cactus](https://www.youtube.com/watch?v=QVjwEmzxy_w&t=0s) | Doug Hammer |
 | Flamingo's | [Greater flamingo sound, flamingo call](https://www.youtube.com/watch?v=TK_9z6mXaOk&t=2s) | Happy PonyTail |
 | Tuinkabouters | [Kabouter Plop - Kabouterdans](https://www.youtube.com/watch?v=qhBVYe5nB54&t=97s) | Kabouter Plop |
-| De maan | [One small step for man one giant leap for mankind audio](https://www.youtube.com/watch?v=kY4iToWbTcE&t=0s) | Wyatt Person |
+| De maan | [Neil Armstrong's first words on the moon](https://www.youtube.com/watch?v=qEM_h5WbFks&t=17s) | dmh359 |
 | Pinguïns | [Penguin funny donkey hee-haw call! Watch to the end!](https://www.youtube.com/watch?v=ZTmA9Q7IruU&t=31s) | Casper Badenhorst |
 | Duiven | [Close up of wood pigeon cooing 23.04.19](https://www.youtube.com/watch?v=NCd-RyQZJrs&t=7s) | angnatur |
 | Fietsen | [Bicycle Bell Sound Effect](https://www.youtube.com/watch?v=sZQxTTepbv4&t=0s) | GFX Sounds |
 | Louis van Gaal | [Louis van gaal -ben ik nou zo slim of jij zo dom](https://www.youtube.com/watch?v=2dchzuO4aY0&t=14s) | aDrunkenPlayer |
 | Max Verstappen | ["That Was Simply Lovely"🥰🦁- Sao Paulo Grand Prix 2024 #maxverstappen](https://www.youtube.com/watch?v=WYKmeyVf2a0&t=12s) | Piston |
-| Britney Spears | [Britney Spears Interview, MTV Awards Rehearsal](https://www.youtube.com/watch?v=3LaOAlJ6khg&t=0s) | AP Archive |
+| Britney Spears | [RARE: Britney Spears - Radio Interview 1999 - Legendado](https://www.youtube.com/watch?v=48MR-P9yi5M&t=34s) | Britney Pulse |
 | Snoop Dogg | [Snoop Dogg.. I wanna thank me.](https://www.youtube.com/watch?v=wGRF3GQ4Wdk&t=0s) | LATINA INCA |
-| Borat | [a 'NOT' Joke - Borat](https://www.youtube.com/watch?v=tRqtTDJGAPM&t=39s) | Bohollywood |
+| Borat | [The Borat "NOT" Joke](https://www.youtube.com/watch?v=eCmk_hY5smY&t=39s) | Ryabeisaacub |
 | André Hazes | [Outtake documentaire 'Zij gelooft in Mij'](https://www.youtube.com/watch?v=QNqBf9jhO78&t=0s) | André Hazes |
 | Paris Hilton | ["That's Hot" - The Simple Life](https://www.youtube.com/watch?v=M9Z8qjK-bcM&t=0s) | swim100278 |
 | Mr. Bean | [Mr Bean’s Unexpected Art Gallery Speech! 🎨 - Bean: the Movie - Mr Bean](https://www.youtube.com/watch?v=PWH2MEDkf8c&t=39s) | Mr Bean |
 | Jack Sparrow | [Every time Jack Sparrow said savvy](https://www.youtube.com/watch?v=TEYoe7MuFUE&t=0s) | Every Timer |
-| Darth Vader | [Star Wars Episode V: The Empire Strikes Back - “No, I am your father”](https://www.youtube.com/watch?v=zVNkYuZjiTQ&t=0s) | BigGeek2256 |
+| Darth Vader | [Darth Vader - I am Your Father](https://www.youtube.com/watch?v=S77QDWndegI&t=0s) | ShortVidClips // SVC |
 | Super Mario | [Charles Martinet // Personal Message - "It's a-me, Mario!"](https://www.youtube.com/watch?v=FJU0QOotqGA&t=0s) | Marwan Elgamal |
-| Yoda | [Do. Or do not. There is no try. Yoda (Star wars)](https://www.youtube.com/watch?v=p_tYQRP4QWM&t=2s) | YourASlaveWakeUp |
+| Yoda | [YODA QUOTE: DO, OR DO NOT. THERE IS NO TRY. Empire Strikes Back Yoda training Luke, with subtitles](https://www.youtube.com/watch?v=Z1h7HzVCdvI&t=29s) | Bee on Fire - Motivational and Inspiring Nectar |
 | Rapper Sjors | [Rapper Sjors is Boos](https://www.youtube.com/watch?v=S6raYu0yK4M&t=85s) | BrandNEW |
 | Geert Wilders | [Wilders schoffeert Rutte: ''Doe eens normaal man!''](https://www.youtube.com/watch?v=71p_vU90__k&t=44s) | DutchProgramm |
 

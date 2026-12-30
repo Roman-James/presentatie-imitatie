@@ -10,15 +10,41 @@ const MODI={
  trein:{naam:"Sneltrein",uitleg:"1 minuut, slides gaan vanzelf",beeld:"verstappen"}};
 
 /* ---------- geluid ---------- */
-let ac,aan=true;
-const toon=(f,d=.1,v=.05,t=0,s="square",naar)=>{if(!aan)return;try{ac??=new AudioContext();if(ac.state==="suspended")ac.resume();const o=ac.createOscillator(),g=ac.createGain(),b=ac.currentTime+t;o.type=s;o.frequency.setValueAtTime(f,b);if(naar)o.frequency.exponentialRampToValueAtTime(naar,b+d);g.gain.setValueAtTime(v,b);g.gain.exponentialRampToValueAtTime(.0001,b+d);o.connect(g).connect(ac.destination);o.start(b);o.stop(b+d)}catch{}};
-const ruis=(d,v,t=0,hz=1500)=>{if(!aan)return;try{ac??=new AudioContext();const b=ac.createBuffer(1,ac.sampleRate*d,ac.sampleRate),x=b.getChannelData(0);for(let i=0;i<x.length;i++)x[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/x.length);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();f.type="bandpass";f.frequency.value=hz;g.gain.value=v;s.buffer=b;s.connect(f).connect(g).connect(ac.destination);s.start(ac.currentTime+t)}catch{}};
+let ac,aan=true,meester;
+/* de schuif regelt alles: piepjes, stemmen, fragmenten en muziek */
+const KLANK={vol:.8,muziek:true,...(()=>{try{return JSON.parse(localStorage.getItem("presentatie-imitatie-geluid"))}catch{}})()};aan=KLANK.vol>0;
+const uitgang=()=>{ac??=new AudioContext();if(!meester){meester=ac.createGain();meester.connect(ac.destination)}meester.gain.value=KLANK.vol;return meester};
+const toon=(f,d=.1,v=.05,t=0,s="square",naar)=>{if(!aan)return;try{uitgang();if(ac.state==="suspended")ac.resume();const o=ac.createOscillator(),g=ac.createGain(),b=ac.currentTime+t;o.type=s;o.frequency.setValueAtTime(f,b);if(naar)o.frequency.exponentialRampToValueAtTime(naar,b+d);g.gain.setValueAtTime(v,b);g.gain.exponentialRampToValueAtTime(.0001,b+d);o.connect(g).connect(meester);o.start(b);o.stop(b+d)}catch{}};
+const ruis=(d,v,t=0,hz=1500)=>{if(!aan)return;try{uitgang();const b=ac.createBuffer(1,ac.sampleRate*d,ac.sampleRate),x=b.getChannelData(0);for(let i=0;i<x.length;i++)x[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/x.length);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();f.type="bandpass";f.frequency.value=hz;g.gain.value=v;s.buffer=b;s.connect(f).connect(g).connect(meester);s.start(ac.currentTime+t)}catch{}};
 const geluid={overgang(){[()=>ruis(.6,.35),()=>toon(1800,.35,.05,0,"sawtooth",200),()=>toon(180,.4,.07,0,"sine",700),()=>{for(let i=0;i<8;i++)ruis(.04,.3,i*.07,3000)}][Math.random()*4|0]()},piep:()=>toon(900,.12,.06),alarm:()=>[0,.35,.7].forEach(t=>toon(170,.3,.12,t,"sawtooth")),applaus(){for(let i=0;i<45;i++)ruis(.05,.25,Math.random()*1.6,900+Math.random()*2500)},tada:()=>[523,659,784,1047].forEach((f,i)=>toon(f,.3,.05,i*.1)),klik:()=>toon(700,.06,.04)};
 
 /* elk karakter en onderwerp heeft een geluidje: geluid/<id>.mp3 */
 const clip=new Audio();clip.preload="auto";
-const laatHoren=id=>{if(!aan)return;clip.src=`geluid/${id}.mp3`;clip.play().catch(()=>{})};
+const laatHoren=id=>{if(!aan)return;clip.volume=KLANK.vol*.7;clip.src=`geluid/${id}.mp3`;clip.play().catch(()=>{})};
 addEventListener("pointerdown",()=>{if(clip.src)return;clip.src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";clip.play().catch(()=>{})},{once:true});
+
+/* fragmenten van YouTube even hard maken: 4e getal bij film in data.js */
+const regelVolume=(f,v=60)=>{f.dataset.vol=v;f.contentWindow?.postMessage(JSON.stringify({event:"command",func:"setVolume",args:[Math.round(v*KLANK.vol)]}),"*")};
+
+/* ---------- muziek ----------
+   Vier nummers van Kevin MacLeod. Welke je hoort hangt af van het scherm, en ze lopen in elkaar over.
+   Praat er iemand, dan gaat de muziek zachter. Tijdens een presentatie is het stil. */
+const MUZIEK={menu:.42,klaar:.42,draaien:.6,winnaar:.55},NUMMERS={};
+const nummer=()=>{const k=$("#scherm").className,t=$("#stage").classList;if(!$("#show").hidden)return"";if(t.contains("draait"))return"draaien";if(k==="s-einde")return"winnaar";if(k==="s-klaar"||k==="s-rad")return"klaar";return"menu"};
+function speelNummer(k){const n=NUMMERS[k]??={nu:0};if(n.klaar||n.bezig)return n;n.bezig=true;
+ if(location.protocol.startsWith("http"))fetch(`muziek/${k}.mp3`).then(r=>r.arrayBuffer()).then(b=>{uitgang();return ac.decodeAudioData(b)}).then(b=>{n.buffer=b;n.klaar=true}).catch(()=>{});
+ else{n.audio=new Audio(`muziek/${k}.mp3`);n.audio.loop=true;n.klaar=true}return n}
+function mengMuziek(){if(!mengMuziek.mag)return;const wil=KLANK.muziek&&KLANK.vol&&!document.hidden?nummer():"",praat=!clip.paused&&clip.src.includes("geluid/")||!!document.querySelector("iframe");
+ if(wil)speelNummer(wil);
+ for(const k in NUMMERS){const n=NUMMERS[k],doel=k===wil?MUZIEK[k]*(praat?.12:1):0;if(!n.klaar)continue;
+  if(doel&&!n.speelt){n.speelt=true;n.nu=0;if(n.audio)n.audio.play().catch(()=>n.speelt=false);else{n.g=ac.createGain();n.g.gain.value=0;n.g.connect(uitgang());n.bron=ac.createBufferSource();n.bron.buffer=n.buffer;n.bron.loop=true;n.bron.connect(n.g);n.bron.start(0,n.plek||0);n.sinds=ac.currentTime-(n.plek||0)}}
+  if(!n.speelt)continue;n.nu+=(doel-n.nu)*(doel<n.nu?.3:.14);
+  if(n.audio)n.audio.volume=Math.min(1,n.nu*KLANK.vol);else n.g.gain.setTargetAtTime(n.nu,ac.currentTime,.05);
+  if(!doel&&n.nu<.01){n.speelt=false;if(n.audio)n.audio.pause();else{n.plek=k==="menu"||k==="klaar"?(ac.currentTime-n.sinds)%n.buffer.duration:0;n.bron.stop();n.g.disconnect()}if(n.audio&&(k==="draaien"||k==="winnaar"))n.audio.currentTime=0}}}
+setInterval(mengMuziek,100);
+for(const e of["pointerdown","keydown"])addEventListener(e,()=>{mengMuziek.mag=true;try{uitgang();ac.resume()}catch{}},{once:true});
+function zetVolume(v){KLANK.vol=v;aan=v>0;if(meester)meester.gain.value=v;clip.volume=v*.7;if(!aan)clip.pause();document.querySelectorAll("iframe[data-vol]").forEach(f=>regelVolume(f,+f.dataset.vol));schrijf(OPSLAG+"-geluid",KLANK);toonKlank()}
+function toonKlank(){$("[data-doe=geluid]").setAttribute("aria-pressed",aan);$("[data-doe=muziek]").setAttribute("aria-pressed",KLANK.muziek);const r=$("#volume");r.value=KLANK.vol*100;r.style.setProperty("--v",KLANK.vol*100+"%")}
 
 /* ---------- bouwstenen ---------- */
 const pas=()=>{const iw=document.documentElement.clientWidth,ih=document.documentElement.clientHeight,st=$("#stage"),mob=ih>iw*1.02,B=mob?480:1280,H=mob?Math.max(860,480*ih/iw):720,k=Math.min(iw/B,ih/H);st.classList.toggle("mob",mob);document.body.classList.toggle("mobiel",mob);st.style.width=B+"px";st.style.height=H+"px";st.style.transform=`scale(${k}) translate(-50%,-50%)`};addEventListener("resize",pas);pas();
@@ -55,24 +81,25 @@ function home(){S.actief=false;const O=hussel(doetMee(PRESENTATIES)),K=hussel(do
 /* echt fragment: film:["youtube-id", van, tot] in data.js; zonder internet klinkt geluid/<id>.mp3 */
 const heeftFilm=x=>x.film&&location.protocol.startsWith("http")&&navigator.onLine;
 function geluidje(x){if(!heeftFilm(x)){const b=druk("hoor",()=>laatHoren(x.id),"♪");b.speel=()=>laatHoren(x.id);return b}
- const [id,van,tot]=x.film,e=div("tv"),knop=druk("hoor",()=>start(),"►"),stil=()=>e.replaceChildren(maak("img",{src:PERSONAGES.includes(x)?`img/wie/${x.id}.jpg`:dfoto(x,1),alt:""}),knop);knop.setAttribute("aria-label","Fragment afspelen");
+ const [id,van,tot,hard]=x.film,e=div("tv"),knop=druk("hoor",()=>start(),"►"),stil=()=>e.replaceChildren(maak("img",{src:PERSONAGES.includes(x)?`img/wie/${x.id}.jpg`:dfoto(x,1),alt:""}),knop);knop.setAttribute("aria-label","Fragment afspelen");
  function start(){clip.pause();const f=maak("iframe",{src:`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&start=${van}&end=${tot}&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`,allow:"autoplay; encrypted-media; fullscreen",title:x.naam,referrerPolicy:"strict-origin-when-cross-origin"});
-  const hoor=m=>{if(!f.isConnected)return removeEventListener("message",hoor);if(m.source!==f.contentWindow)return;try{const d=JSON.parse(m.data);if(d.info?.playerState===0){removeEventListener("message",hoor);stil()}}catch{}};
-  addEventListener("message",hoor);f.onload=()=>f.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}',"*");e.replaceChildren(f)}
+  const hoor=m=>{if(!f.isConnected)return removeEventListener("message",hoor);if(m.source!==f.contentWindow)return;try{const d=JSON.parse(m.data);if(d.event==="onReady"||d.event==="initialDelivery"||d.info?.playerState===1||d.info?.playerState===-1)regelVolume(f,hard);if(d.info?.playerState===0){removeEventListener("message",hoor);stil()}}catch{}};
+  addEventListener("message",hoor);f.onload=()=>f.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}',"*");f.dataset.vol=hard??60;e.replaceChildren(f)}
  e.speel=()=>{if(aan)start()};stil();return e}
 /* een kaart in het groot, met geluid en bij onderwerpen de presentatie */
 function groot(x,aanuit){const g=geluidje(x),r=[g],o=div("raak heel",kaart(x,{r:-3,groot:1.35})),weg=()=>{clip.pause();o.remove()};
  if(PRESENTATIES.includes(x))r.push(oval("Bekijk presentatie",async()=>{clip.pause();$("#scherm").inert=true;o.remove();await diavoorstelling({P:x,speler:"jij",kijk:true,geluid});$("#scherm").inert=false},"smal"));
  if(aanuit){const k=pil("",()=>{aanuit();z()},"breed"),z=()=>{const mee=!S.uit.includes(x.id);k.firstChild.textContent=mee?"Doet mee":"Doet niet mee";k.classList.toggle("aan",mee)};z();r.push(k)}
  r.push(pil("Sluiten",weg));o.append(div("",...r));o.onclick=e=>e.target===o&&weg();$("#scherm").append(o);g.speel()}
-function alleKaarten(soort="wie"){const L=soort==="wie"?PERSONAGES:PRESENTATIES,teller=maak("b",{className:"teller"}),aanuit=x=>{S.uit=S.uit.includes(x.id)?S.uit.filter(i=>i!==x.id):[...S.uit,x.id];bewaar();kijk()};
+const MAN='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="14.5" r="6"/><path d="M14 10 21 3M14.5 3H21V9.5"/></svg>',VROUW='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="6"/><path d="M12 14.5V23M8 19h8"/></svg>';
+function alleKaarten(soort="wie",mv=""){const A=soort==="wie"?PERSONAGES:PRESENTATIES,L=mv?A.filter(x=>x.mv.includes(mv)):A,teller=maak("b",{className:"teller"}),aanuit=x=>{S.uit=S.uit.includes(x.id)?S.uit.filter(i=>i!==x.id):[...S.uit,x.id];bewaar();kijk()};
  const vakken=L.map((x,i)=>{const b=druk("open",()=>groot(x,()=>aanuit(x)),kaart(x,{r:[-3,2,-1,3][i%4],groot:.5})),v=druk("vink",()=>aanuit(x));b.setAttribute("aria-label",x.naam);const e=div("vakje",b,v);e.kijk=()=>{const mee=!S.uit.includes(x.id);e.classList.toggle("uit",!mee);v.textContent=mee?"✓":"✕";v.setAttribute("aria-label",x.naam+(mee?" doet mee":" doet niet mee"));v.setAttribute("aria-pressed",mee)};return e});
- const kijk=()=>{vakken.forEach(e=>e.kijk());const n=L.filter(x=>!S.uit.includes(x.id)).length;teller.textContent=n?`${n} van ${L.length} doen mee`:"Niks aan? Dan doet alles mee"};
+ const kijk=()=>{vakken.forEach(e=>e.kijk());const n=L.filter(x=>!S.uit.includes(x.id)).length;teller.textContent=n?`${n} van ${L.length}`:"Niks aan"};
  const allen=(t,f)=>pil(t,()=>{f();bewaar();kijk()},"mini"),ids=L.map(x=>x.id);
- toonScherm("kaarten",[home],div("tabs",pil("Karakters",()=>alleKaarten("wie"),soort==="wie"?"aan":""),pil("Onderwerpen",()=>alleKaarten("wat"),soort==="wat"?"aan":"")),div("alles",teller,allen("Alles aan",()=>S.uit=S.uit.filter(i=>!ids.includes(i))),allen("Alles uit",()=>S.uit=[...new Set([...S.uit,...ids])])),div("album"+(L.length>24?" meer":""),...vakken));kijk()}
+ toonScherm("kaarten",[home],div("tabs",pil("Karakters",()=>alleKaarten("wie"),soort==="wie"?"aan":""),pil("Onderwerpen",()=>alleKaarten("wat"),soort==="wat"?"aan":"")),div("alles",...(soort==="wie"?[["m","Mannen",MAN],["v","Vrouwen",VROUW]].map(([k,t,i])=>{const b=druk("mv "+k+(mv===k?" aan":""),()=>alleKaarten("wie",mv===k?"":k));b.innerHTML=i;b.setAttribute("aria-label",t);b.setAttribute("aria-pressed",mv===k);b.title=t;return b}):[]),teller,allen("Alles aan",()=>S.uit=S.uit.filter(i=>!ids.includes(i))),allen("Alles uit",()=>S.uit=[...new Set([...S.uit,...ids])])),div("album"+(L.length>24?" meer":""),...vakken));kijk()}
 function uitleg(){const s=(n,i,t,u)=>div("stap",plaatje(i),tekst(n+". "+t,{z:40,max:235}),maak("p",{textContent:u}));
  toonScherm("uitleg",[home],kop("Uitleg"),div("zwart stappen",s(1,"flamingos","Draai","Het rad kiest je onderwerp"),s(2,"elvis","Nog een keer","Nu weet je wie je nadoet"),s(3,"octopussen","Presenteer","Lees je papiertje en blader zelf"),s(4,"mario","Punten","Iets geleerd? Goed nagedaan?")),div("knoppen",pil("Papiertjes printen",()=>open("papiertjes.pdf","_blank"),"breed"),oval("Spelen!",kies)))}
-function winnaars(){const L=lees(OPSLAG+"-winnaars",[]).slice(0,5);toonScherm("winnaars",[home],kop("Winnaars"),L.length?div("eregalerij",...L.map((w,i)=>kaart({naam:w.naam,beeld:beeld(w.foto)},{uitleg:`${w.punten} punten, ${w.dag}`,r:[-4,3,-2,4,-3][i],groot:.76}))):div("nogniet",plaatje("slakken"),tekst("Nog niemand...",{z:60,max:420})),div("knoppen",oval("Spelen!",kies)))}
+function winnaars(){const L=lees(OPSLAG+"-winnaars",[]).slice(0,5);toonScherm("winnaars",[home],kop("Winnaars"),L.length?div("eregalerij",...L.map((w,i)=>kaart({naam:w.naam,beeld:beeld(w.foto)},{uitleg:`${w.punten} punten, ${w.dag}`,r:[-4,3,-2,4,-3][i],groot:.76}))):div("nogniet",plaatje("slakken"),tekst("Nog niemand...",{z:60,max:420})),div("knoppen",...(L.length?[pil("Reset",()=>{const o=div("raak heel vraagt",div("",tekst("Alles wissen?",{z:72,max:900}),pil("Ja, wissen",()=>{schrijf(OPSLAG+"-winnaars",[]);winnaars()},"breed"),pil("Nee",()=>o.remove())));$("#scherm").append(o)},"breed")]:[]),oval("Spelen!",kies)))}
 
 /* ---------- spel kiezen ---------- */
 function kies(){toonScherm("kies",[home],kop("Kies je spel"),div("modi",...Object.entries(MODI).map(([k,m],i)=>druk("modus m-"+k,()=>{S.modus=k;bewaar();instellen()},kaart(m,{uitleg:m.uitleg,r:[-4,2,5][i],groot:1.08})))))}
@@ -138,6 +165,8 @@ function einde(){geluid.tada();geluid.applaus();const r=opStand(),gelijk=r.filte
  const pod=div("podium",...[1,0,2].filter(i=>r[i]).map(i=>div("p"+Math.min(3,plek(r[i])),spelerkaart(r[i],{r:[0,-5,5][i],groot:i?.58:.74}),maak("span",{textContent:r[i].punten}))));
  toonScherm("einde",naarMenu,kop(gelijk.length>1?"Gelijkspel!":r[0].naam+" wint!",{z:84,max:760}),pod,div("knoppen",pil("Hele stand",()=>toonScherm("stand",[einde],kop("Eindstand"),lijstStand(),div("eerst",spelerkaart(r[0],{r:5}),oval("Nieuw spel",()=>{S.spelers=[];bewaar();kies()},"groot"))),"breed"),pil("Nog een ronde",()=>{S.rondes++;S.geteld=false;bewaar();tussenstand()},"breed"),oval("Nieuw spel",()=>{S.spelers=[];bewaar();kies()},"groot")))}
 
-const DOE={geluid(){aan=!aan;if(!aan)clip.pause();$("[data-doe=geluid]").setAttribute("aria-pressed",aan)},scherm:()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()};
+const DOE={geluid(){const p=$("#paneel");p.hidden=!p.hidden},demp(){DOE.oud=KLANK.vol||DOE.oud||.8;zetVolume(KLANK.vol?0:DOE.oud)},muziek(){KLANK.muziek=!KLANK.muziek;schrijf(OPSLAG+"-geluid",KLANK);toonKlank()},scherm:()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()};
+$("#volume").oninput=e=>zetVolume(e.target.value/100);$("#volume").onchange=()=>geluid.piep();toonKlank();
+document.addEventListener("pointerdown",e=>{if(!e.target.closest(".stickers"))$("#paneel").hidden=true});
 document.addEventListener("click",e=>{const d=e.target.closest("[data-doe]");if(d)DOE[d.dataset.doe]()});
 Promise.all(["Dik","Krul","Candy","Rond","Anton",'"Archivo Black"'].map(f=>document.fonts.load("50px "+f))).catch(()=>0).then(()=>{home();setTimeout(()=>[...PRESENTATIES.map(p=>dfoto(p,1)),...PERSONAGES.map(w=>`img/wie/${w.id}.jpg`),...[...PRESENTATIES,...PERSONAGES].map(x=>los(x.id))].forEach(u=>{new Image().src=u}),300)});

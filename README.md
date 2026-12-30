@@ -49,7 +49,9 @@ Elke presentatie heeft een inleiding, vier weetjes, iets om samen te doen (een q
 2. Open het spel op een groot scherm en klik rechtsboven op het icoontje voor groot scherm.
 3. Vul de spelers in. Draaien maar!
 
-Bij **Kaarten** kun je elk karakter horen praten en elke presentatie alvast bekijken.
+Bij **Kaarten** kun je elk karakter horen praten en elke presentatie alvast bekijken. Met de tekens voor man en vrouw filter je de karakters.
+
+Rechtsboven zet je de muziek aan of uit en regel je het volume.
 
 Bladeren gaat met de pijltjes, de spatiebalk of een klik.
 

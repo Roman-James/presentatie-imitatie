@@ -8,7 +8,7 @@
      soort: lijst, fotos, diploma, top3 (nummer 3 eerst), tegel (1 zin), rapport ("vak=cijfer"),
        invul ("zin met _antwoord_"), vragen ("vraag=antwoord")
    extra (mag je weglaten):
-     film: yt = het stukje achter v= in de link van YouTube
+     film: yt = het stukje achter v= in de link van YouTube, hard = volume 0 t/m 100
      quiz: opties met | ertussen, goed = welke klopt (0 is de eerste), geluid = een bestand uit geluid/
      stem: twee opties, de presentator telt de handen
      doe: een opdracht met een klok van sec seconden
@@ -20,19 +20,20 @@
      weetjes: zij, groot, vol, rek, drie, collage, pijlen, ster, wolk, stappen, wordart,
        "tabel:links=rechts;links=rechts" of "grafiek:naam=getal;naam=getal:eenheid"
      laatste slide: man, vol, balon, einde
-   film (mag bij onderwerpen en karakters): ["stukje na v= in de link van YouTube", vanaf seconde, tot seconde]
+   film (mag bij onderwerpen en karakters): ["stukje na v= in de link van YouTube", vanaf seconde, tot seconde, volume 0 t/m 100]
+   mv: "m" of "v" (of "mv") bij de karakters, voor het filter
    Foto's: img/slides/<id>-1.jpg t/m -5.jpg, plus -6 en -7 als extra, en img/wie/<id>.jpg
    thema: wit, blauw, blokjes, regenboog, zonsondergang, groen, paars, geel, roze, kurk, marmer, ijs, lucht, zwart, krijtbord */
 
 const PRESENTATIES = [
- {id:"hamsters", film:["uugkste3W0k",22,34], naam:"Hamsters", thema:"wit", indeling:["midden","pijlen","rek","tabel:Overdag=slapen;'s Nachts=HERRIE","wolk","man"], slides:[
+ {id:"hamsters", film:["uugkste3W0k",22,34,52], naam:"Hamsters", thema:"wit", indeling:["midden","pijlen","rek","tabel:Overdag=slapen;'s Nachts=HERRIE","wolk","man"], slides:[
   ["Hamsters","","Hallo allemaal! Een hamster is klein, rond en altijd druk."],
   ["Wangzakken","Heel veel eten erin|Tot aan zijn schouders!","In zijn wangen kan hij heel veel eten bewaren. Die wangzakken lopen door tot aan zijn schouders."],
   ["Rennen","Kilometers per nacht|Hij komt nergens aan","In één nacht rent een hamster kilometers in zijn rad. En hij komt nergens aan."],
   ["Slapen","Overdag: slapen|'s Nachts: herrie","Overdag slaapt hij. 's Nachts wordt hij wakker en maakt hij herrie."],
   ["Vrienden","Goudhamster = liever alleen|Anders ruzie","Een goudhamster woont het liefst alleen. Twee in één kooi wordt vechten."]],
   inleiding:["kaartje","Hoi!","Heeft iemand hier een hamster?","Vertel wie je bent en waarom je dit koos. Heeft iemand hier een hamster?"],
-  extra:{soort:"film", yt:"uhrdq1N9sgQ", titel:"Hamster op een piano", tekst:"Dit is een hamster op een piano. Hij eet popcorn. Kijk maar."},
+  extra:{soort:"film", yt:"uhrdq1N9sgQ", hard:46, titel:"Hamster op een piano", tekst:"Dit is een hamster op een piano. Hij eet popcorn. Kijk maar."},
   slot:["rapport","Rapport van de hamster","Rennen=10|'s Nachts slapen=1|Samen wonen=2","Zijn rapport: rennen is een 10. 's Nachts slapen is een 1. En samen wonen een 2, want dan wordt het vechten."]},
  {id:"bananen", naam:"Bananen", thema:"regenboog", indeling:["vol","zij","tabel:Banaan=wel een bes;Aardbei=geen bes","ster","wordart","vol"], slides:[
   ["Bananen","","Hallo allemaal! Een banaan heeft zijn eigen verpakking. Slim!"],
@@ -41,9 +42,9 @@ const PRESENTATIES = [
   ["Gevaarlijk???","Beetje radioactief|Je mag hem wel eten","Er zit kalium in, dus een banaan is een heel klein beetje radioactief. Je mag hem gewoon eten."],
   ["Bruine bananen","Hoe bruiner|Hoe zoeter","Hoe bruiner de banaan, hoe zoeter. Het zetmeel verandert in suiker."]],
   inleiding:["stelling","Waar of niet waar?","Een banaan is een bes.","Zeg hallo en vertel waarom je dit koos. Laat dan iedereen kiezen: is een banaan een bes? Het antwoord komt zo."],
-  extra:{soort:"film", yt:"Z3ZAGBL6UBA", titel:"De dansende banaan", tekst:"Dit is de beroemdste banaan van internet. Hij danst."},
+  extra:{soort:"film", yt:"Z3ZAGBL6UBA", hard:53, titel:"De dansende banaan", tekst:"Dit is de beroemdste banaan van internet. Hij danst."},
   slot:["invul","Vul maar aan!","Een banaan is een _bes_|Hij groeit aan een _plant_|Hoe bruiner, hoe _zoeter_","Laat de klas de zinnen afmaken: een banaan is een bes, hij groeit aan een plant en hoe bruiner, hoe zoeter."]},
- {id:"cactussen", film:["QVjwEmzxy_w",0,13], naam:"Cactussen", thema:"zonsondergang", indeling:["twee","pijlen","drie","vol","grafiek:Saguaro=12;Deur=2:meter hoog","einde"], slides:[
+ {id:"cactussen", film:["QVjwEmzxy_w",0,13,100], naam:"Cactussen", thema:"zonsondergang", indeling:["twee","pijlen","drie","vol","grafiek:Saguaro=12;Deur=2:meter hoog","einde"], slides:[
   ["Cactussen","","Hallo allemaal! Niet knuffelen."],
   ["Stekels","Stekels zijn bladeren|Au","Die stekels zijn eigenlijk bladeren. Zo verliest hij bijna geen water."],
   ["Water","Hij is een soort fles|Dikke buik vol water","Een cactus is een soort fles. Hij bewaart water in zijn dikke buik."],
@@ -59,7 +60,7 @@ const PRESENTATIES = [
   ["Vriendinnen","Koeien hebben een BFF|Anders stress","Koeien hebben een beste vriendin. Zonder haar krijgen ze stress."],
   ["Vlekken","Elke koe is anders|Net een vingerafdruk","Geen koe heeft dezelfde vlekken. Het is net een vingerafdruk."]],
   inleiding:["getal","100 liter","Wat doet een koe hiermee?","Stel jezelf voor. Laat de klas raden: wat doet een koe met 100 liter? Vertel dan waarom je dit koos."],
-  extra:{soort:"film", yt:"FavUpD_IjVY", titel:"Cows & cows & cows", tekst:"Ik heb ook een filmpje. Het is een beetje raar. Maar het gaat wel over koeien."},
+  extra:{soort:"film", yt:"FavUpD_IjVY", hard:40, titel:"Cows & cows & cows", tekst:"Ik heb ook een filmpje. Het is een beetje raar. Maar het gaat wel over koeien."},
   slot:["diploma","Koeiendiploma","4 delen in de maag|100 liter op 1 dag|1 beste vriendin","Gefeliciteerd, jullie hebben je koeiendiploma! Jullie weten nu alles over haar maag, haar dorst en haar beste vriendin."]},
  {id:"kaas", naam:"Kaas", thema:"geel", indeling:["links","tabel:Melk=10 liter;Kaas=1 kilo","vol","grafiek:Kaas=7000;Piramides=4500:jaar oud","wolk","einde"], slides:[
   ["Kaas","","Hallo allemaal! Nederland is daar heel erg goed in."],
@@ -68,7 +69,7 @@ const PRESENTATIES = [
   ["Geschiedenis","7000 jaar oud|Ouder dan piramides","Mensen maken al meer dan 7000 jaar kaas. Kaas is ouder dan de piramides."],
   ["Geluid","Verse kaas piept|Halloumi ook","Verse kaas kan piepen tegen je tanden. Halloumi doet dat ook."]],
   inleiding:["inhoud","Wat komt er allemaal?","","Zeg wie je bent en vertel wat er allemaal komt. En waarom kaas? Dat mag jij bedenken."],
-  extra:{soort:"film", yt:"4Tg1-2RxMkg", titel:"Achter de kaas aan", tekst:"In Engeland rollen ze een kaas van een berg. Iedereen rent erachteraan. Kijk maar."},
+  extra:{soort:"film", yt:"4Tg1-2RxMkg", hard:68, titel:"Achter de kaas aan", tekst:"In Engeland rollen ze een kaas van een berg. Iedereen rent erachteraan. Kijk maar."},
   slot:["top3","Mijn kaas top 3","Verse kaas piept|Ouder dan de piramides|10 liter melk = 1 kilo","Op nummer 3: verse kaas piept. Op 2: kaas is ouder dan de piramides. En op 1: in één kilo kaas zit tien liter melk."]},
  {id:"dinos", naam:"Dinosaurussen", thema:"zonsondergang", indeling:["vol","grafiek:T. rex=12;Armpjes=1:meter","pijlen","zij","ster","man"], slides:[
   ["Dinosaurussen","","Hallo allemaal! Ze zijn niet meer onder ons."],
@@ -88,7 +89,7 @@ const PRESENTATIES = [
   inleiding:["paspoort","Mijn spreekbeurt","Zacht of hard gekookt?","Lees het formulier voor en vul de reden zelf in. Vraag dan: zacht of hard gekookt?"],
   extra:{soort:"quiz", vraag:"Wat hoor je?", opties:"Een kip|Een eend|Een pauw", goed:0, uitleg:"Tok tok tok.", geluid:"eieren", tekst:"Luister goed. Wat hoor je? Het is een kip."},
   slot:["fotos","Onthoud dit!","Struisvogel = 24 eieren|Drijft hij? Weggooien!|Blauw bestaat ook","Onthoud dit: in een struisvogelei passen 24 eieren, een ei dat drijft gooi je weg en blauwe eieren bestaan."]},
- {id:"flamingos", film:["TK_9z6mXaOk",2,13], naam:"Flamingo's", thema:"roze", indeling:["twee","groot","drie","pijlen","vol","vol"], slides:[
+ {id:"flamingos", film:["TK_9z6mXaOk",2,13,45], naam:"Flamingo's", thema:"roze", indeling:["twee","groot","drie","pijlen","vol","vol"], slides:[
   ["Flamingo's","","Hallo allemaal! Hij is roze en dat weet hij."],
   ["Slapen","Op 1 poot|Kost geen kracht","Hij slaapt op één poot. Dat kost hem bijna geen kracht."],
   ["Waarom roze?","Van garnaaltjes|Baby's zijn grijs","Zijn kleur komt uit algen en garnaaltjes. Een baby-flamingo is gewoon grijs."],
@@ -106,7 +107,7 @@ const PRESENTATIES = [
   inleiding:["stelling","Waar of niet waar?","De aardappel komt uit Nederland.","Zeg hallo als je karakter. Komt de aardappel uit Nederland? Laat iedereen kiezen. Vertel ook waarom je patat koos."],
   extra:{soort:"stem", vraag:"Wat zeg jij?", opties:"Patat|Friet", tekst:"Nu stemmen we. Wie zegt patat? En wie zegt friet? Tel de vingers."},
   slot:["diploma","Patatdiploma","2x in het vet|Aardappel uit Zuid-Amerika|Canada: kaas en jus","Iedereen is geslaagd! Jullie weten nu: twee keer in het vet, de aardappel komt van ver en in Canada doen ze er kaas en jus op."]},
- {id:"kabouters", film:["qhBVYe5nB54",97,115], naam:"Tuinkabouters", thema:"kurk", indeling:["vol","drie","groot","ster","collage","man"], slides:[
+ {id:"kabouters", film:["qhBVYe5nB54",97,115,50], naam:"Tuinkabouters", thema:"kurk", indeling:["vol","drie","groot","ster","collage","man"], slides:[
   ["Tuinkabouters","","Hallo allemaal! Ze werken in de tuin, maar doen niks."],
   ["Waar vandaan?","Uit Duitsland|Van klei","In de 19e eeuw werden ze in Duitsland beroemd. Daar maakten ze ze van klei."],
   ["Lampy","Al sinds 1847|Staat in een museum","De oudste tuinkabouter van Engeland heet Lampy. Hij kwam rond 1847 en staat nu in een museum."],
@@ -124,14 +125,14 @@ const PRESENTATIES = [
   inleiding:["kaartje","Blub, hallo!","Hoe heette jouw vis?","Zeg wie je bent en waarom je een vis koos. Vraag dan: hoe heette jouw vis?"],
   extra:{soort:"geheugen", vraag:"Ben jij slimmer dan een goudvis?", na:1, tekst:"Test! Je ziet zes plaatjes en dan zijn ze weg. Wat stond waar? Klik op een vakje om te kijken."},
   slot:["rapport","Rapport van de goudvis","Geheugen=9|Knipperen=1|In een kom wonen=2","Zijn rapport: geheugen is een 9. Knipperen is een 1, want hij heeft geen oogleden. In een kom wonen is een 2, die is te klein."]},
- {id:"maan", film:["kY4iToWbTcE",0,14], naam:"De maan", thema:"blauw", indeling:["midden","vol","wordart","drie","zij","balon"], slides:[
+ {id:"maan", film:["qEM_h5WbFks",17,34,24], naam:"De maan", thema:"blauw", indeling:["midden","vol","wordart","drie","zij","balon"], slides:[
   ["De maan","","Hallo allemaal! Die ken je van buiten."],
   ["De achterkant","Zie je nooit|Altijd dezelfde kant","We zien altijd dezelfde kant van de maan. De achterkant zie je nooit vanaf hier."],
   ["Mensen op de maan","12 mannen|Voetstappen staan er nog","Tussen 1969 en 1972 liepen er 12 mensen op de maan. Hun voetstappen staan er nog, want er is geen wind."],
   ["Rode maan","Aarde ervoor|Best eng","Soms staat de aarde precies voor de zon. Dan wordt de maan rood."],
   ["Hij gaat weg","4 cm per jaar|Doei maan","De maan gaat elk jaar bijna 4 centimeter verder weg. Zwaai maar."]],
   inleiding:["getal","12","Raad het getal!","Stel jezelf voor. Er komt een getal: 12. Wat zou dat zijn? Nog niet verklappen! Vertel ook waarom je de maan koos."],
-  extra:{soort:"film", yt:"bVNTNeNMH8Q", titel:"Vallen op de maan", tekst:"Lopen op de maan is heel moeilijk. Kijk maar, ze vallen steeds om."},
+  extra:{soort:"film", yt:"bVNTNeNMH8Q", hard:77, titel:"Vallen op de maan", tekst:"Lopen op de maan is heel moeilijk. Kijk maar, ze vallen steeds om."},
   slot:["tegel","Maanwijsheid","De maan laat nooit haar achterkant zien.","Een wijsheid van de maan: ze laat nooit haar achterkant zien. En ze gaat elk jaar een stukje verder weg."]},
  {id:"octopussen", naam:"Octopussen", thema:"paars", indeling:["hoeken","pijlen","ster","collage","rek","einde"], slides:[
   ["De octopus","","Hallo allemaal! Hij kan acht mensen tegelijk een hand geven."],
@@ -140,18 +141,18 @@ const PRESENTATIES = [
   ["Hersenen","Zitten in zijn armen|Elke arm denkt zelf","De meeste hersencellen zitten in zijn armen. Elke arm denkt een beetje zelf."],
   ["Botten","0 botten|Past door een gaatje","Hij heeft geen botten. Hij past door een gaatje zo groot als zijn snavel."]],
   inleiding:["paspoort","Aanmeldformulier","Wat zou jij doen met 8 armen?","Lees het formulier voor. De reden moet je zelf bedenken. Vraag dan: wat zou jij doen met 8 armen?"],
-  extra:{soort:"film", yt:"x5DyBkYKqnM", titel:"De octopus steelt een camera", tekst:"Deze octopus steelt de camera van een duiker. En de camera staat nog aan!"},
+  extra:{soort:"film", yt:"x5DyBkYKqnM", hard:55, titel:"De octopus steelt een camera", tekst:"Deze octopus steelt de camera van een duiker. En de camera staat nog aan!"},
   slot:["top3","De gekste 3","Hij heeft 0 botten|Zijn bloed is blauw|Hij heeft 3 harten","De gekste drie. Op 3: nul botten. Op 2: blauw bloed. En op 1: drie harten!"]},
- {id:"pinguins", film:["ZTmA9Q7IruU",31,41], naam:"Pinguïns", thema:"ijs", indeling:["twee","grafiek:Jij=3;Pinguïn=35:km per uur","groot","wolk","drie","man"], slides:[
+ {id:"pinguins", film:["ZTmA9Q7IruU",31,41,50], naam:"Pinguïns", thema:"ijs", indeling:["twee","grafiek:Jij=3;Pinguïn=35:km per uur","groot","wolk","drie","man"], slides:[
   ["Pinguïns","","Hallo allemaal! Ze zijn altijd netjes gekleed."],
   ["Zwemmen","35 km per uur|Vliegen: nee","Vliegen kan hij niet, maar de ezelspinguïn zwemt wel 35 kilometer per uur."],
   ["Papa","2 maanden met het ei|Zonder eten!","Bij de keizerspinguïn staat papa twee maanden met het ei op zijn voeten. Zonder eten."],
   ["Verliefd","Geeft een steentje|Voor het nest","Sommige pinguïns geven hun liefje een steentje. Voor het nest."],
   ["Waar wonen ze?","Ook in Afrika|Op het strand","Er wonen ook pinguïns in Zuid-Afrika. Gewoon op het strand."]],
   inleiding:["foto","","Wie kan er lopen als een pinguïn?","Wie kan er lopen als een pinguïn? Laat iemand het voordoen. Vertel dan wie je bent en waarom je dit koos."],
-  extra:{soort:"film", yt:"Tcx6YyXvvRI", titel:"Pinguïns vallen om", tekst:"Pinguïns zijn niet zo goed in lopen. Kijk maar."},
+  extra:{soort:"film", yt:"Tcx6YyXvvRI", hard:58, titel:"Pinguïns vallen om", tekst:"Pinguïns zijn niet zo goed in lopen. Kijk maar."},
   slot:["rapport","Rapport van de pinguïn","Zwemmen=10|Vliegen=1|Op het ei passen=10","Zijn rapport: zwemmen is een 10. Vliegen is een 1. Op het ei passen is weer een 10. Goed gedaan, papa."]},
- {id:"duiven", film:["NCd-RyQZJrs",7,17], naam:"Duiven", thema:"lucht", indeling:["vol","stappen","zij","wolk","collage","vol"], slides:[
+ {id:"duiven", film:["NCd-RyQZJrs",7,17,70], naam:"Duiven", thema:"lucht", indeling:["vol","stappen","zij","wolk","collage","vol"], slides:[
   ["Duiven","","Hallo allemaal! Ze wonen op het station."],
   ["De weg vinden","Altijd naar huis|Zonder telefoon","Een postduif vindt van honderden kilometers ver de weg naar huis. Zonder telefoon."],
   ["Duivenmelk","Bestaat echt|Uit de keel","Papa en mama maken allebei melk in hun keel voor de baby. Dat heet echt duivenmelk."],
@@ -167,7 +168,7 @@ const PRESENTATIES = [
   ["Pizza Hawaï","Komt uit Canada|Bedacht door een Griek","Pizza Hawaï komt uit Canada. Een Griek bedacht hem in 1962."],
   ["In de ruimte","Bezorgd in 2001|Lange rit","In 2001 werd er een pizza bezorgd bij het ruimtestation. Dat was een lange rit."]],
   inleiding:["vraag","Ananas:|ja of nee?","","Ananas: ja of nee? Laat ze even ruzie maken. Zeg dan wie je bent en waarom je pizza koos."],
-  extra:{soort:"film", yt:"UPXUG8q4jKU", titel:"Pizza Rat", tekst:"Ratten houden ook van pizza. Deze rat in New York neemt hem mee naar huis."},
+  extra:{soort:"film", yt:"UPXUG8q4jKU", hard:74, titel:"Pizza Rat", tekst:"Ratten houden ook van pizza. Deze rat in New York neemt hem mee naar huis."},
   slot:["fotos","Nog even proeven","Uit Napels|Klaar in 90 seconden|Hawaï komt uit Canada","Nog even proeven: hij komt uit Napels, is in 90 seconden klaar en Hawaï komt gewoon uit Canada."]},
  {id:"haaien", naam:"Haaien", thema:"blauw", indeling:["midden","wordart","grafiek:Haaien=400;Dino's=230:miljoen jaar geleden","pijlen","vol","einde"], slides:[
   ["Haaien","","Hallo allemaal! Zij zeggen ook hai."],
@@ -232,7 +233,7 @@ const PRESENTATIES = [
   inleiding:["foto","","Wie zou er een beklimmen?","Wie zou er een vulkaan beklimmen? Kijk streng rond. Zeg dan wie je bent en waarom je dit koos."],
   extra:{soort:"quiz", vraag:"Waar is de hoogste vulkaan die we kennen?", opties:"Op IJsland|Op Mars|In Japan", goed:1, uitleg:"Ruim 20 kilometer hoog.", tekst:"Quiz! Waar staat de hoogste vulkaan die we kennen? Op Mars. Hij is ruim 20 kilometer hoog."},
   slot:["fotos","Kort en heet","Lava is 1200 graden|As stopt vliegtuigen|Nederland heeft er een","Kort en heet: lava kan 1200 graden zijn, as stopt vliegtuigen en Nederland heeft er ook een. Die is dood."]},
- {id:"fietsen", film:["sZQxTTepbv4",0,8], naam:"Fietsen", thema:"krijtbord", indeling:["twee","grafiek:Mensen=18;Fietsen=23:miljoen","drie","zij","rek","balon"], slides:[
+ {id:"fietsen", film:["sZQxTTepbv4",0,8,65], naam:"Fietsen", thema:"krijtbord", indeling:["twee","grafiek:Mensen=18;Fietsen=23:miljoen","drie","zij","rek","balon"], slides:[
   ["De fiets","","Hallo allemaal! Hij is van jou, tot hij gestolen wordt."],
   ["Hoeveel?","Ruim 20 miljoen|Meer dan mensen!","In Nederland zijn er meer fietsen dan mensen. Ruim 20 miljoen!"],
   ["In de gracht","10 tot 15 duizend|Elk jaar","In Amsterdam vissen ze elk jaar 10 tot 15 duizend fietsen uit het water."],
@@ -244,32 +245,32 @@ const PRESENTATIES = [
 ];
 
 const PERSONAGES = [
- {id:"trump", naam:"Donald Trump", doe:["Handen als een accordeon","Alles is het beste ooit","Zeg alles twee keer"], zin:"Het is geweldig. Echt geweldig. Iedereen zegt het."},
- {id:"ramsay", naam:"Gordon Ramsay", doe:["Word steeds bozer","Wijs naar het publiek","Vind alles RAUW"], zin:"Wat IS dit?! Dit is RAUW!"},
- {id:"rutte", naam:"Mark Rutte", doe:["Blijf altijd lachen","Hap uit een appel","Weet niks meer van vroeger"], zin:"Daar heb ik geen actieve herinnering aan."},
- {id:"maxima", naam:"Koningin Máxima", doe:["Zwaai heel rustig","Lach met al je tanden","Rrrol met de R"], zin:"Wat ontzettend leuk en gezellig allemaal!"},
- {id:"freek", naam:"Freek Vonk", doe:["Fluister, en roep dan WAUW","Kom veel te dichtbij","Laat je bijna bijten"], zin:"Wauw. WAUW! Kijk dan hoe vet!"},
- {id:"arnold", naam:"Arnold Schwarzenegger", doe:["Diepe stem, Oostenrijks accent","Laat je spierballen zien","Praat als een robot"], zin:"I'll be back... bij de volgende slide."},
- {id:"vangaal", film:["2dchzuO4aY0",14,24], naam:"Louis van Gaal", doe:["Kin omhoog","Leg uit dat jij gelijk hebt","Word boos op een vraag"], zin:"Ben ik nou zo slim, of ben jij zo dom?"},
- {id:"obama", naam:"Barack Obama", doe:["Neem lange... pauzes","Wijs met je duim en vuist","Begin met: kijk"], zin:"Kijk... uh... yes, we can."},
- {id:"alexander", naam:"Willem-Alexander", doe:["Praat als een kersttoespraak","Handen netjes gevouwen","Heel serieus kijken"], zin:"Landgenoten, het was een bijzonder jaar."},
- {id:"jackson", naam:"Michael Jackson", doe:["Moonwalk naar elke slide","Hoge zachte stem","Hand aan je hoed"], zin:"Hee hee! Shamone!"},
- {id:"elvis", naam:"Elvis", doe:["Wiebel met je heupen","Trek je lip omhoog","Diepe zwoele stem"], zin:"Thank you. Thank you very much."},
- {id:"verstappen", film:["WYKmeyVf2a0",12,25], naam:"Max Verstappen", doe:["Nuchter en kort","Praat door de boordradio","Klaag over je banden"], zin:"Ja, simply lovely."},
- {id:"britney", film:["3LaOAlJ6khg",0,15], naam:"Britney Spears", doe:["Zing met een krakende stem","Dansje bij elke slide","Zwaai met je haar"], zin:"Oh baby, baby!"},
- {id:"einstein", naam:"Albert Einstein", doe:["Verstrooide professor","Duits accent","Steek je tong uit"], zin:"Ach ja, alles is relatief."},
- {id:"snoop", film:["wGRF3GQ4Wdk",0,18], naam:"Snoop Dogg", doe:["Heel relaxed en sloom","Plak -izzle achter woorden","Knik op de beat"], zin:"Fo shizzle, wat een presentizzle."},
- {id:"queen", naam:"Queen Elizabeth", doe:["Zwaai zonder je arm","Heel deftig praten","Zeg one in plaats van I"], zin:"One is not amused."},
- {id:"borat", film:["tRqtTDJGAPM",39,58], naam:"Borat", doe:["Twee duimen omhoog","Oost-Europees accent","Zeg pas later: NOT!"], zin:"Very nice! Great success!"},
- {id:"hazes", film:["QNqBf9jhO78",0,15], naam:"André Hazes", doe:["Zing met een snik","Biertje in je hand","Plat Amsterdams"], zin:"Een beetje verliefd... op deze slide."},
- {id:"paris", film:["M9Z8qjK-bcM",0,10], naam:"Paris Hilton", doe:["Alles is saai of hot","Hand op je heup","Kijk naar je nagels"], zin:"That's hot."},
- {id:"bean", film:["PWH2MEDkf8c",39,60], naam:"Mr. Bean", doe:["Praat bijna niet","Gekke gezichten","Laat iets misgaan"], zin:"Mmmh... Bean."},
- {id:"dracula", naam:"Dracula", doe:["Cape voor je gezicht","Kijk naar nekken","Lach heel eng"], zin:"Goeden avond... ik heb dorst."},
- {id:"sparrow", film:["TEYoe7MuFUE",0,18], naam:"Jack Sparrow", doe:["Loop alsof je dronken bent","Fladder met je handen","Je bent KAPITEIN"], zin:"Kapitein. Kapitein Jack Sparrow. Savvy?"},
- {id:"vader", film:["zVNkYuZjiTQ",0,18], naam:"Darth Vader", doe:["Adem heel zwaar","Lage stem","Knijp van ver iemands keel dicht"], zin:"Ik... ben je vader."},
- {id:"mario", film:["FJU0QOotqGA",0,7], naam:"Super Mario", doe:["Spring bij elke slide","Hoog Italiaans stemmetje","Pak onzichtbare muntjes"], zin:"It's-a me, Mario! Wahoo!"},
- {id:"yoda", film:["p_tYQRP4QWM",2,25], naam:"Yoda", doe:["Zet de woorden in de verkeerde volgorde","Loop krom met een stokje","Doe je ogen dicht en gebruik de Force"], zin:"Klaar voor de volgende slide, jij bent niet."},
- {id:"kennedy", naam:"John F. Kennedy", doe:["Praat als een president","Tik met je vinger in de lucht","Beloof een reis naar de maan"], zin:"Vraag niet wat deze slide voor jou kan doen!"},
- {id:"sjors", film:["S6raYu0yK4M",85,106], naam:"Rapper Sjors", doe:["Rap elke slide","Begin met: yo yo yo","Armen over elkaar en stoer kijken"], zin:"Yo yo! Rapper Sjors in de house!"},
- {id:"wilders", film:["71p_vU90__k",44,54], naam:"Geert Wilders", doe:["Limburgs accent","Word boos op de vorige spreker","Streel je blonde haar"], zin:"Doe eens normaal, man!"}
+ {id:"trump", mv:"m", naam:"Donald Trump", doe:["Handen als een accordeon","Alles is het beste ooit","Zeg alles twee keer"], zin:"Het is geweldig. Echt geweldig. Iedereen zegt het."},
+ {id:"ramsay", mv:"m", naam:"Gordon Ramsay", doe:["Word steeds bozer","Wijs naar het publiek","Vind alles RAUW"], zin:"Wat IS dit?! Dit is RAUW!"},
+ {id:"rutte", mv:"m", naam:"Mark Rutte", doe:["Blijf altijd lachen","Hap uit een appel","Weet niks meer van vroeger"], zin:"Daar heb ik geen actieve herinnering aan."},
+ {id:"maxima", mv:"v", naam:"Koningin Máxima", doe:["Zwaai heel rustig","Lach met al je tanden","Rrrol met de R"], zin:"Wat ontzettend leuk en gezellig allemaal!"},
+ {id:"freek", mv:"m", naam:"Freek Vonk", doe:["Fluister, en roep dan WAUW","Kom veel te dichtbij","Laat je bijna bijten"], zin:"Wauw. WAUW! Kijk dan hoe vet!"},
+ {id:"arnold", mv:"m", naam:"Arnold Schwarzenegger", doe:["Diepe stem, Oostenrijks accent","Laat je spierballen zien","Praat als een robot"], zin:"I'll be back... bij de volgende slide."},
+ {id:"vangaal", mv:"m", film:["2dchzuO4aY0",14,24,44], naam:"Louis van Gaal", doe:["Kin omhoog","Leg uit dat jij gelijk hebt","Word boos op een vraag"], zin:"Ben ik nou zo slim, of ben jij zo dom?"},
+ {id:"obama", mv:"m", naam:"Barack Obama", doe:["Neem lange... pauzes","Wijs met je duim en vuist","Begin met: kijk"], zin:"Kijk... uh... yes, we can."},
+ {id:"alexander", mv:"m", naam:"Willem-Alexander", doe:["Praat als een kersttoespraak","Handen netjes gevouwen","Heel serieus kijken"], zin:"Landgenoten, het was een bijzonder jaar."},
+ {id:"jackson", mv:"m", naam:"Michael Jackson", doe:["Moonwalk naar elke slide","Hoge zachte stem","Hand aan je hoed"], zin:"Hee hee! Shamone!"},
+ {id:"elvis", mv:"m", naam:"Elvis", doe:["Wiebel met je heupen","Trek je lip omhoog","Diepe zwoele stem"], zin:"Thank you. Thank you very much."},
+ {id:"verstappen", mv:"m", film:["WYKmeyVf2a0",12,25,74], naam:"Max Verstappen", doe:["Nuchter en kort","Praat door de boordradio","Klaag over je banden"], zin:"Ja, simply lovely."},
+ {id:"britney", mv:"v", film:["48MR-P9yi5M",34,50,100], naam:"Britney Spears", doe:["Zing met een krakende stem","Dansje bij elke slide","Zwaai met je haar"], zin:"Oh baby, baby!"},
+ {id:"einstein", mv:"m", naam:"Albert Einstein", doe:["Verstrooide professor","Duits accent","Steek je tong uit"], zin:"Ach ja, alles is relatief."},
+ {id:"snoop", mv:"m", film:["wGRF3GQ4Wdk",0,18,58], naam:"Snoop Dogg", doe:["Heel relaxed en sloom","Plak -izzle achter woorden","Knik op de beat"], zin:"Fo shizzle, wat een presentizzle."},
+ {id:"queen", mv:"v", naam:"Queen Elizabeth", doe:["Zwaai zonder je arm","Heel deftig praten","Zeg one in plaats van I"], zin:"One is not amused."},
+ {id:"borat", mv:"m", film:["eCmk_hY5smY",39,58,61], naam:"Borat", doe:["Twee duimen omhoog","Oost-Europees accent","Zeg pas later: NOT!"], zin:"Very nice! Great success!"},
+ {id:"hazes", mv:"m", film:["QNqBf9jhO78",0,15,77], naam:"André Hazes", doe:["Zing met een snik","Biertje in je hand","Plat Amsterdams"], zin:"Een beetje verliefd... op deze slide."},
+ {id:"paris", mv:"v", film:["M9Z8qjK-bcM",0,10,100], naam:"Paris Hilton", doe:["Alles is saai of hot","Hand op je heup","Kijk naar je nagels"], zin:"That's hot."},
+ {id:"bean", mv:"m", film:["PWH2MEDkf8c",39,60,100], naam:"Mr. Bean", doe:["Praat bijna niet","Gekke gezichten","Laat iets misgaan"], zin:"Mmmh... Bean."},
+ {id:"dracula", mv:"m", naam:"Dracula", doe:["Cape voor je gezicht","Kijk naar nekken","Lach heel eng"], zin:"Goeden avond... ik heb dorst."},
+ {id:"sparrow", mv:"m", film:["TEYoe7MuFUE",0,18,100], naam:"Jack Sparrow", doe:["Loop alsof je dronken bent","Fladder met je handen","Je bent KAPITEIN"], zin:"Kapitein. Kapitein Jack Sparrow. Savvy?"},
+ {id:"vader", mv:"m", film:["S77QDWndegI",0,4,73], naam:"Darth Vader", doe:["Adem heel zwaar","Lage stem","Knijp van ver iemands keel dicht"], zin:"Ik... ben je vader."},
+ {id:"mario", mv:"m", film:["FJU0QOotqGA",0,7,61], naam:"Super Mario", doe:["Spring bij elke slide","Hoog Italiaans stemmetje","Pak onzichtbare muntjes"], zin:"It's-a me, Mario! Wahoo!"},
+ {id:"yoda", mv:"m", film:["Z1h7HzVCdvI",29,49,100], naam:"Yoda", doe:["Zet de woorden in de verkeerde volgorde","Loop krom met een stokje","Doe je ogen dicht en gebruik de Force"], zin:"Klaar voor de volgende slide, jij bent niet."},
+ {id:"kennedy", mv:"m", naam:"John F. Kennedy", doe:["Praat als een president","Tik met je vinger in de lucht","Beloof een reis naar de maan"], zin:"Vraag niet wat deze slide voor jou kan doen!"},
+ {id:"sjors", mv:"mv", film:["S6raYu0yK4M",85,106,100], naam:"Rapper Sjors", doe:["Rap elke slide","Begin met: yo yo yo","Armen over elkaar en stoer kijken"], zin:"Yo yo! Rapper Sjors in de house!"},
+ {id:"wilders", mv:"m", film:["71p_vU90__k",44,54,100], naam:"Geert Wilders", doe:["Limburgs accent","Word boos op de vorige spreker","Streel je blonde haar"], zin:"Doe eens normaal, man!"}
 ];
