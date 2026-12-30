@@ -32,7 +32,7 @@ Elke kaart maakt een geluidje. Klik op het vinkje om een kaart aan of uit te zet
 
 ## De presentaties
 
-Elke presentatie heeft een inleiding, vier weetjes, iets om samen te doen (een quiz, een oud YouTube-filmpje, een stemming of een opdracht) en een samenvatting. De klok staat stil tijdens een filmpje.
+Elke presentatie heeft een inleiding, vier weetjes, iets om samen te doen (een quiz, een oud YouTube-filmpje, een stemming of een opdracht) en een samenvatting. Er zijn 8 soorten inleidingen en 8 soorten samenvattingen. Waarom je het onderwerp koos, verzin je zelf. De klok staat stil tijdens een filmpje.
 
 | <img src="docs/inleiding.jpg" alt="Inleiding" width="270"> | <img src="docs/quiz.jpg" alt="Quiz" width="270"> | <img src="docs/filmpje.jpg" alt="Filmpje" width="270"> |
 |---|---|---|
