@@ -30,15 +30,22 @@ Elke kaart maakt een geluidje. Klik op het vinkje om een kaart aan of uit te zet
 
 <img src="docs/mobiel.png" alt="Homepage, rad en kaart op een telefoon" width="640">
 
+## De presentaties
+
+Elke presentatie heeft een inleiding, vier weetjes, iets om samen te doen (een quiz, een oud YouTube-filmpje, een stemming of een opdracht) en een samenvatting. De klok staat stil tijdens een filmpje.
+
+| <img src="docs/inleiding.jpg" alt="Inleiding" width="270"> | <img src="docs/quiz.jpg" alt="Quiz" width="270"> | <img src="docs/filmpje.jpg" alt="Filmpje" width="270"> |
+|---|---|---|
+
 ## Speltypes
 
 - **Klassiek**: iedereen ziet wie je nadoet.
 - **Raad wie**: alleen jij weet het. Raden ze het? 3 punten extra.
-- **Sneltrein**: 1 minuut, en de slides gaan vanzelf door.
+- **Sneltrein**: 1 minuut, een korte presentatie, en de slides gaan vanzelf door.
 
 ## Van tevoren
 
-1. Print [`papiertjes.pdf`](papiertjes.pdf) (18 A4'tjes) en knip op de stippellijn.
+1. Print [`papiertjes.pdf`](papiertjes.pdf) (31 A4'tjes) en knip op de stippellijn.
 2. Open het spel op een groot scherm en klik rechtsboven op het icoontje voor groot scherm.
 3. Vul de spelers in. Draaien maar!
 
@@ -46,7 +53,7 @@ Bladeren gaat met de pijltjes, de spatiebalk of een klik.
 
 ## Zelf iets toevoegen
 
-Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/`, `img/wie/` en `img/los/` (uitgeknipt) en een geluidje in `geluid/`, en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`.
+Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/`, `img/wie/` en `img/los/` (uitgeknipt) en een geluidje in `geluid/`, en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`. Alleen de filmpjes hebben internet nodig.
 
 ---
 

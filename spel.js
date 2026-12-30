@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s),OPSLAG="presentatie-imitatie";
-const leeg=()=>({modus:"klassiek",namen:["","","",""],minuten:2,rondes:1,schudden:true,actief:false,spelers:[],beurt:0,op1:[],op2:[],geteld:false,uit:[]});
+const leeg=()=>({modus:"klassiek",namen:["","","",""],minuten:3,rondes:1,schudden:true,actief:false,spelers:[],beurt:0,op1:[],op2:[],geteld:false,uit:[]});
 const lees=(k,v)=>{try{return JSON.parse(localStorage.getItem(k))??v}catch{return v}},schrijf=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let S={...leeg(),...lees(OPSLAG,{})};const bewaar=()=>schrijf(OPSLAG,S);
 PRESENTATIES.forEach((p,i)=>p.nr=i+1);PERSONAGES.forEach((w,i)=>w.nr=i+1);
@@ -71,7 +71,7 @@ function instellen(){const lijst=div("namen"),tel=maak("b");
  const teken=()=>{lijst.replaceChildren(...S.namen.map((n,i)=>{const v=maak("input",{value:n,placeholder:"Speler "+(i+1),maxLength:12,oninput(){S.namen[i]=v.value;bewaar()},onkeydown(e){if(e.key!=="Enter")return;const l=[...lijst.querySelectorAll("input")];(l[i+1]||v).focus()}});v.setAttribute("aria-label","Naam speler "+(i+1));return maak("label",{},plaatje(beeld(i)),v)}));lijst.classList.toggle("veel",S.namen.length>8);tel.textContent=S.namen.length};
  const bol=(t,f,l)=>{const b=druk("bol",()=>{f();bewaar();teken()},t);b.setAttribute("aria-label",l);return b};
  const keuze=(t,k,o)=>{const r=div("opties"),z=()=>r.replaceChildren(...o.map(([w,l])=>{const b=pil(l,()=>{S[k]=w;bewaar();z()},S[k]===w?"aan":"");b.setAttribute("aria-pressed",S[k]===w);return b}));z();return div("keuze",maak("h2",{textContent:t}),r)};
- const rechts=div("instel");if(S.modus!=="trein")rechts.append(keuze("Tijd","minuten",[[1,"1 min"],[2,"2 min"],[3,"3 min"]]));
+ const rechts=div("instel");if(S.minuten===1)S.minuten=3;if(S.modus!=="trein")rechts.append(keuze("Tijd","minuten",[[2,"2 min"],[3,"3 min"],[5,"5 min"]]));
  rechts.append(keuze("Rondes","rondes",[[1,"1"],[2,"2"],[3,"3"]]),keuze("Volgorde","schudden",[[true,"Husselen"],[false,"Op lijst"]]));
  teken();toonScherm("instellen",[kies],kop("Wie doen er mee?",{z:60}),div("zwart",div("aantal",maak("h2",{textContent:"Spelers"}),bol("-",()=>S.namen.length>2&&S.namen.pop(),"Speler minder"),tel,bol("+",()=>S.namen.length<16&&S.namen.push(""),"Speler erbij")),lijst),rechts,druk("speel",nieuw,tekst("Start!",{stijl:"paars",z:92,r:-5}),maak("small",{textContent:MODI[S.modus].naam})))}
 function nieuw(){const g=[];S.spelers=S.namen.map((n,i)=>{let b=n.trim()||"Speler "+(i+1),x=b,k=2;while(g.includes(x))x=b+" "+k++;g.push(x);return{naam:x,foto:i,punten:0,info:0,imitatie:0}});

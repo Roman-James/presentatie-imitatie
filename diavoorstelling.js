@@ -12,12 +12,35 @@ const vorm=(soort,tekst,x,y,b,h,k={})=>{const V={
  const e=maak("div",{className:"vorm v-"+soort,innerHTML:`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${V[soort]}" fill="${k.vul||"#99ccff"}" stroke="#000" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`},maak("span",{textContent:tekst}));
  Object.assign(e.style,{left:x+"px",top:y+"px",width:b+"px",height:h+"px",animationDelay:(k.na??1.2)+"s"});e.classList.add(k.in||"in-zoom");return e};
 
-function maakDia(P,n,speler){
+/* volgorde van de slides: 0 = titel, 1 t/m 4 = weetjes, 5 = vragen */
+const volgorde9=P=>{const l=[1,2,3,4],x=P.extra;if(x)l.splice(x.na||4,0,"extra");return[0,...(P.inleiding?["in"]:[]),...l,...(P.slot?["slot"]:[]),5]};
+
+function maakDia(P,n,speler,W,pauze=()=>0){
  const nr=PRESENTATIES.indexOf(P),hoe=(P.indeling||["midden","zij","zij","zij","zij","man"])[n]||"zij",ix=hoe.indexOf(":"),soort=ix<0?hoe:hoe.slice(0,ix),rest=ix<0?"":hoe.slice(ix+1);
- const d=maak("div",{className:`dia thema-${P.thema} ${n?n<5?"i":"e":"t"}-${soort}`}),zet=(...x)=>d.append(...x);
+ const d=maak("div",{className:`dia thema-${P.thema} ${isNaN(n)?"x-"+n:(n?n<5?"i":"e":"t")+"-"+soort}`}),zet=(...x)=>d.append(...x);
  const img=(m,x,y,b,h,dr=0,k="")=>{const e=maak("img",{src:dfoto(P,m),alt:"",className:k});Object.assign(e.style,{left:x+"px",top:y+"px",width:b+"px",height:h+"px",rotate:dr+"deg"});if(m>5)e.onerror=()=>e.src=dfoto(P,1);return e};
  const wa=(t,st,x,y,b,h)=>{const c=wordart(t,st,b,h);c.style.left=x+"px";c.style.top=y+"px";return c};
  const vak=(t,k,x,y,b)=>{const e=maak("p",{className:k,textContent:t});Object.assign(e.style,{left:x+"px",top:y+"px",width:b+"px"});return e};
+ const lijstje=(r,x,y,b,k="",t="ul")=>{const l=maak(t,{className:k});r.forEach((v,i)=>{const li=maak("li",{textContent:v,className:"in-"+["vlieg","typ","stuiter"][nr%3]});li.style.animationDelay=.9+i*.6+"s";l.append(li)});Object.assign(l.style,{left:x+"px",top:y+"px",width:b+"px"});return l};
+ const knop=(t,k,x,y,b,h,f)=>{const e=maak("button",{type:"button",className:k,textContent:t,onclick:f});Object.assign(e.style,{left:x+"px",top:y+"px",width:b+"px",height:h+"px"});return e};
+ if(n==="in"){const[w,v]=P.inleiding,ik=(x,y,m)=>{const e=W?maak("img",{src:`img/wie/${W.id}.jpg`,alt:"",className:"ikke"}):maak("div",{className:"ikke wie",textContent:"?"});Object.assign(e.style,{left:x+"px",top:y+"px",width:m+"px",height:m+"px"});return e},r=["Ik ben "+(W?W.naam:"???"),"Dit gaat over "+P.naam.toLowerCase().replace("dinosaurussen","dino's"),w];
+  [()=>zet(maak("h1",{textContent:"Even voorstellen"}),ik(50,170,250),lijstje(r,330,170,610),img(3,50,450,250,235,0,"heel"),vorm("wolk",v,340,440,580,265,{vul:"#fff",na:2.8})),
+   ()=>zet(img(6,0,0,960,720),wa("Inleiding",nr+2,30,14,900,170),ik(60,200,220),lijstje(r,310,200,610,"doos"),vorm("wolkl",v,220,455,640,250,{vul:"#ffff99",na:2.8})),
+   ()=>zet(maak("h1",{textContent:"Wie ben ik?"}),lijstje(r,30,170,600),ik(660,160,250),img(7,660,440,250,240,0,"heel"),vorm("wolk",v,40,440,580,265,{vul:"#ffcc99",na:2.8}))][nr%3]();return d}
+ if(n==="slot"){const r=P.slot[0].split("|");
+  [()=>zet(maak("h1",{textContent:"Samenvatting"}),lijstje(r,30,190,540,"tel","ol"),img(2,600,190,320,440)),
+   ()=>zet(wa("Onthoud dit!",nr+2,30,14,900,180),...r.flatMap((t,i)=>[img(i+2,30+i*305,220,290,230),vak(i+1+". "+t,"onder",30+i*305,470,290)])),
+   ()=>zet(img(4,0,0,960,720),wa("Samenvatting",nr+3,30,20,900,190),lijstje(r,110,330,740,"doos tel","ol"))][nr%3]();return d}
+ if(n==="extra"){const x=P.extra,kopje=t=>maak("h1",{textContent:t,className:t.length>24?"lang":""}),R=(x.opties||"").split("|"),K=["#ffff66","#99ccff","#ff99cc"];d.classList.add("x-"+x.soort);({
+  film(){const web=location.protocol.startsWith("http"),url="https://www.youtube.com/watch?v="+x.yt,
+    scherm=maak("div",{className:"beeldbuis"},maak("img",{src:dfoto(P,1),alt:""}),maak("button",{type:"button",className:"play",textContent:"►",onclick(){if(!web){open(url,"_blank","noopener");return}pauze(1);scherm.replaceChildren(maak("iframe",{src:`https://www.youtube-nocookie.com/embed/${x.yt}?autoplay=1&rel=0&playsinline=1`,allow:"autoplay; encrypted-media; fullscreen",allowFullscreen:true,referrerPolicy:"strict-origin-when-cross-origin",title:x.titel}))}}));scherm.querySelector(".play").setAttribute("aria-label","Filmpje afspelen");
+    zet(kopje(x.titel),maak("div",{className:"filmraam"},maak("b",{textContent:"Filmpje.avi"}),scherm,maak("div",{className:"balkje"},maak("a",{href:url,target:"_blank",rel:"noopener",textContent:"Open op YouTube"}))))},
+  quiz(){const uit=vorm("ster",x.uitleg,540,330,410,370,{vul:"#ffff00",na:0,in:"in-zoom"});if(x.geluid)zet(knop("♪ Luister","luister",590,170,300,90,()=>typeof laatHoren==="function"&&laatHoren(x.geluid,1)));else zet(img(7,560,170,360,300,0,"heel"));
+    zet(kopje(x.vraag),...R.map((t,i)=>{const b=knop("ABC"[i]+". "+t,"keus",30,190+i*165,500,130,()=>{if(i===x.goed){b.classList.add("goed");[...d.querySelectorAll(".keus")].forEach(k=>k.disabled=true);d.append(uit);typeof geluid==="object"&&geluid.tada()}else{b.classList.add("fout");b.disabled=true}});b.style.background=K[i];return b}))},
+  stem(){zet(kopje(x.vraag),...R.map((t,i)=>{let a=0;const c=maak("b",{textContent:"0"}),b=knop("","urn",40+i*450,170,430,400,()=>{c.textContent=++a});b.append(maak("span",{textContent:t}),c);b.style.background=K[i+1];b.setAttribute("aria-label",t+", stem erbij");return b}),vak("Tel de vingers en klik","door",0,610,960))},
+  doe(){let t=0;const c=knop("Start","wekker",570,250,340,340,()=>{if(t)return;let s=x.sec;c.textContent=s;pauze(1);t=setInterval(()=>{if(!c.isConnected)return clearInterval(t);c.textContent=--s||"Klaar!";if(!s){clearInterval(t);t=0;pauze(0);typeof geluid==="object"&&geluid.tada()}else if(s<=5&&typeof geluid==="object")geluid.piep()},1000)});zet(kopje(x.titel),img(1,40,190,480,340,0,"heel"),c,vak(x.vraag,"door dik klein",0,620,960))},
+  geheugen(){const k=[0,7,11,13,15,23,3].map(i=>PRESENTATIES[(nr+1+i)%PRESENTATIES.length]).filter(q=>q!==P).slice(0,6),v=k.map((q,i)=>{const b=knop("","tegel",75+i%3*275,165+(i/3|0)*215,260,200,()=>{if(d.dataset.fase==="2")b.classList.toggle("open")});b.append(maak("img",{src:dfoto(q,1),alt:""}),maak("span",{textContent:"?"}));b.setAttribute("aria-label","Vakje "+(i+1));return b}),s=knop("Start","luister",330,612,300,84,()=>{d.dataset.fase="1";let w=6;s.disabled=true;s.textContent=w;const t=setInterval(()=>{s.textContent=--w;if(!w){clearInterval(t);d.dataset.fase="2";s.textContent="Wat lag waar?"}},1000)});zet(kopje(x.vraag),...v,s)}
+ }[x.soort]||(()=>0))();return d}
  if(n===0){const t=P.slides[0][0],door="Door: "+speler;({
   midden(){zet(wa(t,nr,30,24,900,230),img(1,260,264,440,330,0,"heel"),vak(door,"door",0,622,960))},
   vol(){zet(img(1,0,0,960,720),wa(t,nr,30,30,900,250),vak(door,"door doos",300,610,360))},
@@ -75,19 +98,20 @@ function diavoorstelling({P,W,speler,seconden,geheim,auto,geluid}){return new Pr
  const kn=(t,f,l)=>{const b=maak("button",{textContent:t,onclick:f});b.setAttribute("aria-label",l);return b};
  show.replaceChildren(maak("aside",{},wie,maak("b",{textContent:geheim?"Wie is dit?":W.naam}),maak("small",{textContent:speler})),doek,maak("aside",{},klok,maak("div",{className:"pijlen"},kn("◄",()=>ga(-1),"Vorige slide"),kn("►",()=>ga(1),"Volgende slide")),kn("stoppen",()=>stop(),"Presentatie stoppen")));
  show.hidden=false;
- let n=-1,nu=null,bezig=0,over=false,zak=[];const eind=Date.now()+seconden*1000;let oud=seconden;
+ const rij=auto?[0,1,2,3,4,5]:volgorde9(P),laatste=rij.length;let stilSinds=0;const pauze=b=>{if(over)return;if(b){stilSinds||=Date.now()}else if(stilSinds){eind+=Date.now()-stilSinds;stilSinds=0}};
+ let n=-1,nu=null,bezig=0,over=false,zak=[];let eind=Date.now()+seconden*1000;let oud=seconden;
  const stil=matchMedia("(prefers-reduced-motion:reduce)").matches;
- function toon(m){if(over)return;const e=m===6?maak("div",{className:"dia zwart",textContent:"Einde van de diavoorstelling, klik om af te sluiten."}):maakDia(P,m,speler),o=nu,id=++bezig;
+ function toon(m){if(over)return;pauze(0);nu?.querySelector("iframe")?.remove();typeof clip==="object"&&clip.pause();const e=m===laatste?maak("div",{className:"dia zwart",textContent:"Einde van de diavoorstelling, klik om af te sluiten."}):maakDia(P,rij[m],speler,geheim?null:W,pauze),o=nu,id=++bezig;
   [...doek.children].forEach(x=>x!==o&&x.remove());if(o)klaarmaken(o);doek.append(e);nu=e;n=m;
-  if(m===6||!o||stil){klaarmaken(e);return}
+  if(m===laatste||!o||stil){klaarmaken(e);return}
   if(!zak.length)zak=Object.keys(OVERGANG).sort(()=>Math.random()-.5);const f=OVERGANG[diavoorstelling.vast||zak.pop()],t0=performance.now();geluid.overgang();
   (function stap(){if(id!==bezig)return;const p=Math.min(1,(performance.now()-t0)/1000);f(e,p,o);if(p<1)requestAnimationFrame(stap);else{klaarmaken(e);o.remove()}})()}
- function ga(r){if(over)return;const m=n+r;if(m<0)return;if(m>6)return stop();if(auto&&m===6)return;toon(m)}
+ function ga(r){if(over)return;const m=n+r;if(m<0)return;if(m>laatste)return stop();if(auto&&m===laatste)return;toon(m)}
  const toets=e=>{if([" ","ArrowRight","PageDown","Enter"].includes(e.key)){e.preventDefault();ga(1)}else if(["ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();ga(-1)}else if(e.key==="Escape")stop()};
- const klik=e=>{if(doek.contains(e.target))ga(1)};
+ const klik=e=>{if(doek.contains(e.target)&&!e.target.closest("button,a,iframe"))ga(1)};
  addEventListener("keydown",toets);show.addEventListener("click",klik);
  function weg(){clearInterval(t);removeEventListener("keydown",toets);show.removeEventListener("click",klik);show.hidden=true;show.replaceChildren();klaar()}
  function stop(tijd){if(over)return;over=true;clearInterval(t);bezig++;if(nu)klaarmaken(nu);if(tijd){geluid.alarm();doek.append(maak("div",{className:"tijdop"},wordart("Tijd is op!",1,900,330)));setTimeout(weg,2300)}else{geluid.applaus();weg()}}
- function tik(){const r=Math.max(0,Math.ceil((eind-Date.now())/1000));klok.textContent=`${r/60|0}:${String(r%60).padStart(2,"0")}`;klok.classList.toggle("haast",r<=10);if(r!==oud&&r<=10&&r)geluid.piep();oud=r;if(auto&&!over){const m=Math.min(5,Math.floor((seconden-r)/(seconden/6)));if(m>n)toon(m)}if(!r)stop(true)}
+ function tik(){klok.classList.toggle("stil",!!stilSinds);if(stilSinds)return;const r=Math.max(0,Math.ceil((eind-Date.now())/1000));klok.textContent=`${r/60|0}:${String(r%60).padStart(2,"0")}`;klok.classList.toggle("haast",r<=10);if(r!==oud&&r<=10&&r)geluid.piep();oud=r;if(auto&&!over){const m=Math.min(5,Math.floor((seconden-r)/(seconden/6)));if(m>n)toon(m)}if(!r)stop(true)}
  var t=setInterval(tik,200);toon(0);tik();document.activeElement?.blur()
 })}
