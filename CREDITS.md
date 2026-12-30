@@ -216,7 +216,15 @@ Bowlby One, Mystery Quest, Emilys Candy en Righteous (SIL Open Font License, zie
 
 ## Geluid
 
-De stemmen zijn computerstemmen, niet de echte mensen: [Piper](https://github.com/rhasspy/piper) met de Nederlandse stemmen rdh en nathalie (CC0). Muziekjes en piepjes zijn zelf gemaakt. Deze opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms vervormd:
+Echte stemmen, ingekort, van Wikimedia Commons:
+
+| Kaart | Opname | Maker | Licentie |
+|---|---|---|---|
+| Dracula | [Dracula trailer (1931)](https://commons.wikimedia.org/wiki/File:Dracula_trailer_(1931).webm) | Realart Pictures | Publiek domein |
+| Michael Jackson | [White House speech 1984](https://commons.wikimedia.org/wiki/File:Michael_Jackson_White_House_speech_1984.webm) | Yovt (uploader) | Publiek domein |
+| Albert Einstein | [Voice of Albert Einstein](https://commons.wikimedia.org/wiki/File:03_ALBERT_EINSTEIN.ogg) | Radio Universidad Nacional de La Plata | CC BY-SA 3.0 (dit geluid ook) |
+
+De andere stemmen zijn nog computerstemmen, niet de echte mensen: [Piper](https://github.com/rhasspy/piper) met de Nederlandse stemmen rdh en nathalie (CC0). Muziekjes en piepjes zijn zelf gemaakt. Deze opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms vervormd:
 
 | Opname | Maker | Licentie |
 |---|---|---|
