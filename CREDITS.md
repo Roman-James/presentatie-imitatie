@@ -255,13 +255,13 @@ Deze kaarten spelen een kort fragment af met de speler van YouTube zelf. De film
 | Max Verstappen | ["That Was Simply Lovely"🥰🦁- Sao Paulo Grand Prix 2024 #maxverstappen](https://www.youtube.com/watch?v=WYKmeyVf2a0&t=12s) | Piston |
 | Britney Spears | [Britney Spears Interview, MTV Awards Rehearsal](https://www.youtube.com/watch?v=3LaOAlJ6khg&t=0s) | AP Archive |
 | Snoop Dogg | [Snoop Dogg.. I wanna thank me.](https://www.youtube.com/watch?v=wGRF3GQ4Wdk&t=0s) | LATINA INCA |
-| Borat | [Hello My Name A Borat - BORAT. Remastered [HD]](https://www.youtube.com/watch?v=eBSD0TmYXuY&t=27s) | The Channel That Can't Take Anything Seriously |
+| Borat | [a 'NOT' Joke - Borat](https://www.youtube.com/watch?v=tRqtTDJGAPM&t=39s) | Bohollywood |
 | André Hazes | [Outtake documentaire 'Zij gelooft in Mij'](https://www.youtube.com/watch?v=QNqBf9jhO78&t=0s) | André Hazes |
 | Paris Hilton | ["That's Hot" - The Simple Life](https://www.youtube.com/watch?v=M9Z8qjK-bcM&t=0s) | swim100278 |
 | Mr. Bean | [Mr Bean’s Unexpected Art Gallery Speech! 🎨 - Bean: the Movie - Mr Bean](https://www.youtube.com/watch?v=PWH2MEDkf8c&t=39s) | Mr Bean |
 | Jack Sparrow | [Every time Jack Sparrow said savvy](https://www.youtube.com/watch?v=TEYoe7MuFUE&t=0s) | Every Timer |
 | Darth Vader | [Star Wars Episode V: The Empire Strikes Back - “No, I am your father”](https://www.youtube.com/watch?v=zVNkYuZjiTQ&t=0s) | BigGeek2256 |
-| Super Mario | [Charles Martinet: It's-A Me, Mario! - Guinness World Records](https://www.youtube.com/watch?v=R-XUZE--qU8&t=88s) | Guinness World Records |
+| Super Mario | [Charles Martinet // Personal Message - "It's a-me, Mario!"](https://www.youtube.com/watch?v=FJU0QOotqGA&t=0s) | Marwan Elgamal |
 | Yoda | [Do. Or do not. There is no try. Yoda (Star wars)](https://www.youtube.com/watch?v=p_tYQRP4QWM&t=2s) | YourASlaveWakeUp |
 | Rapper Sjors | [Rapper Sjors is Boos](https://www.youtube.com/watch?v=S6raYu0yK4M&t=85s) | BrandNEW |
 | Geert Wilders | [Wilders schoffeert Rutte: ''Doe eens normaal man!''](https://www.youtube.com/watch?v=71p_vU90__k&t=44s) | DutchProgramm |
