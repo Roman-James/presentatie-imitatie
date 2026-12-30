@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/rad.gif" alt="Het rad draait en stopt bij hamsters" width="640">
+<img src="docs/start.png" alt="De homepage van Presentatie Imitatie" width="720">
 
 # Presentatie Imitatie
 
@@ -14,11 +14,15 @@
 
 ## Zo werkt het
 
-| 1. Kies je spel | 2. Draai aan het rad | 3. Presenteer |
+| 1. Homepage | 2. Draai aan het rad | 3. Pak je kaarten |
 |:---:|:---:|:---:|
-| <img src="docs/start.png" alt="Drie speltypes" width="270"> | <img src="docs/klaar.png" alt="Hamsters als Donald Trump" width="270"> | <img src="docs/slide.png" alt="Titelslide over hamsters" width="270"> |
-| **4. Zijn er nog vragen?** | **5. Punten en tussenstand** | **Papiertje erbij** |
-| <img src="docs/einde.png" alt="Laatste slide" width="270"> | <img src="docs/stand.png" alt="Tussenstand" width="270"> | <img src="docs/papiertjes.png" alt="Papiertjes en kaartjes" width="270"> |
+| <img src="docs/start.png" alt="Homepage met kaarten van beroemdheden" width="270"> | <img src="docs/rad.gif" alt="Het rad" width="270"> | <img src="docs/klaar.png" alt="Hamsters als Donald Trump" width="270"> |
+| **4. Presenteer** | **5. Punten en stand** | **Papiertjes erbij** |
+| <img src="docs/slide.png" alt="Titelslide over hamsters" width="270"> | <img src="docs/stand.png" alt="Tussenstand" width="270"> | <img src="docs/papiertjes.png" alt="Papiertjes en kaartjes om te printen" width="270"> |
+
+## 24 beroemdheden, 24 onderwerpen
+
+<img src="docs/kaarten.png" alt="Alle kaarten van de beroemdheden" width="640">
 
 ## Speltypes
 
@@ -29,15 +33,15 @@
 ## Van tevoren
 
 1. Print [`papiertjes.pdf`](papiertjes.pdf) (18 A4'tjes) en knip op de stippellijn.
-2. Open het spel op een groot scherm en klik op **groot scherm**.
+2. Open het spel op een groot scherm en klik op **Groot scherm**.
 3. Vul de spelers in. Draaien maar!
 
 Bladeren gaat met de pijltjes, de spatiebalk of een klik.
 
 ## Zelf iets toevoegen
 
-Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/` en `img/wie/`, en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`.
+Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/`, `img/wie/` en `img/los/` (uitgeknipt), en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`.
 
 ---
 
-<sub>Foto's: Open Images en Wikimedia Commons, zie [CREDITS.md](CREDITS.md). Lettertypes: Fredoka, Anton en Archivo Black (OFL). Dit is een parodiespel; de personen op de foto's hebben er niets mee te maken.</sub>
+<sub>Foto's: Open Images en Wikimedia Commons, zie [CREDITS.md](CREDITS.md). Lettertypes: Bowlby One, Mystery Quest, Emilys Candy, Righteous, Anton en Archivo Black (OFL). Dit is een parodiespel; de personen op de foto's hebben er niets mee te maken.</sub>

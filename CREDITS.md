@@ -205,3 +205,11 @@ Deze foto's komen van Wikimedia Commons. Ze zijn bijgesneden en verkleind. De be
 | [sparrow.jpg](https://commons.wikimedia.org/wiki/File:Cosplay_of_Jack_Sparrow_at_GalaxyCon_Richmond_2020_%2849666724063%29.jpg) | Super Festivals | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | [vader.jpg](https://commons.wikimedia.org/wiki/File:SWC_6_-_Darth_Vader_Costume_%287865106344%29.jpg) | Sam Howzit | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | [mario.jpg](https://commons.wikimedia.org/wiki/File:DSCF2423s_%28234178912%29.jpg) | deradrian | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+
+## Uitgeknipte plaatjes
+
+De plaatjes in `img/los/` zijn uitgeknipt uit de foto's hierboven en vallen onder dezelfde licentie.
+
+## Extra lettertypes
+
+Bowlby One, Mystery Quest, Emilys Candy en Righteous (SIL Open Font License, zie `fonts/`).
