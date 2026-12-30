@@ -3,68 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nadoen!</title>
+<title>Presentatie Imitatie</title>
 <meta name="description" content="Draai aan het rad en geef een presentatie als iemand anders.">
-<link rel="icon" href="img/wie/trump.png">
+<link rel="icon" href="img/slides/hamsters-1.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div id="stage">
- <div class="xp-title"><b class="ie">e</b><span id="vensternaam">Nadoen! - Windows Internet Explorer</span><i class="xb">_</i><i class="xb">□</i><i class="xb rood">×</i></div>
- <div class="xp-adres"><span class="rond">◄</span><span class="rond klein">►</span><div class="url">🌐 http://www.nadoen.nl/<span id="pad"></span></div><span class="ga">➜ Ga naar</span></div>
-
- <main id="pagina">
-  <header>
-   <div class="logo"><span>N</span><span>a</span><span>d</span><span>o</span><span>e</span><span>n</span><span>!</span></div>
-   <div class="slogan">praatjes houden als iemand anders</div>
-   <div class="hand">Vrienden maken<br>&nbsp;&nbsp;&nbsp;Vrienden nadoen <em>♥</em></div>
-   <div class="koppen" id="koppen"></div>
-  </header>
-  <nav>
-   <button data-doe="vrienden">Vrienden</button><button data-doe="krabbels">Krabbels</button>
-   <a href="print.html" target="_blank">Papiertjes</a><button data-doe="scherm">Groot scherm</button>
-   <button data-doe="opnieuw">Opnieuw</button>
-  </nav>
-
-  <div class="kolommen">
-   <aside>
-    <div class="polaroid"><img id="mijnfoto" alt=""><b id="mijnnaam"></b><small>is aan de beurt ♥</small></div>
-    <ul class="acties">
-     <li><button data-doe="volgende">⏭️ Volgende vriend</button></li>
-     <li><button data-doe="vrienden">➕ Voeg vriend toe</button></li>
-    </ul>
-    <div class="blok"><h3>Tijd</h3><div class="tijden" id="tijden"></div></div>
-   </aside>
-
-   <section class="midden">
-    <div class="raderen">
-     <div class="rad"><h2>Waarover?</h2><div class="wijzer"></div><canvas id="rad1" width="330" height="330"></canvas></div>
-     <div class="rad"><h2>Als wie?</h2><div class="wijzer"></div><canvas id="rad2" width="330" height="330"></canvas></div>
-    </div>
-    <button id="draai"><span>DRAAIEN!!</span></button>
-   </section>
-
-   <aside class="rechts">
-    <div class="blok"><h3>Mijn Muziek</h3><div class="muziek">
-      <canvas id="eq" width="60" height="30"></canvas><div><b id="liedje">Hamsterdans</b><small id="muziekstatus">uit</small></div>
-      <div class="knopjes"><button data-doe="vorig">◄◄</button><button data-doe="speel" id="speel">►</button><button data-doe="volgend">►►</button></div></div></div>
-    <div class="blok groeit"><h3>Populairste vrienden</h3><ol id="top"></ol></div>
-    <div class="blinkie roze">♥ 100% mezelf?! ♥</div><div class="blinkie zwart">★ doe eens normaal ★</div>
-   </aside>
-  </div>
- </main>
-
- <div id="show" hidden>
-  <div id="slide"></div>
-  <div class="balk"><img id="showwie" alt=""><div><small id="showspeler"></small><b id="shownaam"></b></div>
-   <button data-doe="terug">◄</button><span id="nr"></span><button data-doe="verder">►</button>
-   <div class="tijdbalk"><i id="tijdvul"></i></div><b id="klok"></b><button data-doe="klaar">Klaar!</button></div>
- </div>
-
- <div id="laag" hidden></div>
- <div class="xp-start"><b class="start">start</b><span class="taak">🌐 Nadoen!</span><span class="tray">🔊 <span id="uur"></span></span></div>
+ <header>
+  <button class="logo" data-doe="home" aria-label="Naar het begin"><b>presentatie</b><i>imitatie</i></button>
+  <nav id="stappen"></nav>
+  <div class="rechts"><button data-doe="geluid" id="geluid">geluid aan</button><button data-doe="scherm">groot scherm</button></div>
+ </header>
+ <main id="kader"><div id="scherm"></div></main>
+ <footer id="spelers"></footer>
+ <div id="show" hidden></div>
 </div>
 <script src="data.js"></script>
-<script src="game.js"></script>
+<script src="wordart.js"></script>
+<script src="diavoorstelling.js"></script>
+<script src="spel.js"></script>
 </body>
 </html>

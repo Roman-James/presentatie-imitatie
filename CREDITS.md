@@ -2,6 +2,8 @@
 
 Alle foto's komen uit [Open Images](https://storage.googleapis.com/openimages/web/index.html) en zijn gemaakt door mensen op Flickr. Licentie: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Ze zijn bijgesneden, verkleind en expres heel crunchy gemaakt.
 
+## Onderwerpen
+
 | Plaatje | Foto | Maker |
 |---|---|---|
 | hamsters-1.jpg | [photo from Unsplash (2074)](https://www.flickr.com/photos/130448072@N02/16777109689/) | [Du Truong](https://www.flickr.com/people/130448072@N02/) |
@@ -124,3 +126,34 @@ Alle foto's komen uit [Open Images](https://storage.googleapis.com/openimages/we
 | fietsen-3.jpg | [Yahoo bike spotted in SF mission](https://www.flickr.com/photos/sh1mmer/3922877636) | [Tom Hughes-Croucher](https://www.flickr.com/people/sh1mmer/) |
 | fietsen-4.jpg | [SanFrancisco A city of bicycles](https://www.flickr.com/photos/davebloggs007/14902565371) | [Thank you for visiting my page](https://www.flickr.com/people/davebloggs007/) |
 | fietsen-5.jpg | [undefined](https://www.flickr.com/photos/rdmarsh/8289650934) | [David Marsh](https://www.flickr.com/people/rdmarsh/) |
+
+## Personages
+
+Deze foto's komen van Wikimedia Commons. Ze zijn bijgesneden en verkleind. De bewerkte versies van CC BY-SA-foto's vallen onder dezelfde licentie.
+
+| Plaatje | Maker | Licentie |
+|---|---|---|
+| [trump.jpg](https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait%2C_2025_%28cropped_headshot%29.jpg) | Daniel Torok | Public domain |
+| [ramsay.jpg](https://commons.wikimedia.org/wiki/File:ChefRamsay_%28cropped%29.jpg) | Leon Brocard | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [rutte.jpg](https://commons.wikimedia.org/wiki/File:Mark_Rutte_2015_%281%29.jpg) | Arneda Oomen, Rijksoverheid | CC0 |
+| [maxima.jpg](https://commons.wikimedia.org/wiki/File:Koningin-maxima-okt-15-s.jpg) | RVD, Jeroen van der Meyde | CC0 |
+| [freek.jpg](https://commons.wikimedia.org/wiki/File:Freek_Vonk_%282017%29.jpg) | DWDD | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| [arnold.jpg](https://commons.wikimedia.org/wiki/File:Governor_Schwarzenegger_%28headshot%29.png) | State of California | Public domain |
+| [vangaal.jpg](https://commons.wikimedia.org/wiki/File:Louis_van_Gaal_2014.jpg) | Congres in Beeld | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| [obama.jpg](https://commons.wikimedia.org/wiki/File:Barack_H._Obama_%284x5%29.png) | Pete Souza | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| [alexander.jpg](https://commons.wikimedia.org/wiki/File:Zijne_Majesteit_Koning_Willem-Alexander_met_koningsmantel_april_2013_%28cropped%29.jpeg) | Koos Breukel | CC0 |
+| [jackson.jpg](https://commons.wikimedia.org/wiki/File:Michael_Jackson_in_1988_%28enhanced%29_%28cropped%29.jpg) | Zoran Veselinovic | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [elvis.jpg](https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo%2C_1960.jpg) | Edward Roth | Public domain |
+| [verstappen.jpg](https://commons.wikimedia.org/wiki/File:Max_Verstappen_2017_Malaysia_1.jpg) | Morio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [britney.jpg](https://commons.wikimedia.org/wiki/File:Britney_Spears.jpg) | U.S. Navy, Seth Rossman | Public domain |
+| [einstein.jpg](https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg) | Oren Jack Turner | Public domain |
+| [snoop.jpg](https://commons.wikimedia.org/wiki/File:Snoop_Dogg_at_the_2024_Summer_Olympics_%28cropped%29.jpg) | Diplomatic Security Service | Public domain |
+| [queen.jpg](https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_1959_%28cropped%29.jpg) | Donald McKague | Public domain |
+| [borat.jpg](https://commons.wikimedia.org/wiki/File:Borat.jpg) | Skssoft, Michael Bulcik | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
+| [hazes.jpg](https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Hazes%28Cropped%29.jpg) | AVRO | [CC BY-SA 3.0 NL](https://creativecommons.org/licenses/by-sa/3.0/nl/) |
+| [paris.jpg](https://commons.wikimedia.org/wiki/File:Paris_Hilton_2009.jpg) | Toglenn | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [bean.jpg](https://commons.wikimedia.org/wiki/File:Polonia_Wax_Museum_Krak%C3%B3w_-_Mr._Bean_and_Olaf.jpg) | Tomasz Molina | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [dracula.jpg](https://commons.wikimedia.org/wiki/File:Bela_lugosi_dracula.jpg) | Universal Pictures, 1931 | Public domain |
+| [sparrow.jpg](https://commons.wikimedia.org/wiki/File:Cosplay_of_Jack_Sparrow_at_GalaxyCon_Richmond_2020_%2849666724063%29.jpg) | Super Festivals | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [vader.jpg](https://commons.wikimedia.org/wiki/File:SWC_6_-_Darth_Vader_Costume_%287865106344%29.jpg) | Sam Howzit | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [mario.jpg](https://commons.wikimedia.org/wiki/File:DSCF2423s_%28234178912%29.jpg) | deradrian | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
