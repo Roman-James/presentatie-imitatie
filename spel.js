@@ -43,7 +43,7 @@ const ICO={kaarten:'<rect x="6" y="8" width="28" height="42" rx="4" transform="r
 const icoon=(i,t,k,f)=>{const e=typeof f==="string"?maak("a",{href:f,target:"_blank"}):maak("button",{onclick(){geluid.klik();f()}});e.className="icoon "+k;e.innerHTML=`<svg width="64" height="56" viewBox="0 0 64 56" fill="#fff" aria-hidden="true">${ICO[i]}</svg><span>${t}</span>`;return e};
 const hussel=L=>L.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 function home(){S.actief=false;const O=hussel(doetMee(PRESENTATIES)),K=hussel(doetMee(PERSONAGES)),KOP=hussel(PERSONAGES.filter(w=>!["dracula","snoop","freek"].includes(w.id)));let n=0;
- const plek=(L,k,r)=>{const e=div("wissel "+k);e.zet=i=>{const x=L[i%L.length],b=druk("",()=>laatHoren(x.id),kaart(x,{r}));b.setAttribute("aria-label",x.naam);e.replaceChildren(b)};e.zet(0);return e};
+ const plek=(L,k,r)=>{const e=div("wissel "+k);e.zet=i=>{const x=L[i%L.length],b=druk("",()=>groot(x),kaart(x,{r}));b.setAttribute("aria-label",x.naam);e.replaceChildren(b)};e.zet(0);return e};
  const o=plek(O,"w1",-5),w=plek(K,"w2",5),strook=div("strook",...KOP.slice(0,9).map(x=>div("",plaatje(x.id))));
  const speel=druk("speel",kies,tekst("Spelen!",{stijl:"paars",z:104,r:-5}));
  toonScherm("home",null,strook,div("duo2",maak("span",{textContent:"Een presentatie over"}),o,maak("em",{textContent:"als"}),w),logo(410),
@@ -52,11 +52,22 @@ function home(){S.actief=false;const O=hussel(doetMee(PRESENTATIES)),K=hussel(do
  home.klok=setInterval(()=>{n++;n%2?w.zet((n+1)/2):o.zet(n/2);const i=(n*4)%9;strook.children[i].replaceChildren(plaatje(KOP[(9+n)%KOP.length].id,"nieuw"))},2200)}
 
 /* ---------- kaarten: bekijken, horen, aan en uit ---------- */
+/* echt fragment: film:["youtube-id", van, tot] in data.js; zonder internet klinkt geluid/<id>.mp3 */
+const heeftFilm=x=>x.film&&location.protocol.startsWith("http")&&navigator.onLine;
+function geluidje(x){if(!heeftFilm(x)){const b=druk("hoor",()=>laatHoren(x.id),"♪");b.speel=()=>laatHoren(x.id);return b}
+ const [id,van,tot]=x.film,e=div("tv"),knop=druk("hoor",()=>start(),"►"),stil=()=>e.replaceChildren(maak("img",{src:PERSONAGES.includes(x)?`img/wie/${x.id}.jpg`:dfoto(x,1),alt:""}),knop);knop.setAttribute("aria-label","Fragment afspelen");
+ function start(){clip.pause();const f=maak("iframe",{src:`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&start=${van}&end=${tot}&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`,allow:"autoplay; encrypted-media; fullscreen",title:x.naam,referrerPolicy:"strict-origin-when-cross-origin"});
+  const hoor=m=>{if(!f.isConnected)return removeEventListener("message",hoor);if(m.source!==f.contentWindow)return;try{const d=JSON.parse(m.data);if(d.info?.playerState===0){removeEventListener("message",hoor);stil()}}catch{}};
+  addEventListener("message",hoor);f.onload=()=>f.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}',"*");e.replaceChildren(f)}
+ e.speel=()=>{if(aan)start()};stil();return e}
+/* een kaart in het groot, met geluid en bij onderwerpen de presentatie */
+function groot(x,aanuit){const g=geluidje(x),r=[g],o=div("raak heel",kaart(x,{r:-3,groot:1.35})),weg=()=>{clip.pause();o.remove()};
+ if(PRESENTATIES.includes(x))r.push(oval("Bekijk presentatie",async()=>{clip.pause();$("#scherm").inert=true;o.remove();await diavoorstelling({P:x,speler:"jij",kijk:true,geluid});$("#scherm").inert=false},"smal"));
+ if(aanuit){const k=pil("",()=>{aanuit();z()},"breed"),z=()=>{const mee=!S.uit.includes(x.id);k.firstChild.textContent=mee?"Doet mee":"Doet niet mee";k.classList.toggle("aan",mee)};z();r.push(k)}
+ r.push(pil("Sluiten",weg));o.append(div("",...r));o.onclick=e=>e.target===o&&weg();$("#scherm").append(o);g.speel()}
 function alleKaarten(soort="wie"){const L=soort==="wie"?PERSONAGES:PRESENTATIES,teller=maak("b",{className:"teller"}),aanuit=x=>{S.uit=S.uit.includes(x.id)?S.uit.filter(i=>i!==x.id):[...S.uit,x.id];bewaar();kijk()};
- const vakken=L.map((x,i)=>{const b=druk("open",()=>groot(x),kaart(x,{r:[-3,2,-1,3][i%4],groot:.5})),v=druk("vink",()=>aanuit(x));b.setAttribute("aria-label",x.naam);const e=div("vakje",b,v);e.kijk=()=>{const mee=!S.uit.includes(x.id);e.classList.toggle("uit",!mee);v.textContent=mee?"✓":"✕";v.setAttribute("aria-label",x.naam+(mee?" doet mee":" doet niet mee"));v.setAttribute("aria-pressed",mee)};return e});
+ const vakken=L.map((x,i)=>{const b=druk("open",()=>groot(x,()=>aanuit(x)),kaart(x,{r:[-3,2,-1,3][i%4],groot:.5})),v=druk("vink",()=>aanuit(x));b.setAttribute("aria-label",x.naam);const e=div("vakje",b,v);e.kijk=()=>{const mee=!S.uit.includes(x.id);e.classList.toggle("uit",!mee);v.textContent=mee?"✓":"✕";v.setAttribute("aria-label",x.naam+(mee?" doet mee":" doet niet mee"));v.setAttribute("aria-pressed",mee)};return e});
  const kijk=()=>{vakken.forEach(e=>e.kijk());const n=L.filter(x=>!S.uit.includes(x.id)).length;teller.textContent=n?`${n} van ${L.length} doen mee`:"Niks aan? Dan doet alles mee"};
- const groot=x=>{laatHoren(x.id);const k=pil("",()=>{aanuit(x);z()},"breed"),z=()=>{const mee=!S.uit.includes(x.id);k.firstChild.textContent=mee?"Doet mee":"Doet niet mee";k.classList.toggle("aan",mee)};z();
-  const o=div("raak heel",kaart(x,{r:-3,groot:1.35}),div("",druk("hoor",()=>laatHoren(x.id),"♪"),k,pil("Sluiten",()=>o.remove())));o.onclick=e=>e.target===o&&o.remove();$("#scherm").append(o)};
  const allen=(t,f)=>pil(t,()=>{f();bewaar();kijk()},"mini"),ids=L.map(x=>x.id);
  toonScherm("kaarten",[home],div("tabs",pil("Karakters",()=>alleKaarten("wie"),soort==="wie"?"aan":""),pil("Onderwerpen",()=>alleKaarten("wat"),soort==="wat"?"aan":"")),div("alles",teller,allen("Alles aan",()=>S.uit=S.uit.filter(i=>!ids.includes(i))),allen("Alles uit",()=>S.uit=[...new Set([...S.uit,...ids])])),div("album"+(L.length>24?" meer":""),...vakken));kijk()}
 function uitleg(){const s=(n,i,t,u)=>div("stap",plaatje(i),tekst(n+". "+t,{z:40,max:235}),maak("p",{textContent:u}));
@@ -101,7 +112,7 @@ function rad(stap){
  function draai(){dr.disabled=true;$("#stage").classList.add("draait");const i=over[Math.random()*over.length|0],keus=lijst[i],van=hoek;let naar=-i*st+(Math.random()-.5)*st*.5;while(naar<van+vol*3)naar+=vol;const t0=performance.now(),ms=rad.ms||5200;let v=null;
   (function f(){if(!c.isConnected){$("#stage").classList.remove("draait");return}const p=Math.min(1,(performance.now()-t0)/ms);hoek=van+(naar-van)*(1-(1-p)**3.4);const n=((Math.round(-hoek/st)%lijst.length)+lijst.length)%lijst.length;if(n!==v){v=n;z.gat.zet(lijst[n].naam);toon(1100,.025,.035)}
    teken();if(p<1)requestAnimationFrame(f);else{$("#stage").classList.remove("draait");z.gat.classList.add("vol");z.gat.classList.remove("nu");setTimeout(()=>c.isConnected&&raak(keus),450)}})()}
- function raak(k){if(tweede)W=k;else P=k;geluid.tada();setTimeout(()=>o.isConnected&&laatHoren(k.id),500);const ok=oval(tweede||S.modus==="raad"?"Verder":"En nu: als wie?",()=>tweede?klaarVoor():S.modus==="raad"?stiekem():rad(2),"groot"),o=div("raak",kaart(k,{r:-4,groot:1.12}),div("",druk("hoor",()=>laatHoren(k.id),"♪"),ok,pil("Opnieuw draaien",()=>rad(stap))));$("#scherm").append(o);ok.focus({preventScroll:true})}
+ function raak(k){if(tweede)W=k;else P=k;geluid.tada();setTimeout(()=>o.isConnected&&g.speel(),700);const g=geluidje(k),ok=oval(tweede||S.modus==="raad"?"Verder":"En nu: als wie?",()=>tweede?klaarVoor():S.modus==="raad"?stiekem():rad(2),"groot"),o=div("raak",kaart(k,{r:-4,groot:1.12}),div("",g,ok,pil("Opnieuw draaien",()=>rad(stap))));$("#scherm").append(o);ok.focus({preventScroll:true})}
  const pijl=div("pijl");pijl.innerHTML='<svg width="96" height="92"><path d="M10 8H86L48 84Z" fill="url(#lime)" stroke="#1c0a40" stroke-width="8" stroke-linejoin="round"/></svg>';
  toonScherm("rad",naarMenu,z,div("draaischijf",c,pijl,dr),zijbalk());teken()}
 function stiekem(){const m=doetMee(PERSONAGES);if(m.every(x=>S.op2.includes(x.id)))S.op2=[];const o=m.filter(x=>!S.op2.includes(x.id));W=o[Math.random()*o.length|0];klaarVoor()}
@@ -109,7 +120,7 @@ function stiekem(){const m=doetMee(PERSONAGES);if(m.every(x=>S.op2.includes(x.id
 /* ---------- klaar? ---------- */
 function klaarVoor(){clip.pause();const g=S.modus==="raad",bij=(k,t)=>div("bij",k,maak("p",{textContent:t}));
  toonScherm("klaar",naarMenu,zin(speler(),P.naam,g?"???":W.naam),div("duo",bij(kaart(P,{r:-5}),"Pak papiertje "+P.nr),bij(g?achterkant({r:5}):kaart(W,{r:5}),g?`Pak stiekem kaartje ${W.nr}`:"Pak kaartje "+W.nr)),plaatje(beeld(speler().foto),"opknop"),druk("speel",presenteer,tekst("Start!",{stijl:"paars",z:92,r:-5}),maak("small",{textContent:S.modus==="trein"||S.minuten===1?"1 minuut":S.minuten+" minuten"})))}
-async function presenteer(){S.op1.push(P.id);S.op2.push(W.id);bewaar();clip.pause();$("#scherm").inert=true;await diavoorstelling({P,W,speler:speler().naam,seconden:diavoorstelling.sec||(S.modus==="trein"?60:S.minuten*60),geheim:S.modus==="raad",auto:S.modus==="trein",geluid});$("#scherm").inert=false;punten();if(S.modus==="raad")laatHoren(W.id)}
+async function presenteer(){S.op1.push(P.id);S.op2.push(W.id);bewaar();clip.pause();$("#scherm").inert=true;await diavoorstelling({P,W,speler:speler().naam,seconden:diavoorstelling.sec||(S.modus==="trein"?60:S.minuten*60),geheim:S.modus==="raad",auto:S.modus==="trein",geluid});$("#scherm").inert=false;punten();if(S.modus==="raad"){if(heeftFilm(W))groot(W);else laatHoren(W.id)}}
 
 /* ---------- punten ---------- */
 function punten(){const v={info:0,imitatie:0,raad:S.modus==="raad"?null:0},ok=oval("Naar de stand",()=>{const p=speler();p.info+=v.info;p.imitatie+=v.imitatie;p.punten+=v.info+v.imitatie+v.raad;S.beurt++;bewaar();tussenstand(p.naam)},"groot");ok.disabled=true;const kijk=()=>ok.disabled=!(v.info&&v.imitatie&&v.raad!==null);

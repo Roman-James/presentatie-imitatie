@@ -239,7 +239,34 @@ Echte stemmen, ingekort, van Wikimedia Commons:
 | John F. Kennedy | [Inaugurele rede, 1961](https://github.com/ggml-org/whisper.cpp/tree/master/samples) | Amerikaanse overheid | Publiek domein |
 | Albert Einstein | [Voice of Albert Einstein](https://commons.wikimedia.org/wiki/File:03_ALBERT_EINSTEIN.ogg) | Radio Universidad Nacional de La Plata | CC BY-SA 3.0 (dit geluid ook) |
 
-Alle andere kaarten hebben een echt geluid dat erbij past, geen stem van de persoon zelf. Die opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms sneller of langzamer gemaakt. Alleen de fietsbel is zelf gemaakt.
+Deze kaarten spelen een kort fragment af met de speler van YouTube zelf. De filmpjes staan niet in dit spel:
+
+| Kaart | Filmpje | Kanaal |
+|---|---|---|
+| Hamsters | [Screaming hamster](https://www.youtube.com/watch?v=uugkste3W0k&t=22s) | CatseyeRong |
+| Cactussen | [Playing the cactus](https://www.youtube.com/watch?v=QVjwEmzxy_w&t=0s) | Doug Hammer |
+| Flamingo's | [Greater flamingo sound, flamingo call](https://www.youtube.com/watch?v=TK_9z6mXaOk&t=2s) | Happy PonyTail |
+| Tuinkabouters | [Kabouter Plop - Kabouterdans](https://www.youtube.com/watch?v=qhBVYe5nB54&t=97s) | Kabouter Plop |
+| De maan | [One small step for man one giant leap for mankind audio](https://www.youtube.com/watch?v=kY4iToWbTcE&t=0s) | Wyatt Person |
+| Pinguïns | [Penguin funny donkey hee-haw call! Watch to the end!](https://www.youtube.com/watch?v=ZTmA9Q7IruU&t=31s) | Casper Badenhorst |
+| Duiven | [Close up of wood pigeon cooing 23.04.19](https://www.youtube.com/watch?v=NCd-RyQZJrs&t=7s) | angnatur |
+| Fietsen | [Bicycle Bell Sound Effect](https://www.youtube.com/watch?v=sZQxTTepbv4&t=0s) | GFX Sounds |
+| Louis van Gaal | [Louis van gaal -ben ik nou zo slim of jij zo dom](https://www.youtube.com/watch?v=2dchzuO4aY0&t=14s) | aDrunkenPlayer |
+| Max Verstappen | ["That Was Simply Lovely"🥰🦁- Sao Paulo Grand Prix 2024 #maxverstappen](https://www.youtube.com/watch?v=WYKmeyVf2a0&t=12s) | Piston |
+| Britney Spears | [Britney Spears Interview, MTV Awards Rehearsal](https://www.youtube.com/watch?v=3LaOAlJ6khg&t=0s) | AP Archive |
+| Snoop Dogg | [Snoop Dogg.. I wanna thank me.](https://www.youtube.com/watch?v=wGRF3GQ4Wdk&t=0s) | LATINA INCA |
+| Borat | [Hello My Name A Borat - BORAT. Remastered [HD]](https://www.youtube.com/watch?v=eBSD0TmYXuY&t=27s) | The Channel That Can't Take Anything Seriously |
+| André Hazes | [Outtake documentaire 'Zij gelooft in Mij'](https://www.youtube.com/watch?v=QNqBf9jhO78&t=0s) | André Hazes |
+| Paris Hilton | ["That's Hot" - The Simple Life](https://www.youtube.com/watch?v=M9Z8qjK-bcM&t=0s) | swim100278 |
+| Mr. Bean | [Mr Bean’s Unexpected Art Gallery Speech! 🎨 - Bean: the Movie - Mr Bean](https://www.youtube.com/watch?v=PWH2MEDkf8c&t=39s) | Mr Bean |
+| Jack Sparrow | [Every time Jack Sparrow said savvy](https://www.youtube.com/watch?v=TEYoe7MuFUE&t=0s) | Every Timer |
+| Darth Vader | [Star Wars Episode V: The Empire Strikes Back - “No, I am your father”](https://www.youtube.com/watch?v=zVNkYuZjiTQ&t=0s) | BigGeek2256 |
+| Super Mario | [Charles Martinet: It's-A Me, Mario! - Guinness World Records](https://www.youtube.com/watch?v=R-XUZE--qU8&t=88s) | Guinness World Records |
+| Yoda | [Do. Or do not. There is no try. Yoda (Star wars)](https://www.youtube.com/watch?v=p_tYQRP4QWM&t=2s) | YourASlaveWakeUp |
+| Rapper Sjors | [Rapper Sjors is Boos](https://www.youtube.com/watch?v=S6raYu0yK4M&t=85s) | BrandNEW |
+| Geert Wilders | [Wilders schoffeert Rutte: ''Doe eens normaal man!''](https://www.youtube.com/watch?v=71p_vU90__k&t=44s) | DutchProgramm |
+
+De andere onderwerpen hebben een echt geluid dat erbij past. Dat geluid klinkt ook bij de kaarten hierboven als er geen internet is. Die opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms sneller of langzamer gemaakt. Alleen de fietsbel is zelf gemaakt.
 
 | Opname | Maker | Licentie |
 |---|---|---|

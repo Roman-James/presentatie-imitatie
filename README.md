@@ -49,11 +49,13 @@ Elke presentatie heeft een inleiding, vier weetjes, iets om samen te doen (een q
 2. Open het spel op een groot scherm en klik rechtsboven op het icoontje voor groot scherm.
 3. Vul de spelers in. Draaien maar!
 
+Bij **Kaarten** kun je elk karakter horen praten en elke presentatie alvast bekijken.
+
 Bladeren gaat met de pijltjes, de spatiebalk of een klik.
 
 ## Zelf iets toevoegen
 
-Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/`, `img/wie/` en `img/los/` (uitgeknipt) en een geluidje in `geluid/`, en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`. Alleen de filmpjes hebben internet nodig.
+Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/`, `img/wie/` en `img/los/` (uitgeknipt) en een geluidje in `geluid/`, en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`. Alleen de filmpjes en sommige stemmen hebben internet nodig. Een echt fragment toevoegen kan met `film:["youtube-id", van, tot]` in seconden.
 
 ---
 
