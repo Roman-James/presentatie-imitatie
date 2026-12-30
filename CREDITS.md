@@ -174,6 +174,48 @@ Alle foto's komen uit [Open Images](https://storage.googleapis.com/openimages/we
 | fietsen-5.jpg | [undefined](https://www.flickr.com/photos/rdmarsh/8289650934) | [David Marsh](https://www.flickr.com/people/rdmarsh/) |
 | fietsen-6.jpg | [dahon vitesse d7 42 t (now converted to d8); lahn cycle route, hesse, germany](https://www.flickr.com/photos/47188333@N00/9321616286) | [camilo g. r.](https://www.flickr.com/people/47188333@N00/) |
 | fietsen-7.jpg | [Grips and brake levers](https://www.flickr.com/photos/dustinaskins/500456893) | [Dustin Askins](https://www.flickr.com/people/dustinaskins/) |
+| winkelwagens-1.jpg | [Shop](https://www.flickr.com/photos/v1ctor/6100003414) | [Victor](https://www.flickr.com/people/v1ctor/) |
+| winkelwagens-2.jpg | [Gurpil dantza](https://www.flickr.com/photos/mikel450/3213822726) | [Mikel Garcia Idiakez](https://www.flickr.com/people/mikel450/) |
+| winkelwagens-3.jpg | [DSCN0695](https://www.flickr.com/photos/digitalartform/3449488474) | [Joseph Francis](https://www.flickr.com/people/digitalartform/) |
+| winkelwagens-4.jpg | [Dead..... Telly](https://www.flickr.com/photos/davedawson/3401307977/) | [David Dawson](https://www.flickr.com/people/davedawson/) |
+| winkelwagens-5.jpg | [Urban Style - Alternative Transportation](https://www.flickr.com/photos/kumanday/4186096729) | [Carlos Martinez](https://www.flickr.com/people/kumanday/) |
+| winkelwagens-6.jpg | [P1000563](https://www.flickr.com/photos/rogernewbrook/20618490614) | [Roger Newbrook](https://www.flickr.com/people/rogernewbrook/) |
+| winkelwagens-7.jpg | [more stuff](https://www.flickr.com/photos/armydre2008/19785975761) | [frankieleon](https://www.flickr.com/people/armydre2008/) |
+| luiaards-1.jpg | [Sloth in the Amazon](https://www.flickr.com/photos/praziquantel/30950009) | [Carol Schaffer](https://www.flickr.com/people/praziquantel/) |
+| luiaards-2.jpg | [Choloepus_didactylus_2_-_Buffalo_Zoo](https://www.flickr.com/photos/dpape/2733424567) | [Dave Pape](https://www.flickr.com/people/dpape/) |
+| luiaards-3.jpg | [Paresseux](https://www.flickr.com/photos/27474467@N04/6727143091) | [fab de nice](https://www.flickr.com/people/27474467@N04/) |
+| luiaards-4.jpg | [Creatures of Costa Rica #creaturesofcostarica #costarica #animals #vacation #sloth #perezoso](https://www.flickr.com/photos/albertoog/14989713222) | [Alberto Otero García](https://www.flickr.com/people/albertoog/) |
+| luiaards-5.jpg | [String Bean 1030018](https://www.flickr.com/photos/28759204@N00/4797280916) | [Jenny Jozwiak](https://www.flickr.com/people/28759204@N00/) |
+| luiaards-6.jpg | [Oh, you know. Just hanging out with baby sloths. No big deal.](https://www.flickr.com/photos/robertglenfogarty/11834338895) | [Robert Glen Fogarty](https://www.flickr.com/people/robertglenfogarty/) |
+| luiaards-7.jpg | [Ramat Gan Safari Zoo](https://www.flickr.com/photos/visitisrael/5730118280/) | [israeltourism](https://www.flickr.com/people/visitisrael/) |
+| lamas-1.jpg | [Llama pronta para cuspir sua arma secreta](https://www.flickr.com/photos/jfjwak/4969864122) | [José Fernandes Jr.](https://www.flickr.com/people/jfjwak/) |
+| lamas-2.jpg | [Llama Close-Up](https://www.flickr.com/photos/noelzialee/1492220490) | [Noël Zia Lee](https://www.flickr.com/people/noelzialee/) |
+| lamas-3.jpg | [Untitled](https://www.flickr.com/photos/wilkristin/6776614638) | [Wil Kristin](https://www.flickr.com/people/wilkristin/) |
+| lamas-4.jpg | [Lhamas apreciando Machu Picchu.](https://www.flickr.com/photos/decaomachado/6139098824) | [André Machado](https://www.flickr.com/people/decaomachado/) |
+| lamas-5.jpg | [Llama la llama en Popayán](https://www.flickr.com/photos/solrobayo/2185896792) | [Sol Robayo](https://www.flickr.com/people/solrobayo/) |
+| lamas-6.jpg | [SAS_8481](https://www.flickr.com/photos/ssipple/12231313286) | [Sharon Sipple](https://www.flickr.com/people/ssipple/) |
+| lamas-7.jpg | [Trip to Bolton #4](https://www.flickr.com/photos/62569532@N00/8938789277) | [Fraser Reid](https://www.flickr.com/people/62569532@N00/) |
+| spruitjes-1.jpg | [9. Many](https://www.flickr.com/photos/anne-cathrine_nyberg/4500587556) | [AnneCN](https://www.flickr.com/people/anne-cathrine_nyberg/) |
+| spruitjes-2.jpg | [roasted brussel sprouts.....#vegetable #brusselsprouts](https://www.flickr.com/photos/katerha/15409988390) | [Kate Ter Haar](https://www.flickr.com/people/katerha/) |
+| spruitjes-3.jpg | [Brussel Sprouts](https://www.flickr.com/photos/75574760@N00/4005536398) | [urbanfoodie33](https://www.flickr.com/people/75574760@N00/) |
+| spruitjes-4.jpg | [Peas](https://www.flickr.com/photos/psd/5670963) | [Paul Downey](https://www.flickr.com/people/psd/) |
+| spruitjes-5.jpg | [Brussels sprouts / Rosenkohl](https://www.flickr.com/photos/steffenz/386512032) | [Steffen Zahn](https://www.flickr.com/people/steffenz/) |
+| spruitjes-6.jpg | [Brussels Sprouts](https://www.flickr.com/photos/baha1210/60022315) | [Barbara L. Hanson](https://www.flickr.com/people/baha1210/) |
+| spruitjes-7.jpg | [Brussel Sprouts](https://www.flickr.com/photos/ipjmike/2225262926) | [Michael Rehfeldt](https://www.flickr.com/people/ipjmike/) |
+| doedelzakken-1.jpg | [RCMP Piper](https://www.flickr.com/photos/bikeman04/8177179959) | [Gerry Lauzon](https://www.flickr.com/people/bikeman04/) |
+| doedelzakken-2.jpg | [Piper in Highland Dress](https://www.flickr.com/photos/cdpm/4086000632) | [Charles D P Miller](https://www.flickr.com/people/cdpm/) |
+| doedelzakken-3.jpg | [Bagpiper 01](https://www.flickr.com/photos/shadowgate/223046061) | [Shadowgate](https://www.flickr.com/people/shadowgate/) |
+| doedelzakken-4.jpg | [USCG Pipe Band on Parade (16x9)](https://www.flickr.com/photos/28208534@N07/4885186129) | [Michael Mol](https://www.flickr.com/people/28208534@N07/) |
+| doedelzakken-5.jpg | [014](https://www.flickr.com/photos/49503083906@N01/14293900609/) | [Ken Windsor](https://www.flickr.com/people/49503083906@N01/) |
+| doedelzakken-6.jpg | [P7142438](https://www.flickr.com/photos/maxiart/1127925062) | [oliveewe0206](https://www.flickr.com/people/maxiart/) |
+| doedelzakken-7.jpg | [Pipers](https://www.flickr.com/photos/purpleslog/168139342/) | [Purple Slog](https://www.flickr.com/people/purpleslog/) |
+| zombies-1.jpg | [Vianco](https://www.flickr.com/photos/gabofr/4355951795) | [Gabriel Flores Romero](https://www.flickr.com/people/gabofr/) |
+| zombies-2.jpg | [Business Zombie](https://www.flickr.com/photos/spezz/2522213440) | [spezz](https://www.flickr.com/people/spezz/) |
+| zombies-3.jpg | [Zombie Walk (Centro de São Paulo-SP)](https://www.flickr.com/photos/gahbe/8152657333) | [Gabriela  Sakamoto](https://www.flickr.com/people/gahbe/) |
+| zombies-4.jpg | [Zombiewalk 2014 Osnabrück](https://www.flickr.com/photos/120312106@N08/15811839856) | [amt.kataster](https://www.flickr.com/people/120312106@N08/) |
+| zombies-5.jpg | [Untitled](https://www.flickr.com/photos/xopherbrown/9335964128) | [Christopher Brown](https://www.flickr.com/people/xopherbrown/) |
+| zombies-6.jpg | [Zombie Housewarming](https://www.flickr.com/photos/neekohfi/8200041925) | [neekoh.fi](https://www.flickr.com/people/neekohfi/) |
+| zombies-7.jpg | [zombie walk paris 2013 - 35790 - 12 octobre 2013](https://www.flickr.com/photos/tangi_bertin/10234593224/) | [tangi bertin](https://www.flickr.com/people/tangi_bertin/) |
 
 ## Personages
 
@@ -209,6 +251,14 @@ Deze foto's komen van Wikimedia Commons. Ze zijn bijgesneden en verkleind. De be
 | [kennedy.jpg](https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg) | Cecil W. Stoughton | Public domain |
 | [sjors.jpg](https://commons.wikimedia.org/wiki/File:Rapper_Sjors.jpg) | Naculgummie | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [wilders.jpg](https://commons.wikimedia.org/wiki/File:Geert_Wilders_op_Prinsjesdag_2014_%28cropped2%29.jpg) | Rijksoverheid, Phil Nijhuis | CC0 |
+| [sint.jpg](https://commons.wikimedia.org/wiki/File:Intocht_van_Sinterklaas_in_Schiedam_2009_%284102603481%29_%282%29.jpg) | Sander van der Wel | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| [gollum.jpg](https://commons.wikimedia.org/wiki/File:Gollum_wax_museum_mexico_city.jpg) | Vic201401 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [chewie.jpg](https://commons.wikimedia.org/wiki/File:Comiccon_Brussels_2023_-_Cosplay_of_Chewbacca_2.jpg) | Miguel Discart & Kiri Karma | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| [meiland.jpg](https://commons.wikimedia.org/wiki/File:Martien_meiland-1646657379_%28cropped%29.jpeg) | Sebastiaan Tap | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [marilyn.jpg](https://commons.wikimedia.org/wiki/File:Marilyn_Monroe%2C_Photoplay_1953.jpg) | Studiofoto | Public domain |
+| [oprah.jpg](https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_October_2014.jpg) | aphrodite-in-nyc | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [kim.jpg](https://commons.wikimedia.org/wiki/File:Kim_Kardashian_2%2C_2012.jpg) | Eva Rinaldi | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| [merkel.jpg](https://commons.wikimedia.org/wiki/File:Angela_Merkel._Tallinn_Digital_Summit.jpg) | EU2017EE Estonian Presidency | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 
 ## Uitgeknipte plaatjes
 
@@ -276,6 +326,24 @@ Deze kaarten spelen een kort fragment af met de speler van YouTube zelf. De film
 | Yoda | [YODA QUOTE: DO, OR DO NOT. THERE IS NO TRY. Empire Strikes Back Yoda training Luke, with subtitles](https://www.youtube.com/watch?v=Z1h7HzVCdvI&t=29s) | Bee on Fire - Motivational and Inspiring Nectar |
 | Rapper Sjors | [Rapper Sjors is Boos](https://www.youtube.com/watch?v=S6raYu0yK4M&t=85s) | BrandNEW |
 | Geert Wilders | [Wilders schoffeert Rutte: ''Doe eens normaal man!''](https://www.youtube.com/watch?v=71p_vU90__k&t=44s) | DutchProgramm |
+| Sinterklaas | [Interview  met de enige echte sinterklaas. (Bram van der vlugt)](https://www.youtube.com/watch?v=bE4qhz2wi94&t=16s) | tv radio |
+| Gollum | [My Precious](https://www.youtube.com/watch?v=se21HBRG_YI&t=0s) | Middle-Earth Marvels |
+| Chewbacca | [Star Wars Sounds :: Chewbacca roar](https://www.youtube.com/watch?v=aKi8oXFMOlo&t=0s) | Mood |
+| Martien Meiland | [half 12 wijnen wijnen](https://www.youtube.com/watch?v=ebm6inzUVHA&t=0s) | Online TV |
+| Marilyn Monroe | [Marilyn Monroe Happy Birthday Mr President](https://www.youtube.com/watch?v=iH3oOVKt0WI&t=0s) | AlterEgo |
+| Oprah | [Oprah you get a car](https://www.youtube.com/watch?v=pviYWzu0dzk&t=0s) | Blake Uhlenbrock |
+| Kim Kardashian | [1 Minute of Kim Kardashian Vocal Fry - Whang!](https://www.youtube.com/watch?v=R8mcBdBL-t0&t=0s) | Whang! |
+| Angela Merkel | [Flüchtlingspolitik: "Wir schaffen das"-Statement von Angela Merkel am 31.08.2015](https://www.youtube.com/watch?v=kDQki0MMFh4&t=0s) | phoenix |
+| Winkelwagentjes | [Shopping Cart in Store (Sound Effect)](https://www.youtube.com/watch?v=Qjku0z-pFfw&t=0s) | Act 4 People |
+| Luiaards | [baby sloth bath cute squeak](https://www.youtube.com/watch?v=9BaUjMJUlSU&t=1s) | iluvpugvideos |
+| Lama's | [Llama Alarm Call](https://www.youtube.com/watch?v=8g_apGkb8SI&t=9s) | jandm13 |
+| Spruitjes | [Lady Tries to Eat Brussel Sprouts](https://www.youtube.com/watch?v=eI0fD2rMNL0&t=0s) | It's Food |
+| Doedelzakken | [Dark Isle Bagpiper: Scotland the Brave](https://www.youtube.com/watch?v=7rLgAN-z8bo&t=15s) | Dark Isle Bagpiper |
+| Zombies | [ZOMBIE GROANING - Sound Effect](https://www.youtube.com/watch?v=PIw417weDxY&t=1s) | iZone |
+| WK winkelwagen racen (in de presentatie) | [Shopping Trolley Racing World Championships](https://www.youtube.com/watch?v=8u2QP5q6BKM&t=0s) | Britclip |
+| Een luiaard steekt over (in de presentatie) | [Up-close footage of sloth crossing the road](https://www.youtube.com/watch?v=Jp7du5a4j24&t=0s) | Rumble Viral |
+| Lama drama (in de presentatie) | [Funniest Video Ever... Llama Drama (Spitting maniac ... Right in the face)](https://www.youtube.com/watch?v=b1FCZi9NOac&t=0s) | Tjay's Blue Planet Adventures |
+| Darth Vader op 1 wiel (in de presentatie) | [Unicycling Darth Vader upgrades to Flaming Bagpipes - Keep Portland Weird - The Unipiper *Official*](https://www.youtube.com/watch?v=cnVjkE87FDY&t=0s) | The Unipiper |
 
 De andere onderwerpen hebben een echt geluid dat erbij past. Dat geluid klinkt ook bij de kaarten hierboven als er geen internet is. Die opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms sneller of langzamer gemaakt. Alleen de fietsbel is zelf gemaakt.
 

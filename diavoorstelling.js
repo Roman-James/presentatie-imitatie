@@ -105,6 +105,11 @@ const OVERGANG={
 };
 const klaarmaken=e=>{e.style.clipPath=e.style.transform=e.style.transformOrigin=""};
 
+/* het doek valt en gaat weer open: buigen voor het publiek */
+function slotbeeld(P,W,klaar,geluid){const kop=x=>maak("img",{src:los(x.id),alt:"",className:VOL.includes(x.id)?"heelvol":""}),knop=maak("button",{className:"oval groot",onclick:klaar},maak("span",{textContent:"Punten geven"})),
+ e=maak("div",{className:"slotbeeld"},maak("div",{className:"toneel"},maak("i",{className:"spot a"}),maak("i",{className:"spot b"}),maak("div",{className:"buig"},W?kop(W):maak("b",{textContent:"?"})),maak("div",{className:"maatje"},kop(P)),maak("div",{className:"publiek"})),maak("i",{className:"gordijn l"}),maak("i",{className:"gordijn r"}),maak("i",{className:"kap"}),tekst("Applaus!",{stijl:"lime",z:150,r:-4,k:"klap"}),knop);
+ geluid.zwiep?.();setTimeout(()=>{if(!e.isConnected)return;geluid.tada();geluid.applaus();if(typeof confetti==="function"){confetti(...midden(e),120,1200);regen(2.5,120)}},900);return e}
+
 function diavoorstelling({P,W,speler,seconden,geheim,auto,geluid,kijk}){return new Promise(klaar=>{
  const show=document.querySelector("#show"),doek=maak("div",{className:"doek"}),klok=maak("b",{className:"klok"});
  const wie=kijk?maak("img",{src:dfoto(P,1),alt:""}):geheim?maak("div",{className:"geheim",textContent:"?"}):maak("img",{src:`img/wie/${W.id}.jpg`,alt:""});
@@ -114,8 +119,8 @@ function diavoorstelling({P,W,speler,seconden,geheim,auto,geluid,kijk}){return n
  const rij=auto?[0,1,2,3,4,5]:volgorde9(P),laatste=rij.length;let stilSinds=0;const pauze=b=>{if(over)return;if(b){stilSinds||=Date.now()}else if(stilSinds){eind+=Date.now()-stilSinds;stilSinds=0}};
  let n=-1,nu=null,bezig=0,over=false,zak=[];let eind=Date.now()+seconden*1000;let oud=seconden;
  const stil=matchMedia("(prefers-reduced-motion:reduce)").matches;
- function toon(m){if(over)return;pauze(0);nu?.querySelector("iframe")?.remove();typeof clip==="object"&&clip.pause();const e=m===laatste?maak("div",{className:"dia zwart",textContent:"Einde van de diavoorstelling, klik om af te sluiten."}):maakDia(P,rij[m],geheim?"???":speler,geheim?null:W,pauze),o=nu,id=++bezig;
-  [...doek.children].forEach(x=>x!==o&&x.remove());if(o)klaarmaken(o);doek.append(e);nu=e;n=m;
+ function toon(m){if(over)return;pauze(0);nu?.querySelector("iframe")?.remove();typeof clip==="object"&&clip.pause();const e=m===laatste?slotbeeld(P,geheim?null:W,()=>ga(1),geluid):maakDia(P,rij[m],geheim?"???":speler,geheim?null:W,pauze),o=nu,id=++bezig;
+  [...doek.children].forEach(x=>x!==o&&x.remove());if(o)klaarmaken(o);doek.append(e);nu=e;n=m;if(m===laatste){pauze(1);setTimeout(()=>id===bezig&&o?.remove(),650);return}
   if(m===laatste||!o||stil){klaarmaken(e);return}
   if(!zak.length)zak=Object.keys(OVERGANG).sort(()=>Math.random()-.5);const f=OVERGANG[diavoorstelling.vast||zak.pop()],t0=performance.now();geluid.overgang();
   (function stap(){if(id!==bezig)return;const p=Math.min(1,(performance.now()-t0)/1000);f(e,p,o);if(p<1)requestAnimationFrame(stap);else{klaarmaken(e);o.remove()}})()}

@@ -241,7 +241,61 @@ const PRESENTATIES = [
   ["De eerste fiets","Uit 1817|Zonder trappers","De eerste fiets kwam uit 1817 en had geen trappers. Je moest gewoon lopen."]],
   inleiding:["vraag","Wie is er|op de fiets?","","Vraag: wie is er op de fiets? Tel de vingers. Zeg dan wie je bent en waarom je dit koos."],
   extra:{soort:"stem", vraag:"Is jouw fiets wel eens gestolen?", opties:"Ja|Nee", tekst:"Nu stemmen we. Is jouw fiets wel eens gestolen? Steek je hand op."},
-  slot:["lijst","Even terugfietsen","Meer fietsen dan mensen|Heel veel in de gracht|Liggend ga je sneller","Even terugfietsen: er zijn meer fietsen dan mensen, er liggen er veel in de gracht en liggend ga je sneller."]}
+  slot:["lijst","Even terugfietsen","Meer fietsen dan mensen|Heel veel in de gracht|Liggend ga je sneller","Even terugfietsen: er zijn meer fietsen dan mensen, er liggen er veel in de gracht en liggend ga je sneller."]},
+ {id:"winkelwagens", film:["Qjku0z-pFfw",0,12,24], naam:"Winkelwagentjes", thema:"blokjes", indeling:["vol","zij","ster","grafiek:Jij=5;Snelste kar=113:km per uur","groot","einde"], slides:[
+  ["Winkelwagens","","Hallo allemaal! Hij wil altijd naar links."],
+  ["De uitvinder","Uit 1937|Een man met een winkel","De winkelwagen komt uit 1937. Sylvan Goldman uit Amerika bedacht hem, want met een mandje kochten mensen te weinig."],
+  ["Niemand wilde hem","Nepklanten|Die duwden hem rond","Niemand wilde met zo'n karretje lopen. Toen huurde hij nepklanten in die er de hele dag mee rondliepen."],
+  ["Het record","113 km per uur|Met een motor","De snelste winkelwagen ter wereld reed 113 kilometer per uur. Er zat wel een motor op."],
+  ["Het muntje","Geen muntje?|Geen karretje","Zonder muntje blijft hij aan de ketting. Daarom brengt iedereen hem weer netjes terug."]],
+  inleiding:["foto","","Wie heeft er een muntje?","Vraag eerst: wie heeft er een muntje? Zeg daarna wie je bent en waarom je dit koos."],
+  extra:{soort:"film", yt:"8u2QP5q6BKM", hard:100, titel:"WK winkelwagen racen", tekst:"Er bestaat een wereldkampioenschap racen met winkelwagens. Kijk maar. Een klein stukje is genoeg."},
+  slot:["diploma","Karretjesdiploma","Bedacht in 1937|Nepklanten hielpen|Record: 113 km per uur","Jullie mogen nu officieel de supermarkt in. Onthoud 1937, de nepklanten en 113 kilometer per uur."]},
+ {id:"luiaards", film:["9BaUjMJUlSU",1,14,100], naam:"Luiaards", thema:"groen", indeling:["links","wolk","drie","tabel:Lopen=heel sloom;Zwemmen=3x zo snel","pijlen","vol"], slides:[
+  ["De luiaard","","Hallo... allemaal... Hij... heeft... geen... haast."],
+  ["Poepen","1 keer per week|Dan is hij veel lichter","Hij poept maar één keer per week. Daarvoor klimt hij helemaal uit de boom. Daarna is hij soms een derde lichter."],
+  ["Zijn haar","Er groeien plantjes in|Dus hij is groen","In zijn haar groeien algen. Daardoor wordt hij groen en zie je hem niet in de boom."],
+  ["Snel!","In het water|3x zo snel","Op de grond is hij heel sloom. In het water gaat hij drie keer zo snel."],
+  ["Zijn nek","Draait heel ver|Bijna rond","Een drievingerige luiaard kan zijn hoofd bijna helemaal ronddraaien. Hij heeft extra botjes in zijn nek."]],
+  inleiding:["getal","1x per week","Wat doet hij dan?","Stel jezelf rustig voor. Laat ze raden wat hij één keer per week doet. Niet verklappen! Vertel ook waarom je de luiaard koos."],
+  extra:{soort:"film", yt:"Jp7du5a4j24", hard:100, titel:"Een luiaard steekt over", tekst:"Deze luiaard steekt de weg over. Neem de tijd. Hij doet dat ook."},
+  slot:["tegel","Luie wijsheid","Wie langzaam gaat, valt minder op.","De wijsheid van de luiaard: wie langzaam gaat, valt minder op. En één keer per week poepen is genoeg."]},
+ {id:"lamas", film:["8g_apGkb8SI",9,22,42], naam:"Lama's", thema:"lucht", indeling:["twee","groot","stappen","wordart","ster","balon"], slides:[
+  ["De lama","","Hallo allemaal! Ga niet te dichtbij staan."],
+  ["Spugen","Wel 3 meter ver|Eerst oren plat","Een boze lama spuugt wel drie meter ver. Gaan zijn oren plat? Dan moet je wegwezen."],
+  ["Te zwaar?","Dan gaat hij liggen|Klaar ermee","Is zijn tas te zwaar? Dan gaat hij liggen en doet hij niks meer. Slim eigenlijk."],
+  ["Geluid","Hij neuriet|Mmmmm","Een lama neuriet. Echt waar. Zo praat een moeder met haar baby."],
+  ["Zijn baan","Hij bewaakt schapen|Tegen wilde honden","Sommige boeren zetten een lama tussen de schapen. Hij jaagt wilde honden weg."]],
+  inleiding:["stelling","Waar of niet waar?","Een lama is familie van de kameel.","Zeg hallo en vertel waarom je dit koos. Is een lama familie van de kameel? Laat iedereen kiezen. Het is waar."],
+  extra:{soort:"film", yt:"b1FCZi9NOac", hard:100, titel:"Lama drama", tekst:"Deze lama heeft er geen zin in. Let goed op."},
+  slot:["rapport","Rapport van de lama","Spugen=10|Neuriën=9|Zware tassen=1","Zijn rapport: spugen is een 10. Neuriën is een 9. En zware tassen dragen is een 1, want dan gaat hij liggen."]},
+ {id:"spruitjes", film:["eI0fD2rMNL0",0,16,21], naam:"Spruitjes", thema:"geel", indeling:["hoeken","ster","rek","pijlen","grafiek:Spruitjes=85;Sinaasappel=53:mg vitamine C","man"], slides:[
+  ["Spruitjes","","Hallo allemaal! Niet weglopen."],
+  ["Het record","31 spruitjes|In 1 minuut!!","Een man uit Zweden at 31 spruitjes in één minuut. Vrijwillig."],
+  ["Hoe groeien ze?","Aan een dikke stok|Met tientallen tegelijk","Spruitjes groeien met tientallen tegelijk aan een dikke stok. Het lijkt wel een knuppel."],
+  ["Minder vies","Vroeger: bitter|Nu: minder bitter","Vroeger waren ze echt bitterder. Nederlandse onderzoekers ontdekten waardoor dat kwam. Nu zijn ze zachter van smaak."],
+  ["Gezond","Meer vitamine C|Dan een sinaasappel","In spruitjes zit meer vitamine C dan in evenveel sinaasappel. Sorry."]],
+  inleiding:["vraag","Wie lust er|spruitjes?","","Vraag meteen: wie lust er spruitjes? Kijk teleurgesteld. Zeg dan wie je bent en waarom je dit koos."],
+  extra:{soort:"stem", vraag:"Spruitjes zijn...", opties:"Lekker|BAH", tekst:"Nu eerlijk stemmen. Wie vindt spruitjes lekker? En wie zegt bah? Tel de vingers."},
+  slot:["top3","Spruitjes top 3","Ze groeien aan een stok|Meer vitamine C dan fruit|31 in 1 minuut","Op 3: ze groeien aan een stok. Op 2: meer vitamine C dan een sinaasappel. En op 1: iemand at er 31 in één minuut."]},
+ {id:"doedelzakken", film:["7rLgAN-z8bo",15,30,34], naam:"Doedelzakken", thema:"marmer", indeling:["links","zij","tabel:Kettingzaag=herrie;Doedelzak=ook herrie","vol","wolk","einde"], slides:[
+  ["Doedelzakken","","HALLO ALLEMAAL! Sorry, ik ben een beetje doof."],
+  ["De wekker","Van Queen Elizabeth|Elke ochtend om 9 uur","Koningin Elizabeth had een eigen doedelzakspeler. Hij speelde elke ochtend om negen uur onder haar raam."],
+  ["Hoe hard?","Wel 110 decibel|Au","Een doedelzak kan 110 decibel halen. Dat is ongeveer net zo hard als een kettingzaag."],
+  ["Schotland?","Hij is veel ouder|En komt van ver","Iedereen denkt aan Schotland, maar de doedelzak is veel ouder. In de oudheid speelden ze er al op."],
+  ["De zak","Vroeger van een geit|Of een schaap","De zak was vroeger de huid van een geit of een schaap. Je blies dus een beest op."]],
+  inleiding:["kaartje","HALLO!!!","Hoor je mij nog?","Zeg heel hard wie je bent en waarom je dit koos. Vraag dan: hoor je mij nog?"],
+  extra:{soort:"film", yt:"cnVjkE87FDY", hard:79, titel:"Darth Vader op 1 wiel", tekst:"Dit is Darth Vader op een eenwieler. Met een doedelzak. En er komt vuur uit. Meer hoef ik niet te zeggen."},
+  slot:["invul","Maak de zin af","Hij is zo hard als een _kettingzaag_|De zak was van een _geit_|De koningin had hem als _wekker_","Maak samen de zinnen af: zo hard als een kettingzaag, de zak was van een geit en de koningin had hem als wekker."]},
+ {id:"zombies", film:["PIw417weDxY",1,12,24], naam:"Zombies", thema:"zwart", indeling:["midden","pijlen","groot","ster","zij","man"], slides:[
+  ["Zombies","","Hallo allemaal... HERSENS... ik bedoel: welkom."],
+  ["Waar vandaan?","Uit Haïti|Een oud verhaal","Het verhaal van de zombie komt uit Haïti. Daar vertellen ze het al honderden jaren."],
+  ["De overheid","Amerika gaf tips|In 2011. Echt!","In 2011 gaf de Amerikaanse gezondheidsdienst tips voor een zombie-aanval. Het was een grap, maar met een echte noodtas."],
+  ["De film","Uit 1968|Bloed = chocola","In 1968 kwam een beroemde zombiefilm uit, in zwart-wit. Het bloed was gewoon chocoladesiroop."],
+  ["Zombiemieren","Bestaan echt|Schimmel is de baas","Er is een schimmel die in een mier groeit en de mier bestuurt. Zombiemieren bestaan dus echt."]],
+  inleiding:["paspoort","Zombie-pas","Snel of langzaam?","Lees het formulier voor en vul de reden zelf in. Vraag dan: is een zombie snel of langzaam?"],
+  extra:{soort:"doe", titel:"Zombie-les", vraag:"Loop als een zombie!", sec:20, tekst:"Nu jullie! Iedereen staat op en loopt twintig seconden als een zombie. Niet bijten."},
+  slot:["vragen","Ben je er klaar voor?","Waar komt hij vandaan?=Uit Haïti|Wat was het bloed?=Chocola|Welk beestje wordt zombie?=De mier","Vraag het en klik op het antwoord: uit Haïti, chocola en de mier. Dan overleef je het misschien."]}
 ];
 
 const PERSONAGES = [
@@ -272,5 +326,13 @@ const PERSONAGES = [
  {id:"yoda", mv:"m", film:["Z1h7HzVCdvI",29,49,100], naam:"Yoda", doe:["Zet de woorden in de verkeerde volgorde","Loop krom met een stokje","Doe je ogen dicht en gebruik de Force"], zin:"Klaar voor de volgende slide, jij bent niet."},
  {id:"kennedy", mv:"m", naam:"John F. Kennedy", doe:["Praat als een president","Tik met je vinger in de lucht","Beloof een reis naar de maan"], zin:"Vraag niet wat deze slide voor jou kan doen!"},
  {id:"sjors", mv:"mv", film:["S6raYu0yK4M",85,106,100], naam:"Rapper Sjors", doe:["Rap elke slide","Begin met: yo yo yo","Armen over elkaar en stoer kijken"], zin:"Yo yo! Rapper Sjors in de house!"},
- {id:"wilders", mv:"m", film:["71p_vU90__k",44,54,100], naam:"Geert Wilders", doe:["Limburgs accent","Word boos op de vorige spreker","Streel je blonde haar"], zin:"Doe eens normaal, man!"}
+ {id:"wilders", mv:"m", film:["71p_vU90__k",44,54,100], naam:"Geert Wilders", doe:["Limburgs accent","Word boos op de vorige spreker","Streel je blonde haar"], zin:"Doe eens normaal, man!"},
+ {id:"sint", mv:"m", film:["bE4qhz2wi94",16,29,50], naam:"Sinterklaas", doe:["Praat oud en deftig","Kijk in je grote boek","Vraag of iedereen braaf was"], zin:"Zo, zo... en ben jij wel braaf geweest?"},
+ {id:"gollum", mv:"m", film:["se21HBRG_YI",0,12,40], naam:"Gollum", doe:["Kruip in elkaar","Praat tegen jezelf","Bescherm je papiertje"], zin:"My precioussss... van ons is het!"},
+ {id:"chewie", mv:"m", film:["aKi8oXFMOlo",0,4,71], naam:"Chewbacca", doe:["Praat alleen in gebrul","Armen in de lucht","Doe alsof iedereen je snapt"], zin:"Wrrrraaaaaaaaargh!"},
+ {id:"meiland", mv:"m", film:["ebm6inzUVHA",0,10,56], naam:"Martien Meiland", doe:["Alles is enig of vreselijk","Zwaai met je handen","Kijk of het al tijd is voor wijn"], zin:"Wijnen, wijnen, wijnen!"},
+ {id:"marilyn", mv:"v", film:["iH3oOVKt0WI",0,22,50], naam:"Marilyn Monroe", doe:["Fluister alles heel zwoel","Hou je jurk vast","Geef kushandjes"], zin:"Happy birthday... mister president..."},
+ {id:"oprah", mv:"v", film:["pviYWzu0dzk",0,30,63], naam:"Oprah", doe:["Geef iedereen iets cadeau","Wijs mensen een voor een aan","Roep steeds harder"], zin:"Jij krijgt een slide! En JIJ krijgt een slide!"},
+ {id:"kim", mv:"v", film:["R8mcBdBL-t0",0,14,71], naam:"Kim Kardashian", doe:["Praat met een krakende stem","Maak steeds een selfie","Verveeld kijken"], zin:"Oh my god. Like... literally."},
+ {id:"merkel", mv:"v", film:["kDQki0MMFh4",0,24,50], naam:"Angela Merkel", doe:["Maak een ruit met je handen","Duits accent, heel serieus","Zucht bij elke grap"], zin:"Wir schaffen das!"}
 ];
