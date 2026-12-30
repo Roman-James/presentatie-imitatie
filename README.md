@@ -20,7 +20,7 @@
 | **4. Presenteer** | **5. Punten en stand** | **Papiertjes erbij** |
 | <img src="docs/slide.png" alt="Titelslide over hamsters" width="270"> | <img src="docs/stand.png" alt="Tussenstand" width="270"> | <img src="docs/papiertjes.png" alt="Papiertjes en kaartjes om te printen" width="270"> |
 
-## 24 karakters, 24 onderwerpen
+## 28 karakters, 24 onderwerpen
 
 Elke kaart maakt een geluidje. Klik op het vinkje om een kaart aan of uit te zetten.
 

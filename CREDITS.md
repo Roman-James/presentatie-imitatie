@@ -205,6 +205,10 @@ Deze foto's komen van Wikimedia Commons. Ze zijn bijgesneden en verkleind. De be
 | [sparrow.jpg](https://commons.wikimedia.org/wiki/File:Cosplay_of_Jack_Sparrow_at_GalaxyCon_Richmond_2020_%2849666724063%29.jpg) | Super Festivals | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | [vader.jpg](https://commons.wikimedia.org/wiki/File:SWC_6_-_Darth_Vader_Costume_%287865106344%29.jpg) | Sam Howzit | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | [mario.jpg](https://commons.wikimedia.org/wiki/File:DSCF2423s_%28234178912%29.jpg) | deradrian | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| [yoda.jpg](https://commons.wikimedia.org/wiki/File:Jedi_Master.jpg) | JD | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [kennedy.jpg](https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg) | Cecil W. Stoughton | Public domain |
+| [sjors.jpg](https://commons.wikimedia.org/wiki/File:Rapper_Sjors.jpg) | Naculgummie | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [wilders.jpg](https://commons.wikimedia.org/wiki/File:Geert_Wilders_op_Prinsjesdag_2014_%28cropped2%29.jpg) | Rijksoverheid, Phil Nijhuis | CC0 |
 
 ## Uitgeknipte plaatjes
 
@@ -222,6 +226,7 @@ Echte stemmen, ingekort, van Wikimedia Commons:
 |---|---|---|---|
 | Dracula | [Dracula trailer (1931)](https://commons.wikimedia.org/wiki/File:Dracula_trailer_(1931).webm) | Realart Pictures | Publiek domein |
 | Michael Jackson | [White House speech 1984](https://commons.wikimedia.org/wiki/File:Michael_Jackson_White_House_speech_1984.webm) | Yovt (uploader) | Publiek domein |
+| John F. Kennedy | [Inaugurele rede, 1961](https://github.com/ggml-org/whisper.cpp/tree/master/samples) | Amerikaanse overheid | Publiek domein |
 | Albert Einstein | [Voice of Albert Einstein](https://commons.wikimedia.org/wiki/File:03_ALBERT_EINSTEIN.ogg) | Radio Universidad Nacional de La Plata | CC BY-SA 3.0 (dit geluid ook) |
 
 De andere stemmen zijn nog computerstemmen, niet de echte mensen: [Piper](https://github.com/rhasspy/piper) met de Nederlandse stemmen rdh en nathalie (CC0). Muziekjes en piepjes zijn zelf gemaakt. Deze opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms vervormd:
@@ -242,4 +247,8 @@ De andere stemmen zijn nog computerstemmen, niet de echte mensen: [Piper](https:
 | [Cow.wav](https://freesound.org/people/Benboncan/sounds/58277/) | Benboncan | CC-BY |
 | [hens.00.wav](https://freesound.org/people/dobroide/sounds/5996/) | dobroide | CC-BY |
 | [bull 1 (B).wav](https://freesound.org/people/confusion_music/sounds/103423/) | confusion_music | CC-BY |
+| [Clapping Small Room.wav](https://freesound.org/people/sorohanro/sounds/104089/) | sorohanro | CC-BY |
+| [www.soundbyter.com_LargeAudienceClapping.wav](https://freesound.org/people/soundbyter.com/sounds/110537/) | soundbyter.com | CC-Sampling+ |
+| [tree frog.wav](https://freesound.org/people/reinsamba/sounds/15689/) | reinsamba | CC-BY |
+| [Grillons1.WAV](https://freesound.org/people/J%20-%20Luc/sounds/57316/) | J - Luc | CC-BY |
 | [Fireworks - explode and fizz.wav](https://freesound.org/people/soundmary/sounds/117615/) | soundmary | CC0 |

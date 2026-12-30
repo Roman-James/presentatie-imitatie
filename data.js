@@ -180,5 +180,9 @@ const PERSONAGES = [
  {id:"dracula", naam:"Dracula", doe:["Cape voor je gezicht","Kijk naar nekken","Lach heel eng"], zin:"Goeden avond... ik heb dorst."},
  {id:"sparrow", naam:"Jack Sparrow", doe:["Loop alsof je dronken bent","Fladder met je handen","Je bent KAPITEIN"], zin:"Kapitein. Kapitein Jack Sparrow. Savvy?"},
  {id:"vader", naam:"Darth Vader", doe:["Adem heel zwaar","Lage stem","Knijp van ver iemands keel dicht"], zin:"Ik... ben je vader."},
- {id:"mario", naam:"Super Mario", doe:["Spring bij elke slide","Hoog Italiaans stemmetje","Pak onzichtbare muntjes"], zin:"It's-a me, Mario! Wahoo!"}
+ {id:"mario", naam:"Super Mario", doe:["Spring bij elke slide","Hoog Italiaans stemmetje","Pak onzichtbare muntjes"], zin:"It's-a me, Mario! Wahoo!"},
+ {id:"yoda", naam:"Yoda", doe:["Zet de woorden in de verkeerde volgorde","Loop krom met een stokje","Doe je ogen dicht en gebruik de Force"], zin:"Klaar voor de volgende slide, jij bent niet."},
+ {id:"kennedy", naam:"John F. Kennedy", doe:["Praat als een president","Tik met je vinger in de lucht","Beloof een reis naar de maan"], zin:"Vraag niet wat deze slide voor jou kan doen!"},
+ {id:"sjors", naam:"Rapper Sjors", doe:["Rap elke slide","Begin met: yo yo yo","Armen over elkaar en stoer kijken"], zin:"Yo yo! Rapper Sjors in de house!"},
+ {id:"wilders", naam:"Geert Wilders", doe:["Limburgs accent","Word boos op de vorige spreker","Streel je blonde haar"], zin:"Doe eens normaal, man!"}
 ];
