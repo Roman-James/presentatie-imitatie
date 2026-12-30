@@ -226,6 +226,15 @@ Echte stemmen, ingekort, van Wikimedia Commons:
 |---|---|---|---|
 | Dracula | [Dracula trailer (1931)](https://commons.wikimedia.org/wiki/File:Dracula_trailer_(1931).webm) | Realart Pictures | Publiek domein |
 | Michael Jackson | [White House speech 1984](https://commons.wikimedia.org/wiki/File:Michael_Jackson_White_House_speech_1984.webm) | Yovt (uploader) | Publiek domein |
+| Donald Trump | [Boodschap als president-elect, 2016](https://commons.wikimedia.org/wiki/File:A_Message_from_President-Elect_Donald_J._Trump.webm) | Transition 2017 | CC BY 4.0 |
+| Gordon Ramsay | [Career Advice](https://commons.wikimedia.org/wiki/File:GordonRamsayCareerAdvice.ogg) | Paul Bizonline | CC BY 3.0 |
+| Mark Rutte | [Na het gesprek met de Gele Hesjes](https://commons.wikimedia.org/wiki/File:Mark_Rutte,_na_het_tweede_gesprek_met_de_Gele_Hesjes..webm) | Doomsdaypress | CC BY 3.0 |
+| Koningin Máxima | [Interview aanstaand koningspaar, 2013](https://commons.wikimedia.org/wiki/File:NOS_en_RTL_interviewen_aanstaand_Koningspaar.webm) | Koninklijk Huis | CC0 |
+| Freek Vonk | [College Superzintuigen](https://commons.wikimedia.org/wiki/File:Voorproefje_college_Freek_Vonk_Superzintuigen.webm) | DWDD | CC BY 3.0 |
+| Arnold Schwarzenegger | [Suggestions for a cleaner world](https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger%27s_suggestions_for_a_cleaner_world.webm) | World Economic Forum | CC BY 3.0 |
+| Willem-Alexander | [Uitnodiging voor zijn 50e verjaardag, 2017](https://commons.wikimedia.org/wiki/File:Koning_Willem-Alexander_50_jaar.ogg) | Koninklijk Huis | CC0 |
+| Elvis | [Trailer van Jailhouse Rock, 1957](https://commons.wikimedia.org/wiki/File:Jailhouse_Rock_(1957)_Trailer.ogv) | Richard Thorpe | Publiek domein |
+| Queen Elizabeth | [Toespraak bij haar kroning, 1953](https://commons.wikimedia.org/wiki/File:Elizabeth_II_Coronation_speech.ogg) | Elizabeth II | Publiek domein |
 | Barack Obama | [State of the Union, 25 januari 2011](https://commons.wikimedia.org/wiki/File:State_of_the_Union_Address_(January_25,_2011)_Barack_Obama_(WhiteHouse.gov).ogg) | Het Witte Huis | Publiek domein |
 | John F. Kennedy | [Inaugurele rede, 1961](https://github.com/ggml-org/whisper.cpp/tree/master/samples) | Amerikaanse overheid | Publiek domein |
 | Albert Einstein | [Voice of Albert Einstein](https://commons.wikimedia.org/wiki/File:03_ALBERT_EINSTEIN.ogg) | Radio Universidad Nacional de La Plata | CC BY-SA 3.0 (dit geluid ook) |
