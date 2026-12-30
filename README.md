@@ -16,13 +16,19 @@
 
 | 1. Homepage | 2. Draai aan het rad | 3. Pak je kaarten |
 |:---:|:---:|:---:|
-| <img src="docs/start.png" alt="Homepage met kaarten van beroemdheden" width="270"> | <img src="docs/rad.gif" alt="Het rad" width="270"> | <img src="docs/klaar.png" alt="Hamsters als Donald Trump" width="270"> |
+| <img src="docs/start.png" alt="Homepage met wisselende kaarten" width="270"> | <img src="docs/rad.gif" alt="Het rad" width="270"> | <img src="docs/klaar.png" alt="Hamsters als Donald Trump" width="270"> |
 | **4. Presenteer** | **5. Punten en stand** | **Papiertjes erbij** |
 | <img src="docs/slide.png" alt="Titelslide over hamsters" width="270"> | <img src="docs/stand.png" alt="Tussenstand" width="270"> | <img src="docs/papiertjes.png" alt="Papiertjes en kaartjes om te printen" width="270"> |
 
-## 24 beroemdheden, 24 onderwerpen
+## 24 karakters, 24 onderwerpen
 
-<img src="docs/kaarten.png" alt="Alle kaarten van de beroemdheden" width="640">
+Elke kaart maakt een geluidje. Klik op het vinkje om een kaart aan of uit te zetten.
+
+<img src="docs/kaarten.png" alt="Alle kaarten van de karakters" width="640">
+
+## Ook op je telefoon
+
+<img src="docs/mobiel.png" alt="Homepage, rad en kaart op een telefoon" width="640">
 
 ## Speltypes
 
@@ -33,14 +39,14 @@
 ## Van tevoren
 
 1. Print [`papiertjes.pdf`](papiertjes.pdf) (18 A4'tjes) en knip op de stippellijn.
-2. Open het spel op een groot scherm en klik op **Groot scherm**.
+2. Open het spel op een groot scherm en klik rechtsboven op het icoontje voor groot scherm.
 3. Vul de spelers in. Draaien maar!
 
 Bladeren gaat met de pijltjes, de spatiebalk of een klik.
 
 ## Zelf iets toevoegen
 
-Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/`, `img/wie/` en `img/los/` (uitgeknipt), en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`.
+Alles staat in [`data.js`](data.js). Zet je foto's in `img/slides/`, `img/wie/` en `img/los/` (uitgeknipt) en een geluidje in `geluid/`, en print de papiertjes opnieuw via `print.html`. Het spel werkt ook zonder internet: open gewoon `index.html`.
 
 ---
 

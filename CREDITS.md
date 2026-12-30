@@ -213,3 +213,25 @@ De plaatjes in `img/los/` zijn uitgeknipt uit de foto's hierboven en vallen onde
 ## Extra lettertypes
 
 Bowlby One, Mystery Quest, Emilys Candy en Righteous (SIL Open Font License, zie `fonts/`).
+
+## Geluid
+
+De stemmen zijn computerstemmen, niet de echte mensen: [Piper](https://github.com/rhasspy/piper) met de Nederlandse stemmen rdh en nathalie (CC0). Muziekjes en piepjes zijn zelf gemaakt. Deze opnames komen van Freesound, via [ESC-50](https://github.com/karolpiczak/ESC-50), en zijn ingekort en soms vervormd:
+
+| Opname | Maker | Licentie |
+|---|---|---|
+| [thunderstorm.wav](https://freesound.org/people/raoul_slayer/sounds/101296/) | raoul_slayer | CC0 |
+| [Can Open.WAV](https://freesound.org/people/LG/sounds/101404/) | LG | CC-BY |
+| [Drop_Fast_Long_02.wav](https://freesound.org/people/mich3d/sounds/12653/) | mich3d | CC-BY |
+| [Fire_Crackles(No Room).wav](https://freesound.org/people/Krisboruff/sounds/17742/) | Krisboruff | CC-BY |
+| [female deep breathing.aif](https://freesound.org/people/Walter_Odington/sounds/18631/) | Walter_Odington | CC0 |
+| [Branding_kort.wav](https://freesound.org/people/HerbertBoland/sounds/28135/) | HerbertBoland | CC-BY |
+| [breath.wav](https://freesound.org/people/UncleSigmund/sounds/30709/) | UncleSigmund | CC0 |
+| [pouring_water_in_glass2.wav](https://freesound.org/people/vibe_crc/sounds/50625/) | vibe_crc | CC0 |
+| [Bobcat idling 080320.wav](https://freesound.org/people/BoilingSand/sounds/50661/) | BoilingSand | CC-BY |
+| [Toilet Flushed.wav](https://freesound.org/people/RutgerMuller/sounds/51170/) | RutgerMuller | CC0 |
+| [Wren and other birds.wav](https://freesound.org/people/inchadney/sounds/54918/) | inchadney | CC-BY |
+| [Cow.wav](https://freesound.org/people/Benboncan/sounds/58277/) | Benboncan | CC-BY |
+| [hens.00.wav](https://freesound.org/people/dobroide/sounds/5996/) | dobroide | CC-BY |
+| [bull 1 (B).wav](https://freesound.org/people/confusion_music/sounds/103423/) | confusion_music | CC-BY |
+| [Fireworks - explode and fizz.wav](https://freesound.org/people/soundmary/sounds/117615/) | soundmary | CC0 |
