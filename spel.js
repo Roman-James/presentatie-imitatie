@@ -2,7 +2,6 @@ const $=s=>document.querySelector(s),OPSLAG="presentatie-imitatie";
 const leeg=()=>({koppen:[],modus:"klassiek",namen:["","","",""],minuten:3,rondes:1,schudden:true,actief:false,spelers:[],beurt:0,op1:[],op2:[],geteld:false,uit:[]});
 const lees=(k,v)=>{try{return JSON.parse(localStorage.getItem(k))??v}catch{return v}},schrijf=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let S={...leeg(),...lees(OPSLAG,{})};const bewaar=()=>schrijf(OPSLAG,S);
-PRESENTATIES.forEach((p,i)=>p.nr=i+1);PERSONAGES.forEach((w,i)=>w.nr=i+1);
 const wie=id=>PERSONAGES.find(w=>w.id===id),DIER=[...new Set(["hamsters","dinos","goudvissen","pizza","flamingos","octopussen","eieren","cactussen","tractors","slakken","pinguins","kabouters","koeien","haaien","duiven","wc",...PRESENTATIES.map(p=>p.id)])].filter(d=>!["maan","kaas","bananen","vulkanen"].includes(d)),beeld=i=>DIER[i%DIER.length];
 /* elke speler heeft een eigen hoofdje: S.koppen[i] is een plek in DIER */
 const kopVan=i=>{for(let k=0;k<=i;k++)if(S.koppen[k]==null){let n=0;while(S.koppen.includes(n))n++;S.koppen[k]=n}return S.koppen[i]};
@@ -19,9 +18,17 @@ const KLANK={vol:.8,muziek:true,...(()=>{try{return JSON.parse(localStorage.getI
 const uitgang=()=>{ac??=new AudioContext();if(!meester){meester=ac.createGain();meester.connect(ac.destination);muziekUit=ac.createGain();muziekUit.connect(ac.destination)}muziekUit.gain.value=KLANK.muz;meester.gain.value=KLANK.vol;return meester};
 const toon=(f,d=.1,v=.05,t=0,s="square",naar)=>{if(!aan)return;try{uitgang();if(ac.state==="suspended")ac.resume();const o=ac.createOscillator(),g=ac.createGain(),b=ac.currentTime+t;o.type=s;o.frequency.setValueAtTime(f,b);if(naar)o.frequency.exponentialRampToValueAtTime(naar,b+d);g.gain.setValueAtTime(v,b);g.gain.exponentialRampToValueAtTime(.0001,b+d);o.connect(g).connect(meester);o.start(b);o.stop(b+d)}catch{}};
 const ruis=(d,v,t=0,hz=1500)=>{if(!aan)return;try{uitgang();const b=ac.createBuffer(1,ac.sampleRate*d,ac.sampleRate),x=b.getChannelData(0);for(let i=0;i<x.length;i++)x[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/x.length);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();f.type="bandpass";f.frequency.value=hz;g.gain.value=v;s.buffer=b;s.connect(f).connect(g).connect(meester);s.start(ac.currentTime+t)}catch{}};
-const geluid={overgang(){[()=>ruis(.6,.35),()=>toon(1800,.35,.05,0,"sawtooth",200),()=>toon(180,.4,.07,0,"sine",700),()=>{for(let i=0;i<8;i++)ruis(.04,.3,i*.07,3000)}][Math.random()*4|0]()},piep:()=>toon(900,.12,.06),alarm:()=>[0,.35,.7].forEach(t=>toon(170,.3,.12,t,"sawtooth")),applaus(){for(let i=0;i<45;i++)ruis(.05,.25,Math.random()*1.6,900+Math.random()*2500)},tada:()=>[523,659,784,1047].forEach((f,i)=>toon(f,.3,.05,i*.1)),klik:()=>toon(420,.08,.07,0,"triangle",950),
+/* opgenomen geluidjes uit klanken.js: speel(naam, hard, toonhoogte) */
+const FX={};
+function laadFX(){for(const[k,u]of Object.entries(KLANKEN)){const b=atob(u.split(",")[1]),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);ac.decodeAudioData(a.buffer).then(x=>FX[k]=x).catch(()=>{})}}
+const speel=(k,v=1,hoogte=1,t=0)=>{if(!aan||!FX[k])return;try{uitgang();const s=ac.createBufferSource(),g=ac.createGain();s.buffer=FX[k];s.playbackRate.value=hoogte;g.gain.value=v;s.connect(g).connect(meester);s.start(ac.currentTime+t)}catch{}};
+let tikNr=0;
+const geluid={overgang(){[()=>ruis(.6,.35),()=>toon(1800,.35,.05,0,"sawtooth",200),()=>toon(180,.4,.07,0,"sine",700),()=>{for(let i=0;i<8;i++)ruis(.04,.3,i*.07,3000)}][Math.random()*4|0]()},piep:()=>toon(900,.12,.06),alarm:()=>[0,.35,.7].forEach(t=>toon(170,.3,.12,t,"sawtooth")),applaus:()=>speel("applaus",1),tada:()=>speel("tada",.8),klik:()=>speel("klik",.6),
  tel(i){if(i<3){toon(330,.28,.12,0,"triangle");toon(660,.2,.05);toon(150,.25,.25,0,"sine",50)}else{[523,659,784,1047].forEach(f=>toon(f,.7,.05,0,"sawtooth"));toon(200,.5,.3,0,"sine",45);ruis(.5,.4,0,4000)}},
- trommel(sec){for(let t=0;t<sec;t+=.055){const p=t/sec;ruis(.05,.15+p*.35,t,280+p*120)}},pin(p){toon(1500+500*p,.022,.05,0,"triangle");ruis(.018,.35,0,2600)},zwiep:()=>{ruis(.7,.35,0,700);toon(140,.6,.06,0,"sine",520)},hart(n){toon(62,.16,.28+.25*n,0,"sine",40);toon(56,.16,.2+.2*n,.15,"sine",38)},ding(){[1047,1319,1568,2093].forEach((f,i)=>toon(f,.7,.05,i*.05,"triangle"))},boem(){toon(170,.35,.3,0,"sine",45);ruis(.15,.3,0,500)},tik:p=>toon(500+p*700,.05,.05,0,"triangle")};
+ trommel(sec){for(let t=0;t<sec;t+=.055){const p=t/sec;ruis(.05,.15+p*.35,t,280+p*120)}},
+ /* houten tik van het rad: snel = licht en zacht, langzaam = dieper en harder */
+ pin(p){tikNr=(tikNr+1+(Math.random()*3|0))%4;speel("tik"+tikNr,.95-.5*Math.min(1,p),.88+.34*Math.min(1,p)+Math.random()*.04)},
+ zwiep:()=>speel("zwiep",.7),hart:n=>speel("hart",.5+.5*n),stop:()=>speel("stop",1),boem(){toon(170,.35,.3,0,"sine",45);ruis(.15,.3,0,500)},tik:p=>speel("tik1",.4,.8+p*.6)};
 
 /* elk karakter en onderwerp heeft een geluidje: geluid/<id>.mp3 */
 const clip=new Audio();clip.preload="auto";
@@ -47,7 +54,7 @@ function mengMuziek(){if(!mengMuziek.mag)return;const wil=KLANK.muziek&&KLANK.mu
   if(n.audio)n.audio.volume=Math.min(1,n.nu*KLANK.muz);else n.g.gain.setTargetAtTime(n.nu,ac.currentTime,.05);
   if(!doel&&n.nu<.01){n.speelt=false;if(n.audio)n.audio.pause();else{n.plek=k==="menu"||k==="klaar"?(ac.currentTime-n.sinds)%n.buffer.duration:0;n.bron.stop();n.g.disconnect()}if(n.audio&&(k==="draaien"||k==="winnaar"))n.audio.currentTime=0}}}
 setInterval(mengMuziek,100);
-for(const e of["pointerdown","keydown"])addEventListener(e,()=>{mengMuziek.mag=true;try{uitgang();ac.resume()}catch{}},{once:true});
+for(const e of["pointerdown","keydown"])addEventListener(e,()=>{mengMuziek.mag=true;try{uitgang();ac.resume();FX.bezig||=laadFX()||1}catch{}},{once:true});
 function zetVolume(v){KLANK.vol=v;aan=v>0;if(meester)meester.gain.value=v;clip.volume=v*.7;if(!aan)clip.pause();document.querySelectorAll("iframe[data-vol]").forEach(f=>regelVolume(f,+f.dataset.vol));schrijf(OPSLAG+"-geluid",KLANK);toonKlank()}
 function zetMuziek(v){KLANK.muz=v;KLANK.muziek=v>0;if(muziekUit)muziekUit.gain.value=v;schrijf(OPSLAG+"-geluid",KLANK);toonKlank()}
 function toonKlank(){const m=KLANK.muziek&&KLANK.muz>0;for(const[s,b]of[["geluid",aan||m],["demp",aan],["muziek",m]])document.querySelectorAll(`[data-doe=${s}],[data-klank=${s}]`).forEach(e=>e.tagName==="BUTTON"?e.setAttribute("aria-pressed",b):e.classList.toggle("stil",!b));for(const[s,v]of[["#volume",KLANK.vol],["#volume2",m?KLANK.muz:0]]){const r=$(s);r.value=v*100;r.style.setProperty("--v",v*100+"%")}}
@@ -66,8 +73,8 @@ function toonScherm(naam,terug,...inhoud){const s=$("#scherm"),anders=!s.classLi
  if(terug){const b=druk("terug",terug[0]);b.innerHTML=(terug[1]==="Menu"?HUIS:PIJL)+`<span>${terug[1]||"Terug"}</span>`;inhoud.unshift(b)}s.replaceChildren(...inhoud);s.scrollTop=0;if(anders&&naam!=="einde")binnenkomen(inhoud.filter(Boolean))}
 const naarMenu=[()=>{if(!$("#stage").classList.contains("draait"))home()},"Menu"];
 /* Jep houdt een presentatie over ... als ... */
-function zin(p,o,w,nu){const gat=(x,k,n)=>{const e=div("gat "+k+(x?" vol":"")+(nu===n?" nu":""));const zet=t=>e.replaceChildren(plaat(t||"?","",300,40));zet(x);e.zet=zet;return e};
- const a=gat(o,"g-onderwerp",1),b=gat(w,"g-karakter",2),e=div("zin",div("wie",plaatje(beeld(p.foto)),maak("b",{textContent:p.naam}),maak("span",{textContent:"houdt een presentatie over"})),div("gaten",a,maak("span",{textContent:"als"}),b));e.gat=nu===2?b:a;return e}
+function zin(p,o,w,nu){const gat=(x,k,n)=>{const e=div("gat "+k+(x?" vol":"")+(nu===n?" nu":""));const zet=t=>e.replaceChildren(tekst(t||"?",{stijl:"dik",z:40,max:318}));zet(x);e.zet=zet;return e};
+ const a=gat(o,"g-onderwerp",1),b=gat(w,"g-karakter",2),e=div("zin",div("wie",plaatje(beeld(p.foto)),tekst(p.naam,{stijl:"lime",z:44,max:230}),tekst("houdt een presentatie over",{z:36,max:$("#stage").classList.contains("mob")?290:600})),div("gaten",a,tekst("als",{z:46}),b));e.gat=nu===2?b:a;return e}
 const plek=p=>1+S.spelers.filter(x=>x.punten>p.punten).length,opStand=()=>[...S.spelers].sort((a,b)=>b.punten-a.punten);
 
 /* ---------- homepage ---------- */
@@ -95,16 +102,17 @@ function geluidje(x){if(!heeftFilm(x)){const b=druk("hoor",()=>laatHoren(x.id),"
 /* een kaart in het groot, met geluid en bij onderwerpen de presentatie */
 function groot(x,aanuit){const g=geluidje(x),r=[g],o=div("raak heel",kaart(x,{r:-3,groot:1.35})),weg=()=>{clip.pause();o.remove()};
  if(PRESENTATIES.includes(x))r.push(oval("Bekijk presentatie",async()=>{clip.pause();$("#scherm").inert=true;o.remove();await diavoorstelling({P:x,speler:"jij",kijk:true,geluid});$("#scherm").inert=false},"smal"));
- if(aanuit){const k=pil("",()=>{aanuit();z()},"breed"),z=()=>{const mee=!S.uit.includes(x.id);k.firstChild.textContent=mee?"Doet mee":"Doet niet mee";k.classList.toggle("aan",mee)};z();r.push(k)}
+ /* grote schakelaar: deze wel of niet */
+ if(aanuit){const mee=()=>!S.uit.includes(x.id),kies=(t,k,wel)=>{const b=druk("keus "+k,()=>{if(mee()!==wel)aanuit();z();geluid.klik();clearTimeout(groot.t);groot.t=setTimeout(weg,420)},maak("i",{textContent:wel?"✓":"✕"}),maak("span",{textContent:t}));b.wel=wel;return b},A=[kies("Deze wel","wel",true),kies("Deze niet","niet",false)],z=()=>{A.forEach(b=>{const nu=b.wel===mee();b.classList.toggle("nu",nu);b.setAttribute("aria-pressed",nu)});o.classList.toggle("doetniet",!mee())};z();r.unshift(div("welniet",...A))}
  r.push(pil("Sluiten",weg));o.append(div("",...r));o.onclick=e=>e.target===o&&weg();$("#scherm").append(o);g.speel()}
 const MAN='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="14.5" r="6"/><path d="M14 10 21 3M14.5 3H21V9.5"/></svg>',VROUW='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="6"/><path d="M12 14.5V23M8 19h8"/></svg>';
 function alleKaarten(soort="wie",mv=""){const A=soort==="wie"?PERSONAGES:PRESENTATIES,L=mv?A.filter(x=>x.mv.includes(mv)):A,teller=maak("b",{className:"teller"}),aanuit=x=>{S.uit=S.uit.includes(x.id)?S.uit.filter(i=>i!==x.id):[...S.uit,x.id];bewaar();kijk()};
- const vakken=L.map((x,i)=>{const b=druk("open",()=>groot(x,()=>aanuit(x)),kaart(x,{r:[-3,2,-1,3][i%4],groot:.5})),v=druk("vink",()=>aanuit(x));b.setAttribute("aria-label",x.naam);const e=div("vakje",b,v);e.kijk=()=>{const mee=!S.uit.includes(x.id);e.classList.toggle("uit",!mee);v.textContent=mee?"✓":"✕";v.setAttribute("aria-label",x.naam+(mee?" doet mee":" doet niet mee"));v.setAttribute("aria-pressed",mee)};return e});
+ const vakken=L.map(x=>{const b=druk("open",()=>groot(x,()=>aanuit(x)),kaart(x,{groot:.5})),e=div("vakje",b,maak("em",{textContent:"niet"}));e.kijk=()=>{const mee=!S.uit.includes(x.id);e.classList.toggle("uit",!mee);b.setAttribute("aria-label",x.naam+(mee?" doet mee":" doet niet mee"))};return e});
  const kijk=()=>{vakken.forEach(e=>e.kijk());const n=L.filter(x=>!S.uit.includes(x.id)).length;teller.textContent=n?`${n} van ${L.length}`:"Niks aan"};
  const allen=(t,f)=>pil(t,()=>{f();bewaar();kijk()},"mini"),ids=L.map(x=>x.id);
  /* zo veel kaarten naast elkaar dat de rijen vol zijn */
  const n=L.length,kol=n%9===0&&n>=27?9:n%10===0&&n>=30?10:n>24?10:8,album=div("album",...vakken);album.style.setProperty("--kol",kol);album.style.setProperty("--zoom",Math.min(1,kol===8?1:n/kol>3?.72:.82));
- toonScherm("kaarten",[home],div("tabs",pil("Karakters",()=>alleKaarten("wie"),soort==="wie"?"aan":""),pil("Onderwerpen",()=>alleKaarten("wat"),soort==="wat"?"aan":"")),div("alles",...(soort==="wie"?[["m","Mannen",MAN],["v","Vrouwen",VROUW]].map(([k,t,i])=>{const b=druk("mv "+k+(mv===k?" aan":""),()=>alleKaarten("wie",mv===k?"":k));b.innerHTML=i;b.setAttribute("aria-label",t);b.setAttribute("aria-pressed",mv===k);b.title=t;return b}):[]),teller,allen("Alles aan",()=>S.uit=S.uit.filter(i=>!ids.includes(i))),allen("Alles uit",()=>S.uit=[...new Set([...S.uit,...ids])])),album);kijk();vakken.forEach((e,i)=>beweeg(e,[{transform:"scale(0) rotate(-25deg)"},{transform:"none"}],360,i*16))}
+ toonScherm("kaarten",[home],div("tabs",pil("Karakters",()=>alleKaarten("wie"),soort==="wie"?"aan":""),pil("Onderwerpen",()=>alleKaarten("wat"),soort==="wat"?"aan":"")),div("alles",...(soort==="wie"?[["m","Mannen",MAN],["v","Vrouwen",VROUW]].map(([k,t,i])=>{const b=druk("mv "+k+(mv===k?" aan":""),()=>alleKaarten("wie",mv===k?"":k));b.innerHTML=i;b.setAttribute("aria-label",t);b.setAttribute("aria-pressed",mv===k);b.title=t;return b}):[]),teller,allen("Alles wel",()=>S.uit=S.uit.filter(i=>!ids.includes(i))),allen("Alles niet",()=>S.uit=[...new Set([...S.uit,...ids])])),album);kijk();vakken.forEach((e,i)=>beweeg(e,[{transform:"scale(0) rotate(-25deg)"},{transform:"none"}],360,i*16))}
 function uitleg(){const s=(n,i,t,u)=>div("stap",plaatje(i),tekst(n+". "+t,{z:40,max:235}),maak("p",{textContent:u}));
  toonScherm("uitleg",[home],kop("Uitleg"),div("zwart stappen",s(1,"flamingos","Draai","Het rad kiest je onderwerp"),s(2,"elvis","Nog een keer","Nu weet je wie je nadoet"),s(3,"octopussen","Presenteer","Lees je papiertje en blader zelf"),s(4,"mario","Punten","Iets geleerd? Goed nagedaan?")),div("knoppen",pil("Papiertjes printen",()=>open("papiertjes.pdf","_blank"),"breed"),oval("Spelen!",kies)))}
 function winnaars(){const L=lees(OPSLAG+"-winnaars",[]).slice(0,5);toonScherm("winnaars",[home],kop("Winnaars"),L.length?div("eregalerij",...L.map((w,i)=>kaart({naam:w.naam,beeld:beeld(w.foto)},{uitleg:`${w.punten} punten, ${w.dag}`,r:[-4,3,-2,4,-3][i],groot:.76}))):div("nogniet",plaatje("slakken"),tekst("Nog niemand...",{z:60,max:420})),div("knoppen",...(L.length?[pil("Reset",()=>{const o=div("raak heel vraagt",div("",tekst("Alles wissen?",{z:72,max:900}),pil("Ja, wissen",()=>{schrijf(OPSLAG+"-winnaars",[]);winnaars()},"breed"),pil("Nee",()=>o.remove())));$("#scherm").append(o)},"breed")]:[]),oval("Spelen!",kies)))}
@@ -137,9 +145,9 @@ const slag=()=>{const k=nummer(),n=NUMMERS[k],[bpm,nul]=MAAT[k]||MAAT.klaar,t=n?
 function rad(stap){
  const tweede=stap===2,alle=doetMee(tweede?PERSONAGES:PRESENTATIES),op=tweede?"op2":"op1";if(alle.every(x=>S[op].includes(x.id)))S[op]=[];
  const vrij=hussel(alle.filter(x=>!S[op].includes(x.id))),N=14,lijst=vrij.slice(0,N);while(lijst.length<N)lijst.push(vrij[lijst.length%vrij.length]);
- const R=400,D=2*R+90,M=D/2,vol=Math.PI*2,st=vol/N,H=st/2,doek=k=>maak("canvas",{width:D,height:D,className:k});
- const schijf=doek("schijf"),s=schijf.getContext("2d"),glans=doek(""),q=glans.getContext("2d"),licht=doek("licht"),g=licht.getContext("2d");
- const z=zin(speler(),tweede?P.naam:"",S.modus==="raad"?"???":"",stap),dr=druk("naaf",()=>draai(1),maak("span",{textContent:"Draai!"}));let hoek=Math.random()*vol,bezig=false,klaar=false;
+ const R=400,D=2*R+90,M=D/2,vol=Math.PI*2,st=vol/N,H=st/2,scherp=Math.min(2,Math.max(1,$("#stage").getBoundingClientRect().width/$("#stage").offsetWidth*devicePixelRatio)),doek=(k,f=1)=>{const c=maak("canvas",{width:D*f,height:D*f,className:k});c.getContext("2d").scale(f,f);return c};
+ const schijf=doek("schijf",scherp),s=schijf.getContext("2d"),glans=doek("",scherp),q=glans.getContext("2d"),licht=doek("licht"),g=licht.getContext("2d");
+ const z=zin(speler(),tweede?P.naam:"",S.modus==="raad"?"???":"",stap),dr=druk("naaf",()=>draai(1),maak("span",{},tekst("Draai!",{stijl:"lime",z:66,r:-6})));let hoek=Math.random()*vol,bezig=false,klaar=false;
  /* gouden rand, glans over het rad */
  {const ring=(r,k,w)=>{q.beginPath();q.arc(M,M,r,0,7);q.strokeStyle=k;q.lineWidth=w;q.stroke()},goud=q.createConicGradient(-1.2,M,M);["#fff3a8","#e8a200","#8a4a00","#ffd84a","#fff8c8","#d08a00","#7a3c00","#ffcf30","#fff3a8"].forEach((k,i,a)=>goud.addColorStop(i/(a.length-1),k));ring(R+16,"#1a0530",36);ring(R+16,goud,30);ring(R+16,"#3a0a5a",17);ring(R+29,"#ffffffaa",1.5);ring(R+2,goud,5);
   let f=q.createRadialGradient(M,M,R*.2,M,M,R);f.addColorStop(0,"#1c0a40bb");f.addColorStop(.45,"#0000");f.addColorStop(.95,"#0000");f.addColorStop(1,"#0007");q.fillStyle=f;q.beginPath();q.arc(M,M,R,0,7);q.fill();
@@ -148,10 +156,14 @@ function rad(stap){
  function vak(i,p){const x=lijst[i],[K1,K2]=RADKLEUR[i%7];s.save();s.translate(M,M);s.rotate(i*st);s.beginPath();s.moveTo(0,0);s.arc(0,0,R,-Math.PI/2-H,-Math.PI/2+H);s.closePath();s.save();s.clip();
   const f=s.createRadialGradient(0,0,60,0,0,R);f.addColorStop(0,K2);f.addColorStop(.75,K1);f.addColorStop(1,K1);s.fillStyle=f;s.fillRect(-R,-R,2*R,2*R);
   s.fillStyle="#ffffff1c";for(let k=-3;k<=3;k+=2){s.beginPath();s.moveTo(0,-R*.62);for(const h of[k*.16-.07,k*.16+.07])s.lineTo(Math.sin(h)*R,-R*.62-Math.cos(h)*R);s.fill()}
-  if(p){const v=VOL.includes(x.id),w=v?112:134,y=-R+48;s.save();s.shadowColor="#0009";s.shadowBlur=8;s.shadowOffsetY=4;if(v){s.beginPath();s.arc(0,y+w/2+4,w/2,0,7);s.fillStyle="#fff";s.fill();s.shadowColor="#0000";s.beginPath();s.arc(0,y+w/2+4,w/2-4,0,7);s.clip()}s.drawImage(p,-w/2,y+(v?4:0),w,w);s.restore()}
-  s.restore();
-  s.save();s.beginPath();s.arc(0,0,R,-Math.PI/2-H,-Math.PI/2+H);s.arc(0,0,R-42,-Math.PI/2+H,-Math.PI/2-H,true);s.closePath();s.fillStyle="#1c0a40";s.fill();s.fillStyle=K1;s.globalAlpha=.35;s.fill();s.globalAlpha=1;
-  let z=25;s.font=z+"px Rond";const max=2*H*(R-24)-20,b=s.measureText(x.naam).width;if(b>max)z*=max/b;s.font=z+"px Rond";s.fillStyle="#fff";s.textAlign="center";s.textBaseline="middle";const r=R-21,tot=s.measureText(x.naam).width;let l=-tot/2;for(const c of x.naam){const w=s.measureText(c).width;s.save();s.rotate((l+w/2)/r);s.fillText(c,0,-r);s.restore();l+=w}s.restore();
+  /* de naam: dikke letters met rand, rond langs de rand, lange namen op twee regels */
+  s.font="100px Dik";const breed=t=>s.measureText(t).width/100,ruim=2*H*(R-40)-22;let regels=[x.naam];const knip=[...x.naam.matchAll(/[ -]/g)].map(m=>m.index+(m[0]==="-"?1:0)).map(k=>[x.naam.slice(0,k).trim(),x.naam.slice(k).trim()]).sort((a,b)=>Math.max(...a.map(breed))-Math.max(...b.map(breed)))[0];if(knip&&breed(x.naam)*25>ruim)regels=knip;
+  const maten=regels.map(t=>Math.min(regels.length>1?27:31,ruim/breed(t))),diep=26+maten.reduce((a,b)=>a+b*.98,0);
+  if(p){const v=VOL.includes(x.id),w=(v?108:132)-(regels.length>1?12:0),y=-R+diep+(v?4:0);s.save();s.shadowColor="#000a";s.shadowBlur=9;s.shadowOffsetY=5;if(v){s.beginPath();s.arc(0,y+w/2+4,w/2,0,7);s.fillStyle="#fff";s.fill();s.shadowColor="#0000";s.beginPath();s.arc(0,y+w/2+4,w/2-4,0,7);s.clip()}s.drawImage(p,-w/2,y+(v?4:0),w,w);s.restore()}
+  const donker=s.createRadialGradient(0,0,R-diep-26,0,0,R);donker.addColorStop(0,"#1c0a4000");donker.addColorStop(1,"#1c0a4099");s.fillStyle=donker;s.fillRect(-R,-R,2*R,2*R);
+  s.restore();let af=26;regels.forEach((t,n)=>{const z=maten[n],r=R-af-z*.42;af+=z*.98;s.save();s.font=z+"px Dik";s.textAlign="center";s.textBaseline="alphabetic";s.lineJoin="round";const tot=s.measureText(t).width+t.length*.6,letters=[...t].map((c,i)=>[c,(s.measureText(t.slice(0,i)).width+s.measureText(c).width/2+i*.6-tot/2)/r]);
+   const vul=s.createLinearGradient(0,-r-z*.36,0,-r+z*.4);vul.addColorStop(.35,"#fff");vul.addColorStop(1,"#ffd84a");
+   for(const[w,k,dy]of[[z*.3,"#1c0a40",2.5],[z*.3,"#1c0a40",0],[0,vul,0]])for(const[c,h]of letters){s.save();s.rotate(h);if(w){s.strokeStyle=k;s.lineWidth=w;s.strokeText(c,0,-r+z*.36+dy)}else{s.fillStyle=k;s.fillText(c,0,-r+z*.36)}s.restore()}s.restore()});
   s.rotate(-H);s.strokeStyle="#1c0a40";s.lineWidth=7;s.beginPath();s.moveTo(0,0);s.lineTo(0,-R);s.stroke();s.strokeStyle="#ffe070";s.lineWidth=3;s.stroke();const k=s.createRadialGradient(-3,-R+7,1,0,-R+10,10);k.addColorStop(0,"#fff");k.addColorStop(.4,"#ffd84a");k.addColorStop(1,"#8a4a00");s.fillStyle=k;s.beginPath();s.arc(0,-R+10,9,0,7);s.fill();s.restore()}
  /* lampjes: 28 stuks, precies 2 per punt. aan = welke er branden */
  const lamp=(kl,gloed)=>{const c=maak("canvas",{width:48,height:48}),k=c.getContext("2d");if(gloed){const f=k.createRadialGradient(24,24,4,24,24,24);f.addColorStop(0,"#fff6b0cc");f.addColorStop(1,"#ffc80000");k.fillStyle=f;k.fillRect(0,0,48,48)}const f=k.createRadialGradient(21,20,1,24,24,8);kl.forEach((x,i)=>f.addColorStop(i/(kl.length-1),x));k.fillStyle=f;k.beginPath();k.arc(24,24,7.5,0,7);k.fill();return c},AAN=lamp(["#fff","#fffbd0","#ffd840"],1),UIT=lamp(["#b06a20","#6a3408","#3a1804"]);
@@ -177,7 +189,7 @@ function rad(stap){
    toonHoek();volg(1-p);
    /* het laatste stuk: inzoomen, muziek zachter, hartslag */
    const n=Math.max(0,(p-.45)/.55);schijfdoos.style.scale=1+.3*(n*n*(3-2*n));rad.stil=n;if(p>.55&&p<.97&&performance.now()-hart>Math.max(330,ms*.1*(1.3-n))){hart=performance.now();geluid.hart(n)}
-   if(p<1)requestAnimationFrame(f);else{bezig=false;klaar=true;hoek%=vol;z.gat.zet(keus.naam);z.gat.classList.add("vol");z.gat.classList.remove("nu");geluid.boem();geluid.ding();tril(60);beweeg(z.gat,[{scale:1.25},{scale:1}],400);const fl=setInterval(()=>{flits++;if(flits>7||!schijf.isConnected)clearInterval(fl)},110);setTimeout(()=>{rad.stil=0;st2.classList.remove("draait");if(schijf.isConnected){schijfdoos.style.transition="scale .4s";schijfdoos.style.scale=1;raak(keus)}},Math.min(1000,ms*.15))}})()}
+   if(p<1)requestAnimationFrame(f);else{bezig=false;klaar=true;hoek%=vol;z.gat.zet(keus.naam);z.gat.classList.add("vol");z.gat.classList.remove("nu");geluid.stop();tril(60);beweeg(z.gat,[{scale:1.25},{scale:1}],400);const fl=setInterval(()=>{flits++;if(flits>7||!schijf.isConnected)clearInterval(fl)},110);setTimeout(()=>{rad.stil=0;st2.classList.remove("draait");if(schijf.isConnected){schijfdoos.style.transition="scale .4s";schijfdoos.style.scale=1;raak(keus)}},Math.min(1000,ms*.15))}})()}
  /* zelf draaien: sleep aan het rad en laat los */
  function slepen(e){if(bezig||klaar)return;e.preventDefault();const r=schijfdoos.getBoundingClientRect(),X=r.left+r.width/2,Y=r.top+r.height/2,a=e=>Math.atan2(e.clientY-Y,e.clientX-X);let l=a(e),tl=performance.now(),v=0;schijfdoos.classList.add("vast");
   const mee=e=>{const n=a(e);let d=n-l;if(d>Math.PI)d-=vol;if(d<-Math.PI)d+=vol;const t=performance.now();v=.6*v+.4*d/Math.max(.004,(t-tl)/1000);hoek+=d;l=n;tl=t;toonHoek();volg(.4)},los=()=>{removeEventListener("pointermove",mee);removeEventListener("pointerup",los);removeEventListener("pointercancel",los);schijfdoos.classList.remove("vast");if(performance.now()-tl<120&&Math.abs(v)>1.6)draai(Math.min(1.4,Math.abs(v)/11),Math.sign(v))};
@@ -188,8 +200,10 @@ function rad(stap){
 function stiekem(){const m=doetMee(PERSONAGES);if(m.every(x=>S.op2.includes(x.id)))S.op2=[];const o=m.filter(x=>!S.op2.includes(x.id));W=o[Math.random()*o.length|0];klaarVoor()}
 
 /* ---------- klaar? ---------- */
+/* raad wie: alleen zolang je de kaart vasthoudt zie je wie je bent */
+function spiek(w){const b=druk("spiek",()=>{}),dicht=()=>b.replaceChildren(achterkant({r:5})),open=()=>b.replaceChildren(kaart(w,{r:5}));dicht();b.setAttribute("aria-label","Houd vast en spiek");b.oncontextmenu=e=>e.preventDefault();b.onpointerdown=e=>{b.setPointerCapture?.(e.pointerId);open()};b.onpointerup=b.onpointercancel=b.onblur=dicht;b.onkeydown=e=>{if([" ","Enter"].includes(e.key)){e.preventDefault();open()}};b.onkeyup=dicht;return b}
 function klaarVoor(){clip.pause();const g=S.modus==="raad",bij=(k,t)=>div("bij",k,maak("p",{textContent:t}));
- toonScherm("klaar",naarMenu,zin(speler(),P.naam,g?"???":W.naam),div("duo",bij(kaart(P,{r:-5}),"Pak papiertje "+P.nr),bij(g?achterkant({r:5}):kaart(W,{r:5}),g?`Pak stiekem kaartje ${W.nr}`:"Pak kaartje "+W.nr)),plaatje(beeld(speler().foto),"opknop"),druk("speel",presenteer,tekst("Start!",{stijl:"paars",z:92,r:-5}),maak("small",{textContent:S.modus==="trein"||S.minuten===1?"1 minuut":S.minuten+" minuten"})))}
+ toonScherm("klaar",naarMenu,zin(speler(),P.naam,g?"???":W.naam),div("duo",bij(kaart(P,{r:-5}),"Pak je papiertje"),bij(g?spiek(W):kaart(W,{r:5}),g?"Houd vast en spiek stiekem":"Pak je kaartje")),plaatje(beeld(speler().foto),"opknop"),druk("speel",presenteer,tekst("Start!",{stijl:"paars",z:92,r:-5}),maak("small",{textContent:S.modus==="trein"||S.minuten===1?"1 minuut":S.minuten+" minuten"})))}
 async function presenteer(){S.op1.push(P.id);S.op2.push(W.id);bewaar();clip.pause();$("#scherm").inert=true;await aftellen(P,S.modus==="raad"?null:W);await diavoorstelling({P,W,speler:speler().naam,seconden:diavoorstelling.sec||(S.modus==="trein"?60:S.minuten*60),geheim:S.modus==="raad",auto:S.modus==="trein",geluid});$("#scherm").inert=false;punten();if(S.modus==="raad"){if(heeftFilm(W))groot(W);else laatHoren(W.id)}}
 
 /* ---------- punten ---------- */
@@ -221,3 +235,5 @@ $("#volume2").oninput=e=>zetMuziek(e.target.value/100);$("#volume").oninput=e=>z
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".stickers"))$("#paneel").hidden=true});
 document.addEventListener("click",e=>{const d=e.target.closest("[data-doe]");if(d)DOE[d.dataset.doe]()});
 Promise.all(["Dik","Krul","Candy","Rond","Anton",'"Archivo Black"'].map(f=>document.fonts.load("50px "+f))).catch(()=>0).then(()=>{home();setTimeout(()=>[...PRESENTATIES.map(p=>dfoto(p,1)),...PERSONAGES.map(w=>`img/wie/${w.id}.jpg`),...[...PRESENTATIES,...PERSONAGES].map(x=>los(x.id))].forEach(u=>{new Image().src=u}),300)});
+
+new Image().src="img/achter.jpg";

@@ -4,12 +4,15 @@ document.body.insertAdjacentHTML("afterbegin",`<svg width="0" height="0" style="
 <linearGradient id="regenboog" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a00"/><stop offset=".25" stop-color="#ff3fa0"/><stop offset=".5" stop-color="#7a4cff"/><stop offset=".75" stop-color="#20c8ff"/><stop offset="1" stop-color="#8cf000"/></linearGradient>
 <linearGradient id="regenboog2" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="460" y2="380"><stop offset="0" stop-color="#ff9a00"/><stop offset=".25" stop-color="#ff3fa0"/><stop offset=".5" stop-color="#7a4cff"/><stop offset=".75" stop-color="#20c8ff"/><stop offset="1" stop-color="#8cf000"/></linearGradient>
 <linearGradient id="lime" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8ff40"/><stop offset="1" stop-color="#5cc000"/></linearGradient>
-<linearGradient id="wit" x1="0" y1="0" x2="0" y2="1"><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#c8b8f0"/></linearGradient></defs></svg>`);
+<linearGradient id="wit" x1="0" y1="0" x2="0" y2="1"><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#c8b8f0"/></linearGradient><linearGradient id="chroom" x1="0" y1="0" x2="0" y2="1"><stop offset=".12" stop-color="#fff"/><stop offset=".47" stop-color="#c4d6ff"/><stop offset=".52" stop-color="#5a72cc"/><stop offset=".7" stop-color="#cfe0ff"/><stop offset=".95" stop-color="#fff"/></linearGradient><linearGradient id="goud" x1="0" y1="0" x2="0" y2="1"><stop offset=".12" stop-color="#fffbd0"/><stop offset=".47" stop-color="#ffc830"/><stop offset=".52" stop-color="#d07800"/><stop offset=".66" stop-color="#ffc020"/><stop offset=".95" stop-color="#fff8b0"/></linearGradient></defs></svg>`);
 const meet=document.createElement("canvas").getContext("2d");
 const STIJLEN={
  lime:{f:"Candy",vul:"url(#lime)",l:[["#1c0a40",.27,.04,.07],["#fff",.13],["#2a5a00",.04,.01,.02]]},
  wit:{f:"Candy",vul:"#fff",l:[["#1c0a40",.24,.03,.07]]},
  paars:{f:"Candy",vul:"#3a1488",l:[["#1c0a40",.23,.03,.06],["#fff",.115],["#4b1c9c",.01]]},
+ dik:{f:"Dik",vul:"url(#wit)",l:[["#1c0a40",.24,.02,.06]]},
+ chroom:{f:"Dik",vul:"url(#chroom)",l:[["#0a0428",.3,.02,.05]]},
+ goud:{f:"Dik",vul:"url(#goud)",l:[["#2a0828",.3,.02,.05]]},
  naam:{f:"Candy",vul:"#fff",l:[["#2b0f63",.2,0,.03]]},
  rond:{f:"Rond",vul:"#fff",l:[["#3c1768",.2,.03,.06]]}};
 /* tekst("Hoi",{stijl,z:grootte,max:breedte,r:draaiing}) */
@@ -28,5 +31,5 @@ const VOL=["maan","kaas","bananen","vulkanen","freek","dracula","snoop","oprah"]
 function plaat(t,k="",max=226,z=31){const e=maak("div",{className:"plaat "+k,textContent:t});meet.font="100px Rond";e.style.fontSize=Math.min(z,max*100/meet.measureText(t).width)+"px";return e}
 function kaart(x,{r=0,groot=1,uitleg,k=""}={}){
  const e=maak("div",{className:"kaart "+(x.slides?"onderwerp ":x.doe?"karakter ":"speler ")+k},maak("div",{className:"f"},maak("img",{src:los(x.beeld||x.id),alt:"",className:VOL.includes(x.id)?"heelvol":""})),plaat(x.naam));
- if(uitleg)e.append(maak("p",{textContent:uitleg}));if(x.nr)e.append(maak("i",{textContent:x.nr}));e.style.rotate=r+"deg";e.style.zoom=groot;return e}
+ if(uitleg)e.append(maak("p",{textContent:uitleg}));e.style.rotate=r+"deg";e.style.zoom=groot;return e}
 const achterkant=({r=0,groot=1}={})=>{const e=maak("div",{className:"kaart achter"},maak("div",{},maak("b",{textContent:"?"})));e.style.rotate=r+"deg";e.style.zoom=groot;return e};

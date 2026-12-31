@@ -22,7 +22,7 @@
 
 ## 36 karakters, 30 onderwerpen
 
-Elke kaart maakt een geluidje. Klik op het vinkje om een kaart aan of uit te zetten.
+Elke kaart maakt een geluidje. Klik op een kaart en kies "deze wel" of "deze niet".
 
 <img src="docs/kaarten.png" alt="Alle kaarten van de karakters" width="640">
 
@@ -45,7 +45,7 @@ Elke presentatie heeft een inleiding, vier weetjes, iets om samen te doen (een q
 
 ## Van tevoren
 
-1. Print [`papiertjes.pdf`](papiertjes.pdf) (31 A4'tjes) en knip op de stippellijn.
+1. Print [`papiertjes.pdf`](papiertjes.pdf) (39 A4'tjes) en knip op de stippellijn.
 2. Open het spel op een groot scherm en klik rechtsboven op het icoontje voor groot scherm.
 3. Vul de spelers in. Draaien maar!
 

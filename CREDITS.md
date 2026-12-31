@@ -279,6 +279,10 @@ Alle muziek is van Kevin MacLeod ([incompetech.com](https://incompetech.com)), l
 | Als het rad draait | Scheming Weasel (faster version) |
 | Winnaar | Winner Winner! |
 
+## Geluidjes van het rad en de knoppen
+
+Alles in `klanken.js` is gemaakt van opnames zonder auteursrechten ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)): [Kenney](https://kenney.nl/assets/category:Audio) en OpenGameArt (via [game-sound-effects](https://www.npmjs.com/package/game-sound-effects)) en SFX Kit van Wyzowl (via [@fastmotion/sfx](https://www.npmjs.com/package/@fastmotion/sfx)).
+
 ## Geluid
 
 Echte stemmen, ingekort, van Wikimedia Commons:
