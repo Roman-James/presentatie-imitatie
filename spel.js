@@ -50,7 +50,7 @@ setInterval(mengMuziek,100);
 for(const e of["pointerdown","keydown"])addEventListener(e,()=>{mengMuziek.mag=true;try{uitgang();ac.resume()}catch{}},{once:true});
 function zetVolume(v){KLANK.vol=v;aan=v>0;if(meester)meester.gain.value=v;clip.volume=v*.7;if(!aan)clip.pause();document.querySelectorAll("iframe[data-vol]").forEach(f=>regelVolume(f,+f.dataset.vol));schrijf(OPSLAG+"-geluid",KLANK);toonKlank()}
 function zetMuziek(v){KLANK.muz=v;KLANK.muziek=v>0;if(muziekUit)muziekUit.gain.value=v;schrijf(OPSLAG+"-geluid",KLANK);toonKlank()}
-function toonKlank(){const m=KLANK.muziek&&KLANK.muz>0;for(const[s,b]of[["geluid",aan],["demp",aan],["muziek",m]])document.querySelectorAll(`[data-doe=${s}]`).forEach(e=>e.setAttribute("aria-pressed",b));for(const[s,v]of[["#volume",KLANK.vol],["#volume2",m?KLANK.muz:0]]){const r=$(s);r.value=v*100;r.style.setProperty("--v",v*100+"%")}}
+function toonKlank(){const m=KLANK.muziek&&KLANK.muz>0;for(const[s,b]of[["geluid",aan||m],["demp",aan],["muziek",m]])document.querySelectorAll(`[data-doe=${s}],[data-klank=${s}]`).forEach(e=>e.tagName==="BUTTON"?e.setAttribute("aria-pressed",b):e.classList.toggle("stil",!b));for(const[s,v]of[["#volume",KLANK.vol],["#volume2",m?KLANK.muz:0]]){const r=$(s);r.value=v*100;r.style.setProperty("--v",v*100+"%")}}
 
 /* ---------- bouwstenen ---------- */
 const pas=()=>{const iw=document.documentElement.clientWidth,ih=document.documentElement.clientHeight,st=$("#stage"),mob=ih>iw*1.02,B=mob?480:1280,H=mob?Math.max(860,480*ih/iw):720,k=Math.min(iw/B,ih/H);st.classList.toggle("mob",mob);document.body.classList.toggle("mobiel",mob);st.style.width=B+"px";st.style.height=H+"px";st.style.transform=`scale(${k}) translate(-50%,-50%)`};addEventListener("resize",pas);pas();
@@ -216,7 +216,7 @@ function einde(){const vers=!S.geteld&&!STIL,r=opStand(),gelijk=r.filter(p=>p.pu
  if(!vers)return;const h=$("#scherm>h1"),op=[1,0,2].filter(i=>r[i]),T=[2100,1000,250];geluid.trommel(2);[...pod.children].forEach((e,j)=>{const na=T[op[j]];beweeg(e,[{transform:"translateY(620px)"},{transform:"none"}],520,na);setTimeout(()=>e.isConnected&&geluid.boem(),na+180)});beweeg(h,[{transform:"scale(0) rotate(-20deg)"},{transform:"none"}],600,2350);beweeg($("#scherm>.knoppen"),[{opacity:0},{opacity:1}],400,3000,"ease");
  setTimeout(()=>{if(!pod.isConnected)return;geluid.tada();geluid.applaus();tril([80,60,160]);confetti(...midden(pod.children[op.indexOf(0)]),160,1300);regen()},2350)}
 
-const DOE={geluid(){const p=$("#paneel");p.hidden=!p.hidden},demp(){DOE.oud=KLANK.vol||DOE.oud||.8;zetVolume(KLANK.vol?0:DOE.oud)},muziek(){KLANK.muziek=!(KLANK.muziek&&KLANK.muz);KLANK.muz||=.8;if(muziekUit)muziekUit.gain.value=KLANK.muz;schrijf(OPSLAG+"-geluid",KLANK);toonKlank()},scherm:()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()};
+const DOE={geluid(){const p=$("#paneel");p.hidden=!p.hidden},scherm:()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()};
 $("#volume2").oninput=e=>zetMuziek(e.target.value/100);$("#volume").oninput=e=>zetVolume(e.target.value/100);$("#volume").onchange=()=>geluid.piep();toonKlank();
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".stickers"))$("#paneel").hidden=true});
 document.addEventListener("click",e=>{const d=e.target.closest("[data-doe]");if(d)DOE[d.dataset.doe]()});

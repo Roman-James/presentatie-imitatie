@@ -51,7 +51,7 @@ Elke presentatie heeft een inleiding, vier weetjes, iets om samen te doen (een q
 
 Bij **Kaarten** kun je elk karakter horen praten en elke presentatie alvast bekijken. Met de tekens voor man en vrouw filter je de karakters.
 
-Rechtsboven zet je de muziek aan of uit en regel je het volume van het geluid en van de muziek apart.
+Rechtsboven regel je het volume van de geluidseffecten en van de muziek apart.
 
 Bladeren gaat met de pijltjes, de spatiebalk of een klik.
 
