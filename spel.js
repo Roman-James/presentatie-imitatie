@@ -23,7 +23,7 @@ const FX={};
 function laadFX(){for(const[k,u]of Object.entries(KLANKEN)){const b=atob(u.split(",")[1]),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);ac.decodeAudioData(a.buffer).then(x=>FX[k]=x).catch(()=>{})}}
 const speel=(k,v=1,hoogte=1,t=0)=>{if(!aan||!FX[k])return;try{uitgang();const s=ac.createBufferSource(),g=ac.createGain();s.buffer=FX[k];s.playbackRate.value=hoogte;g.gain.value=v;s.connect(g).connect(meester);s.start(ac.currentTime+t)}catch{}};
 let tikNr=0;
-const geluid={overgang(){[()=>ruis(.6,.35),()=>toon(1800,.35,.05,0,"sawtooth",200),()=>toon(180,.4,.07,0,"sine",700),()=>{for(let i=0;i<8;i++)ruis(.04,.3,i*.07,3000)}][Math.random()*4|0]()},piep:()=>toon(900,.12,.06),alarm:()=>[0,.35,.7].forEach(t=>toon(170,.3,.12,t,"sawtooth")),applaus:()=>speel("applaus",1),tada:()=>speel("tada",.8),klik:()=>speel("klik",.6),
+const geluid={overgang(){[()=>ruis(.6,.35),()=>toon(1800,.35,.05,0,"sawtooth",200),()=>toon(180,.4,.07,0,"sine",700),()=>{for(let i=0;i<8;i++)ruis(.04,.3,i*.07,3000)}][Math.random()*4|0]()},piep:()=>toon(900,.12,.06),alarm:()=>[0,.35,.7].forEach(t=>toon(170,.3,.12,t,"sawtooth")),applaus:()=>speel("applaus",1),tada:()=>speel("tada",.8),klik:()=>speel("klik",.3,.96+Math.random()*.08),
  tel(i){if(i<3){toon(330,.28,.12,0,"triangle");toon(660,.2,.05);toon(150,.25,.25,0,"sine",50)}else{[523,659,784,1047].forEach(f=>toon(f,.7,.05,0,"sawtooth"));toon(200,.5,.3,0,"sine",45);ruis(.5,.4,0,4000)}},
  trommel(sec){for(let t=0;t<sec;t+=.055){const p=t/sec;ruis(.05,.15+p*.35,t,280+p*120)}},
  /* houten tik van het rad: snel = licht en zacht, langzaam = dieper en harder */
@@ -227,7 +227,7 @@ function einde(){const vers=!S.geteld&&!STIL,r=opStand(),gelijk=r.filter(p=>p.pu
  setTimeout(()=>{if(!pod.isConnected)return;geluid.tada();geluid.applaus();tril([80,60,160]);confetti(...midden(pod.children[op.indexOf(0)]),160,1300);regen()},2350)}
 
 const DOE={geluid(){const p=$("#paneel");p.hidden=!p.hidden},scherm:()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.()};
-$("#volume2").oninput=e=>zetMuziek(e.target.value/100);$("#volume").oninput=e=>zetVolume(e.target.value/100);$("#volume").onchange=()=>geluid.piep();toonKlank();
+$("#volume2").oninput=e=>zetMuziek(e.target.value/100);$("#volume").oninput=e=>zetVolume(e.target.value/100);$("#volume").onchange=()=>geluid.klik();toonKlank();
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".stickers"))$("#paneel").hidden=true});
 document.addEventListener("click",e=>{const d=e.target.closest("[data-doe]");if(d)DOE[d.dataset.doe]()});
 Promise.all(["Dik","Krul","Candy","Rond","Anton",'"Archivo Black"'].map(f=>document.fonts.load("50px "+f))).catch(()=>0).then(()=>{home();setTimeout(()=>[...PRESENTATIES.map(p=>dfoto(p,1)),...PERSONAGES.map(w=>`img/wie/${w.id}.jpg`),...[...PRESENTATIES,...PERSONAGES].map(x=>los(x.id))].forEach(u=>{new Image().src=u}),300)});

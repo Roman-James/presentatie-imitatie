@@ -118,7 +118,7 @@ function diavoorstelling({P,W,speler,seconden,geheim,auto,geluid,kijk}){return n
  const wie=kijk?maak("img",{src:dfoto(P,1),alt:""}):geheim?maak("div",{className:"geheim",textContent:"?"}):maak("img",{src:`img/wie/${W.id}.jpg`,alt:""});
  const kn=(t,f,l)=>{const b=maak("button",{textContent:t,onclick:f});b.setAttribute("aria-label",l);return b};
  show.replaceChildren(maak("aside",{},maak("div",{className:"lijstje"},wie),...bordje(kijk?P.naam:geheim?"Wie is dit?":W.naam,"crt",25),...(kijk?[]:bordje(speler,"crtlime",21))),doek,maak("aside",{},klok,maak("div",{className:"pijlen"},kn("◄",()=>ga(-1),"Vorige slide"),kn("►",()=>ga(1),"Volgende slide")),kn(kijk?"sluiten":"stoppen",()=>stop(),"Presentatie stoppen")));
- show.hidden=false;document.body.classList.add("toont");
+ show.hidden=false;document.body.classList.add("toont");kolk.start();
  const rij=auto?[0,1,2,3,4,5]:volgorde9(P),laatste=rij.length;let stilSinds=0;const pauze=b=>{if(over)return;if(b){stilSinds||=Date.now()}else if(stilSinds){eind+=Date.now()-stilSinds;stilSinds=0}};
  let n=-1,nu=null,bezig=0,over=false,zak=[];let eind=Date.now()+seconden*1000;let oud=seconden;
  const stil=matchMedia("(prefers-reduced-motion:reduce)").matches;
