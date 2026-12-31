@@ -152,18 +152,14 @@ function rad(stap){
  {const ring=(r,k,w)=>{q.beginPath();q.arc(M,M,r,0,7);q.strokeStyle=k;q.lineWidth=w;q.stroke()},goud=q.createConicGradient(-1.2,M,M);["#fff3a8","#e8a200","#8a4a00","#ffd84a","#fff8c8","#d08a00","#7a3c00","#ffcf30","#fff3a8"].forEach((k,i,a)=>goud.addColorStop(i/(a.length-1),k));ring(R+16,"#1a0530",36);ring(R+16,goud,30);ring(R+16,"#3a0a5a",17);ring(R+29,"#ffffffaa",1.5);ring(R+2,goud,5);
   let f=q.createRadialGradient(M,M,R*.2,M,M,R);f.addColorStop(0,"#1c0a40bb");f.addColorStop(.45,"#0000");f.addColorStop(.95,"#0000");f.addColorStop(1,"#0007");q.fillStyle=f;q.beginPath();q.arc(M,M,R,0,7);q.fill();
   f=q.createLinearGradient(M-R,M-R,M+R*.6,M+R*.6);f.addColorStop(0,"#ffffff55");f.addColorStop(.36,"#ffffff12");f.addColorStop(.37,"#0000");q.fillStyle=f;q.beginPath();q.arc(M,M,R-3,0,7);q.fill()}
- /* een punt: kleur met stralen, het plaatje, en de naam rond langs de rand */
+ /* onderkant van een buste loopt zacht weg */
+ const zacht=p=>{const c=maak("canvas",{width:400,height:400}),k=c.getContext("2d"),f=k.createLinearGradient(0,320,0,398);k.drawImage(p,0,0,400,400);f.addColorStop(0,"#0000");f.addColorStop(1,"#000");k.globalCompositeOperation="destination-out";k.fillStyle=f;k.fillRect(0,320,400,80);return c};
+ /* een punt: kleur met stralen, en het plaatje */
  function vak(i,p){const x=lijst[i],[K1,K2]=RADKLEUR[i%7];s.save();s.translate(M,M);s.rotate(i*st);s.beginPath();s.moveTo(0,0);s.arc(0,0,R,-Math.PI/2-H,-Math.PI/2+H);s.closePath();s.save();s.clip();
   const f=s.createRadialGradient(0,0,60,0,0,R);f.addColorStop(0,K2);f.addColorStop(.75,K1);f.addColorStop(1,K1);s.fillStyle=f;s.fillRect(-R,-R,2*R,2*R);
   s.fillStyle="#ffffff1c";for(let k=-3;k<=3;k+=2){s.beginPath();s.moveTo(0,-R*.62);for(const h of[k*.16-.07,k*.16+.07])s.lineTo(Math.sin(h)*R,-R*.62-Math.cos(h)*R);s.fill()}
-  /* de naam: dikke letters met rand, rond langs de rand, lange namen op twee regels */
-  s.font="100px Dik";const breed=t=>s.measureText(t).width/100,ruim=2*H*(R-40)-22;let regels=[x.naam];const knip=[...x.naam.matchAll(/[ -]/g)].map(m=>m.index+(m[0]==="-"?1:0)).map(k=>[x.naam.slice(0,k).trim(),x.naam.slice(k).trim()]).sort((a,b)=>Math.max(...a.map(breed))-Math.max(...b.map(breed)))[0];if(knip&&breed(x.naam)*25>ruim)regels=knip;
-  const maten=regels.map(t=>Math.min(regels.length>1?27:31,ruim/breed(t))),diep=26+maten.reduce((a,b)=>a+b*.98,0);
-  if(p){const v=VOL.includes(x.id),w=(v?108:132)-(regels.length>1?12:0),y=-R+diep+(v?4:0);s.save();s.shadowColor="#000a";s.shadowBlur=9;s.shadowOffsetY=5;if(v){s.beginPath();s.arc(0,y+w/2+4,w/2,0,7);s.fillStyle="#fff";s.fill();s.shadowColor="#0000";s.beginPath();s.arc(0,y+w/2+4,w/2-4,0,7);s.clip()}s.drawImage(p,-w/2,y+(v?4:0),w,w);s.restore()}
-  const donker=s.createRadialGradient(0,0,R-diep-26,0,0,R);donker.addColorStop(0,"#1c0a4000");donker.addColorStop(1,"#1c0a4099");s.fillStyle=donker;s.fillRect(-R,-R,2*R,2*R);
-  s.restore();let af=26;regels.forEach((t,n)=>{const z=maten[n],r=R-af-z*.42;af+=z*.98;s.save();s.font=z+"px Dik";s.textAlign="center";s.textBaseline="alphabetic";s.lineJoin="round";const tot=s.measureText(t).width+t.length*.6,letters=[...t].map((c,i)=>[c,(s.measureText(t.slice(0,i)).width+s.measureText(c).width/2+i*.6-tot/2)/r]);
-   const vul=s.createLinearGradient(0,-r-z*.36,0,-r+z*.4);vul.addColorStop(.35,"#fff");vul.addColorStop(1,"#ffd84a");
-   for(const[w,k,dy]of[[z*.3,"#1c0a40",2.5],[z*.3,"#1c0a40",0],[0,vul,0]])for(const[c,h]of letters){s.save();s.rotate(h);if(w){s.strokeStyle=k;s.lineWidth=w;s.strokeText(c,0,-r+z*.36+dy)}else{s.fillStyle=k;s.fillText(c,0,-r+z*.36)}s.restore()}s.restore()});
+  if(p){const v=VOL.includes(x.id),w=v?124:150,y=-R+(v?32:26);s.save();s.shadowColor="#000a";s.shadowBlur=9;s.shadowOffsetY=5;if(v){s.beginPath();s.arc(0,y+w/2,w/2,0,7);s.fillStyle="#fff";s.fill();s.shadowColor="#0000";s.beginPath();s.arc(0,y+w/2,w/2-4,0,7);s.clip()}s.drawImage(v||!tweede?p:zacht(p),-w/2,y,w,w);s.restore()}
+  s.restore();
   s.rotate(-H);s.strokeStyle="#1c0a40";s.lineWidth=7;s.beginPath();s.moveTo(0,0);s.lineTo(0,-R);s.stroke();s.strokeStyle="#ffe070";s.lineWidth=3;s.stroke();const k=s.createRadialGradient(-3,-R+7,1,0,-R+10,10);k.addColorStop(0,"#fff");k.addColorStop(.4,"#ffd84a");k.addColorStop(1,"#8a4a00");s.fillStyle=k;s.beginPath();s.arc(0,-R+10,9,0,7);s.fill();s.restore()}
  /* lampjes: 28 stuks, precies 2 per punt. aan = welke er branden */
  const lamp=(kl,gloed)=>{const c=maak("canvas",{width:48,height:48}),k=c.getContext("2d");if(gloed){const f=k.createRadialGradient(24,24,4,24,24,24);f.addColorStop(0,"#fff6b0cc");f.addColorStop(1,"#ffc80000");k.fillStyle=f;k.fillRect(0,0,48,48)}const f=k.createRadialGradient(21,20,1,24,24,8);kl.forEach((x,i)=>f.addColorStop(i/(kl.length-1),x));k.fillStyle=f;k.beginPath();k.arc(24,24,7.5,0,7);k.fill();return c},AAN=lamp(["#fff","#fffbd0","#ffd840"],1),UIT=lamp(["#b06a20","#6a3408","#3a1804"]);
@@ -235,5 +231,3 @@ $("#volume2").oninput=e=>zetMuziek(e.target.value/100);$("#volume").oninput=e=>z
 document.addEventListener("pointerdown",e=>{if(!e.target.closest(".stickers"))$("#paneel").hidden=true});
 document.addEventListener("click",e=>{const d=e.target.closest("[data-doe]");if(d)DOE[d.dataset.doe]()});
 Promise.all(["Dik","Krul","Candy","Rond","Anton",'"Archivo Black"'].map(f=>document.fonts.load("50px "+f))).catch(()=>0).then(()=>{home();setTimeout(()=>[...PRESENTATIES.map(p=>dfoto(p,1)),...PERSONAGES.map(w=>`img/wie/${w.id}.jpg`),...[...PRESENTATIES,...PERSONAGES].map(x=>los(x.id))].forEach(u=>{new Image().src=u}),300)});
-
-new Image().src="img/achter.jpg";
